@@ -2,7 +2,7 @@ import { pageMeta } from "@/lib/seo";
 import { PAGES } from "@/lib/seoMeta";
 import ToolPage from "@/components/ToolPage";
 import FuelTable from "@/components/FuelTable";
-import FuelChart from "@/components/FuelChart";
+import FuelChart from "@/components/LazyFuelChart";
 import FuelCompare from "@/components/FuelCompare";
 import { SHOW_FUEL_COMPARE } from "@/lib/features";
 import data from "@/data/fuel-prices.json";
