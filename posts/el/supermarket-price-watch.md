@@ -2,7 +2,7 @@
 hidden: true
 title: "Παρακολούθηση Τιμών Σούπερ Μάρκετ — 10 Βασικά Προϊόντα"
 date: "2026-06-28"
-updated: "2026-12-03"
+updated: "2026-12-04"
 category: "Φαγητό & Ποτό"
 summary: "Ζωντανές τιμές για 10 βασικά οικιακά προϊόντα σε όλα τα μεγάλα σούπερ μάρκετ της Κύπρου. Ενημερώνεται 4 φορές την ημέρα από το επίσημο e-kalathi.gov.cy."
 pinned: false
@@ -12,7 +12,7 @@ pinned: false
 
 <!-- PRICES_START -->
 
-> Ενημέρωση 3 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
+> Ενημέρωση 4 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
 
 | Προϊόν | Φθηνότερη Τιμή | Μάρκα |
 |---------|---------|--------|
@@ -24,7 +24,7 @@ pinned: false
 | Νερό 1.5L ×6 | **[€1.99](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
 | Γιαούρτι 450g | **[€3.85](https://www.e-kalathi.gov.cy/product-information/301)** | Charalambides Christis |
 | Ρύζι 1kg | **[€2.29](https://www.e-kalathi.gov.cy/product-information/1121)** | 3A |
-| Χυμός Πορτοκάλι 1L | **[€1.75](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
+| Χυμός Πορτοκάλι 1L | **[€1.69](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
 | Coca-Cola 1L ×2 | **[€2.35](https://www.e-kalathi.gov.cy/product-information/2199)** | Coca Cola |
 
 <!-- PRICES_END -->

@@ -2,7 +2,7 @@
 hidden: true
 title: "Мониторинг цен в супермаркетах — 10 основных продуктов"
 date: "2026-06-28"
-updated: "2026-12-03"
+updated: "2026-12-04"
 category: "Еда и напитки"
 summary: "Актуальные цены на 10 базовых товаров во всех крупных супермаркетах Кипра. Обновляется 4 раза в день с официального портала e-kalathi.gov.cy."
 pinned: false
@@ -12,7 +12,7 @@ pinned: false
 
 <!-- PRICES_START -->
 
-> Обновлено 3 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
+> Обновлено 4 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
 
 | Продукт | Мин. цена | Бренд |
 |---------|---------|--------|
@@ -24,7 +24,7 @@ pinned: false
 | Вода 1.5L ×6 | **[€1.99](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
 | Йогурт 450г | **[€3.85](https://www.e-kalathi.gov.cy/product-information/301)** | Charalambides Christis |
 | Рис 1кг | **[€2.29](https://www.e-kalathi.gov.cy/product-information/1121)** | 3A |
-| Апельсиновый сок 1L | **[€1.75](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
+| Апельсиновый сок 1L | **[€1.69](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
 | Кока-Кола 1L ×2 | **[€2.35](https://www.e-kalathi.gov.cy/product-information/2199)** | Coca Cola |
 
 <!-- PRICES_END -->

@@ -2,7 +2,7 @@
 hidden: true
 title: "Cyprus Supermarket Price Watch — 10 Household Staples"
 date: "2026-06-28"
-updated: "2026-12-03"
+updated: "2026-12-04"
 category: "Food & Drink"
 summary: "Live prices for 10 essential household products tracked across all major Cyprus supermarkets. Updated 4× daily from the official e-kalathi.gov.cy price observatory."
 pinned: false
@@ -12,7 +12,7 @@ Live prices for the 10 most-bought household staples in Cyprus, sourced from the
 
 <!-- PRICES_START -->
 
-> Updated 3 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
+> Updated 4 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
 
 | Staple | Cheapest Price | Brand |
 |---------|---------|--------|
@@ -24,7 +24,7 @@ Live prices for the 10 most-bought household staples in Cyprus, sourced from the
 | Water 1.5L ×6 | **[€1.99](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
 | Yogurt 450g | **[€3.85](https://www.e-kalathi.gov.cy/product-information/301)** | Charalambides Christis |
 | Rice 1kg | **[€2.29](https://www.e-kalathi.gov.cy/product-information/1121)** | 3A |
-| Orange Juice 1L | **[€1.75](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
+| Orange Juice 1L | **[€1.69](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
 | Coca-Cola 1L ×2 | **[€2.35](https://www.e-kalathi.gov.cy/product-information/2199)** | Coca Cola |
 
 <!-- PRICES_END -->
