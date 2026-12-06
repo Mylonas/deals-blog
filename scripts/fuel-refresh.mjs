@@ -38,7 +38,7 @@ export const snippet = (key) =>
   String.raw`copy(JSON.stringify({fuel:"${key}",stations:[...document.querySelectorAll('table#stations tbody tr')].map(tr=>{if(tr.classList.contains('is-offline'))return null;const brand=tr.querySelector('[data-col=company]')?.innerText.trim();const ac=tr.querySelector('[data-col=address]');const address=(ac?.getAttribute('data-sort')||'').split('\n')[0].trim();const href=ac?.querySelector('a')?.getAttribute('href')||'';const cm=href.match(/coordinates=([-0-9.]+)\s*(?:%2C|,)\s*%?2?0?\s*([-0-9.]+)/i);const district=tr.querySelector('[data-col=district]')?.innerText.trim();const price=parseFloat(tr.querySelector('[data-col=price]')?.getAttribute('data-sort'));return{brand,address,district,price,lat:cm?+cm[1]:null,lng:cm?+cm[2]:null}}).filter(r=>r&&r.brand&&!isNaN(r.price))}));'captured '+document.querySelectorAll('table#stations tbody tr:not(.is-offline)').length`;
 
 const readClip = () => {
-  if (process.platform === "win32") return execFileSync("powershell", ["-NoProfile", "-Command", "Get-Clipboard -Raw"], { encoding: "utf8", maxBuffer: 64e6 });
+  if (process.platform === "win32") return execFileSync("powershell", ["-NoProfile", "-Command", "[Console]::OutputEncoding = [Text.Encoding]::UTF8; Get-Clipboard -Raw"], { encoding: "utf8", maxBuffer: 64e6 });
   if (process.platform === "darwin") return execFileSync("pbpaste", { encoding: "utf8", maxBuffer: 64e6 });
   return execFileSync("xclip", ["-selection", "clipboard", "-o"], { encoding: "utf8", maxBuffer: 64e6 });
 };
@@ -92,6 +92,9 @@ function validateOutput() {
     const n = d.fuels?.[k]?.stations?.length ?? 0;
     if (n < 50) throw new Error(`${k}: only ${n} stations in the output`);
   }
+  // Greek addresses must survive the clipboard round-trip (PowerShell once returned them as cp1252 mojibake).
+  const enc = spawnSync("node", ["scripts/check-encoding.mjs", "src/data/fuel-prices.json", "src/data/fuel-price-history.json", "posts/en/cheapest-petrol-stations-cyprus.md", "posts/el/cheapest-petrol-stations-cyprus.md", "posts/ru/cheapest-petrol-stations-cyprus.md"], { cwd: ROOT, stdio: "inherit" });
+  if (enc.status !== 0) throw new Error("encoding check failed (garbled Greek/Russian text) - nothing published");
   console.log(`Output valid: updatedAt ${d.updatedAt}; Unleaded 95 cheapest ${Math.min(...d.fuels["95"].stations.map((s) => s.price)).toFixed(3)}`);
 }
 

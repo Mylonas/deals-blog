@@ -20,6 +20,14 @@ jobs:
       - name: Install dependencies
         run: npm install
 
+      - name: Check text encoding (all languages)
+        run: |
+          node scripts/check-encoding.mjs || {
+            node scripts/check-encoding.mjs --fix
+            node scripts/check-encoding.mjs
+            echo "::warning::Garbled text was found and auto-repaired for this deploy; run 'npm run check:encoding -- --fix' locally and commit."
+          }
+
       - name: Build
         run: npm run build
         env:

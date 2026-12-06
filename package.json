@@ -9,7 +9,9 @@
     "cars:local": "node scripts/update-bazaraki-cars.mjs",
     "jobs": "node scripts/jobs/scrape-jobs.mjs",
     "test": "node --test scripts/lib/supermarket-stores.test.mjs scripts/update-brent.test.mjs scripts/fuel-refresh.test.mjs scripts/lib/places.test.mjs scripts/lib/tracker-history.test.mjs",
-    "fuel:refresh": "node scripts/fuel-refresh.mjs"
+    "fuel:refresh": "node scripts/fuel-refresh.mjs",
+    "check:encoding": "node scripts/check-encoding.mjs",
+    "prepare": "git config core.hooksPath .githooks || true"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
