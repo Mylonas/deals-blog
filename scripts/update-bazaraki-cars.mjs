@@ -1,5 +1,7 @@
 /**
- * Scrape every car listing on Bazaraki (rubric 5 = cars, trucks & vans) via the
+ * Collects Bazaraki's NEW car ads once a day, in one small batch (full loads are
+ * switched off since the block of 2026-12-09; rules in lib/bazaraki-gate.mjs).
+ * Reads car listings (rubric 5 = cars, trucks & vans) via the
  * site's internal JSON API, decode the coded attrs (year, fuel, body, gearbox,
  * drive, engine size, doors, colour) using the option maps read from the
  * category page's filter <select>s, and write the result to
@@ -21,12 +23,13 @@
  * local command (`npm run cars:local`), not a scheduled workflow.
  *
  * Env:
- *   BAZARAKI_MAX_PAGES  cap on API pages (24 items each). Default: unlimited.
+ *   BAZARAKI_MAX_PAGES  cap on API pages (24 items each). Never more than 10 a day.
  */
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 import { curlFetchJson } from "./lib/curl-fetch.mjs";
+import { BazarakiClosed, gate } from "./lib/bazaraki-gate.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -167,88 +170,45 @@ function mapItem(raw) {
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 
-async function fetchPage(pg) {
-  const url = `https://www.bazaraki.com/api/items/?rubric=${CARS_RUBRIC}&page=${pg}`;
-  try {
-    return await curlFetchJson(url);
-  } catch (err) {
-    // curlFetchJson already retried connection-level failures; anything that
-    // reaches here is an HTTP status, so surface it in the shape the loop
-    // below expects.
-    const status = Number(/HTTP (\d+)/.exec(err.message)?.[1]) || 0;
-    return { error: status };
-  }
-}
+// 10 of the 40 requests a day this machine may send Bazaraki (shared with
+// cyprus-house-listings, see lib/bazaraki-gate.mjs). About 200 new cars a day.
+const PAGES_PER_DAY = 10;
 
 async function main() {
-  const seen = new Set();
-  const cars = [];
-  let pg = 1;
-  let empty = 0;
-  let throttled = 0;
-  while (pg <= MAX_PAGES) {
-    const payload = await fetchPage(pg);
-    if (payload?.error) {
-      console.error(`page ${pg}: HTTP ${payload.error}`);
-      // Back off and retry a throttle or a challenge a few times, but give up
-      // rather than spin forever — from a datacenter IP every page 403s, and
-      // the old code would have retried that indefinitely.
-      if (payload.error === 429 || payload.error === 403) {
-        if (++throttled > 5) {
-          console.error("Giving up after 5 consecutive 403/429s — blocked, not throttled.");
-          break;
-        }
-        await sleep(5000 * throttled);
-        continue;
-      }
-      break;
-    }
-    throttled = 0;
-    const results = payload?.results ?? [];
-    if (!results.length) {
-      empty++;
-      if (empty >= 2) break;
-      await sleep(400);
-      pg++;
-      continue;
-    }
-    empty = 0;
-    let added = 0;
-    for (const raw of results) {
-      if (seen.has(raw.id)) continue;
-      seen.add(raw.id);
+  try { gate.check(); } catch (err) {
+    if (!(err instanceof BazarakiClosed)) throw err;
+    console.error(`${err.message} Cars on file are left as they are.`);
+    return;
+  }
+  const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf-8")) : { cars: [] };
+  const byId = new Map(prev.cars.map((c) => [c.id, c]));
+  let added = 0, pages = 0, failure = null;
+  while (pages < Math.min(PAGES_PER_DAY, MAX_PAGES)) {
+    if (pages) await sleep(8000 + Math.random() * 7000);
+    let data;
+    try {
+      data = await curlFetchJson(`https://www.bazaraki.com/api/items/?rubric=${CARS_RUBRIC}&page=${pages + 1}&ordering=-created_dt`, { bazarakiBatch: true });
+    } catch (err) { failure = err; break; } // never retried: a refusal closes Bazaraki for a week
+    pages++;
+    let fresh = 0;
+    for (const raw of data?.results ?? []) {
       const item = mapItem(raw);
-      if (item) { cars.push(item); added++; }
+      if (!item) continue;
+      if (!byId.has(item.id)) fresh++;
+      byId.set(item.id, item);
     }
-    if (pg % 20 === 0 || pg === 1) {
-      console.error(`page ${pg}: +${added} (total ${cars.length})`);
-    }
-    if (!payload.next && results.length < 10) break;
-    pg++;
-    await sleep(200);
+    added += fresh;
+    if (!fresh || !data.next) break; // caught up with what is on file
   }
-
-  cars.sort((a, b) => a.price - b.price);
-
-  // A run cut short by a block or a dropped connection would otherwise replace
-  // a full catalogue with a fragment, and the page would quietly show a
-  // fraction of the market. Refuse to shrink the dataset by more than half
-  // unless FORCE=1 says the drop is real.
-  if (fs.existsSync(OUT) && !process.env.FORCE) {
-    const prev = JSON.parse(fs.readFileSync(OUT, "utf-8"));
-    const before = prev.count ?? prev.cars?.length ?? 0;
-    if (before > 0 && cars.length < before * 0.5) {
-      console.error(
-        `Refusing to write: ${cars.length} cars is less than half of the ${before} already on file.\n` +
-        `The run was probably cut short. Re-run, or set FORCE=1 if the drop is genuine.`
-      );
-      process.exit(1);
-    }
+  console.error(`${added} new cars in ${pages} requests.`);
+  if (pages) {
+    const cars = [...byId.values()].sort((a, b) => a.price - b.price);
+    const now = new Date().toISOString();
+    // fullLoadAt: when the whole catalogue was last checked. Cars sold since
+    // then are still listed, because only new ads are collected now.
+    fs.writeFileSync(OUT, JSON.stringify({ updatedAt: now, fullLoadAt: prev.fullLoadAt ?? prev.updatedAt ?? null, source: "bazaraki.com", count: cars.length, cars }));
   }
-
-  const out = { updatedAt: new Date().toISOString(), source: "bazaraki.com", count: cars.length, cars };
-  fs.writeFileSync(OUT, JSON.stringify(out));
-  console.error(`Wrote ${cars.length} cars to ${path.relative(ROOT, OUT)} (${(fs.statSync(OUT).size / 1024 / 1024).toFixed(1)} MB)`);
+  if (failure) { console.error(failure.message); if (!(failure instanceof BazarakiClosed)) process.exit(1); }
 }
 
 main().catch(err => { console.error(err); process.exit(1); });
