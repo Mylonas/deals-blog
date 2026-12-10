@@ -2,7 +2,7 @@
 hidden: true
 title: "Мониторинг цен в супермаркетах — 10 основных продуктов"
 date: "2026-06-28"
-updated: "2026-12-09"
+updated: "2026-12-10"
 category: "Еда и напитки"
 summary: "Актуальные цены на 10 базовых товаров во всех крупных супермаркетах Кипра. Обновляется 4 раза в день с официального портала e-kalathi.gov.cy."
 pinned: false
@@ -12,17 +12,17 @@ pinned: false
 
 <!-- PRICES_START -->
 
-> Обновлено 9 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
+> Обновлено 10 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
 
 | Продукт | Мин. цена | Бренд |
 |---------|---------|--------|
-| Свежее молоко 1L | **[€1.37](https://www.e-kalathi.gov.cy/product-information/30)** | Charalambides |
-| Яйца | **[€3.59](https://www.e-kalathi.gov.cy/product-information/413)** | Nikiforou |
+| Свежее молоко 1L | **[€1.29](https://www.e-kalathi.gov.cy/product-information/30)** | Charalambides |
+| Яйца | **[€3.89](https://www.e-kalathi.gov.cy/product-information/413)** | Nikiforou |
 | Халлуми 200г | **[€1.99](https://www.e-kalathi.gov.cy/product-information/254)** | Charalambides Christis |
 | Спагетти 500г | **[€0.93](https://www.e-kalathi.gov.cy/product-information/1069)** | Mitsides |
 | Оливковое масло 1L | **[€3.84](https://www.e-kalathi.gov.cy/product-information/904)** | Despina |
-| Вода 1.5L ×6 | **[€2.00](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
-| Йогурт 450г | **[€3.85](https://www.e-kalathi.gov.cy/product-information/304)** | Charalambides Christis |
+| Вода 1.5L ×6 | **[€2.16](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
+| Йогурт 450г | **[€1.85](https://www.e-kalathi.gov.cy/product-information/303)** | Charalambides Christis |
 | Рис 1кг | **[€1.95](https://www.e-kalathi.gov.cy/product-information/1120)** | 3A |
 | Апельсиновый сок 1L | **[€1.69](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
 | Кока-Кола 1L ×2 | **[€2.35](https://www.e-kalathi.gov.cy/product-information/2199)** | Coca Cola |
