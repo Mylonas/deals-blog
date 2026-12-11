@@ -3,6 +3,7 @@ import JobsTable, { type JobsData } from "@/components/JobsTable";
 import data from "@/data/public-jobs.json";
 
 export const metadata = {
+  robots: { index: false, follow: false },
   title: "Вакансии госсектора Кипра — актуальный список",
   description:
     "Все открытые вакансии государственного сектора Кипра в одном месте: госслужба (ΕΔΥ), полугосударственные организации, государственные университеты и научные центры, пять районных организаций самоуправления и все 20 муниципалитетов — с фильтром по району.",

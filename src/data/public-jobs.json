@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-05T04:32:18.630Z",
-  "count": 90,
+  "fetchedAt": "2026-12-11T17:01:15.839Z",
+  "count": 91,
   "sources": [
     {
       "id": "cyta",
@@ -15,20 +15,8 @@
       "error": null
     },
     {
-      "id": "psc",
-      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": "eey",
       "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "ocecpr",
-      "name": "ΓΕΡΗΕΤ (Επίτροπος Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων)",
       "count": 0,
       "error": null
     },
@@ -39,18 +27,18 @@
       "error": null
     },
     {
+      "id": "psc",
+      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "count": 2,
+      "error": "ΕΔΥ table parsed as empty — check the selectors",
+      "carriedForward": true
+    },
+    {
       "id": "cera",
       "name": "ΡΑΕΚ (Ρυθμιστική Αρχή Ενέργειας)",
       "count": 0,
       "error": null,
       "via": "site→browser"
-    },
-    {
-      "id": "competition",
-      "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
-      "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n\u001b[2m  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\u001b[22m\n",
-      "blocked": true
     },
     {
       "id": "crta",
@@ -59,6 +47,19 @@
       "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n\u001b[2m  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\u001b[22m\n",
       "blocked": true,
       "carriedForward": true
+    },
+    {
+      "id": "competition",
+      "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CONNECTION_RESET at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n\u001b[2m  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "blocked": true
+    },
+    {
+      "id": "eac",
+      "name": "ΑΗΚ / Electricity Authority of Cyprus",
+      "count": 0,
+      "error": null
     },
     {
       "id": "cso",
@@ -79,12 +80,6 @@
       "error": null
     },
     {
-      "id": "eac",
-      "name": "ΑΗΚ / Electricity Authority of Cyprus",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "centralbank",
       "name": "Κεντρική Τράπεζα της Κύπρου",
       "count": 0,
@@ -97,8 +92,8 @@
       "error": null
     },
     {
-      "id": "kedipes",
-      "name": "ΚΕΔΙΠΕΣ",
+      "id": "ocecpr",
+      "name": "ΓΕΡΗΕΤ (Επίτροπος Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων)",
       "count": 0,
       "error": null
     },
@@ -115,21 +110,27 @@
       "error": null
     },
     {
-      "id": "anad",
-      "name": "ΑνΑΔ (Αρχή Ανάπτυξης Ανθρώπινου Δυναμικού)",
+      "id": "kedipes",
+      "name": "ΚΕΔΙΠΕΣ",
       "count": 0,
-      "error": "HTTP 404"
+      "error": null
     },
     {
       "id": "onek",
       "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
       "id": "kodap",
       "name": "ΚΟΔΑΠ",
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "shso",
+      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "count": 9,
       "error": null
     },
     {
@@ -151,20 +152,14 @@
       "error": null
     },
     {
-      "id": "ucy",
-      "name": "Πανεπιστήμιο Κύπρου",
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
       "count": 1,
       "error": null
     },
     {
-      "id": "cut",
-      "name": "ΤΕΠΑΚ",
-      "count": 5,
-      "error": null
-    },
-    {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
+      "id": "ucy",
+      "name": "Πανεπιστήμιο Κύπρου",
       "count": 1,
       "error": null
     },
@@ -175,33 +170,40 @@
       "error": null
     },
     {
-      "id": "ouc",
-      "name": "Ανοικτό Πανεπιστήμιο Κύπρου",
-      "count": 1,
+      "id": "cut",
+      "name": "ΤΕΠΑΚ",
+      "count": 5,
       "error": null
     },
     {
-      "id": "shso",
-      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "count": 7,
+      "id": "ouc",
+      "name": "Ανοικτό Πανεπιστήμιο Κύπρου",
+      "count": 0,
       "error": null
+    },
+    {
+      "id": "anad",
+      "name": "ΑνΑΔ (Αρχή Ανάπτυξης Ανθρώπινου Δυναμικού)",
+      "count": 0,
+      "error": null,
+      "via": "site→browser"
     },
     {
       "id": "cing",
       "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
-      "count": 4,
-      "error": null
-    },
-    {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
-      "count": 0,
+      "count": 2,
       "error": null
     },
     {
       "id": "eratosthenes",
       "name": "ERATOSTHENES Centre of Excellence",
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "cyi",
+      "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
+      "count": 13,
       "error": null
     },
     {
@@ -223,15 +225,9 @@
       "error": null
     },
     {
-      "id": "cyi",
-      "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
-      "count": 11,
-      "error": null
-    },
-    {
-      "id": "dimos-lefkosias",
-      "name": "Δήμος Λευκωσίας",
-      "count": 11,
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "count": 0,
       "error": null
     },
     {
@@ -241,9 +237,15 @@
       "error": null
     },
     {
+      "id": "dimos-lefkosias",
+      "name": "Δήμος Λευκωσίας",
+      "count": 11,
+      "error": null
+    },
+    {
       "id": "dimos-strovolou",
       "name": "Δήμος Στροβόλου",
-      "count": 3,
+      "count": 4,
       "error": null
     },
     {
@@ -251,6 +253,12 @@
       "name": "Δήμος Λατσιών-Γερίου",
       "count": 2,
       "error": null
+    },
+    {
+      "id": "cybc",
+      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
+      "count": 0,
+      "error": "HTTP 522"
     },
     {
       "id": "dimos-notias-lefkosias",
@@ -262,12 +270,6 @@
       "id": "dimos-lemesou",
       "name": "Δήμος Λεμεσού",
       "count": 3,
-      "error": null
-    },
-    {
-      "id": "dimos-anatolikis-lemesou",
-      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
-      "count": 0,
       "error": null
     },
     {
@@ -283,10 +285,10 @@
       "error": null
     },
     {
-      "id": "cybc",
-      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
+      "id": "dimos-anatolikis-lemesou",
+      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
       "count": 0,
-      "error": "HTTP 522"
+      "error": null
     },
     {
       "id": "dimos-dromolaxias-meneou",
@@ -319,15 +321,15 @@
       "error": null
     },
     {
-      "id": "dimos-lakatamias",
-      "name": "Δήμος Λακατάμειας",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-larnakas",
       "name": "Δήμος Λάρνακας",
       "count": 4,
+      "error": null
+    },
+    {
+      "id": "dimos-akama",
+      "name": "Δήμος Ακάμα (Πέγεια)",
+      "count": 0,
       "error": null
     },
     {
@@ -337,9 +339,9 @@
       "error": null
     },
     {
-      "id": "dimos-agias-napas",
-      "name": "Δήμος Αγίας Νάπας",
-      "count": 1,
+      "id": "dimos-lakatamias",
+      "name": "Δήμος Λακατάμειας",
+      "count": 0,
       "error": null
     },
     {
@@ -349,9 +351,9 @@
       "error": null
     },
     {
-      "id": "dimos-akama",
-      "name": "Δήμος Ακάμα (Πέγεια)",
-      "count": 0,
+      "id": "dimos-agias-napas",
+      "name": "Δήμος Αγίας Νάπας",
+      "count": 1,
       "error": null
     },
     {
@@ -380,28 +382,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "837ae5dca42e",
-      "sourceId": "ouc",
-      "employer": "Ανοικτό Πανεπιστήμιο Κύπρου",
-      "sector": "university",
-      "district": "nicosia",
-      "title": "Προκήρυξη θέσεων Συνεργαζόμενου Εκπαιδευτικού Προσωπικού (Σ.Ε.Π.) για τα ακαδημαϊκά έτη 2027-2030",
-      "url": "https://www.ouc.ac.cy/index.php/el/news-events-menu-2/nea/5952-sep-prokhryxh-2027-2030",
-      "published": null,
-      "deadline": null,
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "district"
-    },
     {
       "id": "c6f9c181f315",
       "sourceId": "cpa",
@@ -441,13 +421,13 @@
       "carriedForward": true
     },
     {
-      "id": "4563cd10dee3",
+      "id": "32bd7fc7ad5b",
       "sourceId": "dimos-agias-napas",
       "employer": "Δήμος Αγίας Νάπας",
       "sector": "municipality",
       "district": "famagusta",
-      "title": "Πλήρωση κενών θέσεων εργασίας",
-      "url": "https://www.ayianapa.org.cy/el/enimerosi/nea-anakoinoseis/new/1744-%CF%80%CE%BB%CE%AE%CF%81%CF%89%CF%83%CE%B7-%CE%BA%CE%B5%CE%BD%CF%8E%CE%BD-%CE%B8%CE%AD%CF%83%CE%B5%CF%89%CE%BD-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%CF%82",
+      "title": "Πλήρωση Κενής Θέσης Λειτουργού Τεχνικής Υπηρεσίας (Πολιτική Μηχανική)",
+      "url": "https://www.ayianapa.org.cy/el/enimerosi/nea-anakoinoseis/new/1746-%CF%80%CE%BB%CE%AE%CF%81%CF%89%CF%83%CE%B7-%CE%BA%CE%B5%CE%BD%CE%AE%CF%82-%CE%B8%CE%AD%CF%83%CE%B7%CF%82-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%BF%CF%8D-%CF%84%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CE%AE%CF%82-%CF%85%CF%80%CE%B7%CF%81%CE%B5%CF%83%CE%AF%CE%B1%CF%82-%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%AE-%CE%BC%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1285,6 +1265,28 @@
       "locationFrom": "employer"
     },
     {
+      "id": "1a570a6f65e7",
+      "sourceId": "dimos-strovolou",
+      "employer": "Δήμος Στροβόλου",
+      "sector": "municipality",
+      "district": "nicosia",
+      "title": "Ανακοίνωση κενής θέσης Υπεύθυνης\\ου Παιδοκομικού Σταθμού",
+      "url": "https://www.strovolos.org.cy/anakoinosi-kenis-thesis-ypefthynisou-paidokomikou-stathmou/",
+      "published": "2026-12-10",
+      "deadline": null,
+      "reference": null,
+      "locations": [
+        {
+          "name": "Στρόβολος",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1414,
+          "lon": 33.345
+        }
+      ],
+      "locationFrom": "employer"
+    },
+    {
       "id": "d8cabeee250f",
       "sourceId": "dimos-strovolou",
       "employer": "Δήμος Στροβόλου",
@@ -1352,6 +1354,29 @@
       "locationFrom": "employer"
     },
     {
+      "id": "cf5e39ed2f32",
+      "sourceId": "eoa-lemesou",
+      "employer": "ΕΟΑ Λεμεσού",
+      "sector": "district-organisation",
+      "district": "limassol",
+      "title": "προκήρυξη θέσης διευθυντή τεχνικών υπηρεσιών στον εοα λεμεσού",
+      "url": "https://eoalemesos.org.cy/el/news-details/%CF%80%CF%81%CE%BF%CE%BA%CE%AE%CF%81%CF%85%CE%BE%CE%B7-%CE%B8%CE%AD%CF%83%CE%B7%CF%82-%CE%B4%CE%B9%CE%B5%CF%85%CE%B8%CF%85%CE%BD%CF%84%CE%AE-%CF%84%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD-%CF%85%CF%80%CE%B7%CF%81%CE%B5%CF%83%CE%B9%CF%8E%CE%BD-%CF%83%CF%84%CE%BF%CE%BD-%CE%B5%CE%BF%CE%B1-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CE%BF%CF%8D",
+      "published": null,
+      "deadline": null,
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λεμεσός",
+          "district": "limassol",
+          "districtName": "Λεμεσός",
+          "lat": 34.7071,
+          "lon": 33.0226
+        }
+      ],
+      "locationFrom": "title",
+      "scale": "A15"
+    },
+    {
       "id": "27ffe27a3d8c",
       "sourceId": "eoa-lemesou",
       "employer": "ΕΟΑ Λεμεσού",
@@ -1382,28 +1407,6 @@
       "district": "limassol",
       "title": "πρόσληψη εργοδοτουμένων ορισμένου χρόνου εοχ για θέσεις τεχνικού μηχανικού",
       "url": "https://eoalemesos.org.cy/el/news-details/%CF%80%CF%81%CF%8C%CF%83%CE%BB%CE%B7%CF%88%CE%B7-%CE%B5%CF%81%CE%B3%CE%BF%CE%B4%CE%BF%CF%84%CE%BF%CF%85%CE%BC%CE%AD%CE%BD%CF%89%CE%BD-%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%AD%CE%BD%CE%BF%CF%85-%CF%87%CF%81%CF%8C%CE%BD%CE%BF%CF%85-%CE%B5%CE%BF%CF%87-%CE%B3%CE%B9%CE%B1-%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%84%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D-%CE%BC%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%BF%CF%8D",
-      "published": null,
-      "deadline": null,
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λεμεσός",
-          "district": "limassol",
-          "districtName": "Λεμεσός",
-          "lat": 34.7071,
-          "lon": 33.0226
-        }
-      ],
-      "locationFrom": "employer"
-    },
-    {
-      "id": "3d7d5837c0d1",
-      "sourceId": "eoa-lemesou",
-      "employer": "ΕΟΑ Λεμεσού",
-      "sector": "district-organisation",
-      "district": "limassol",
-      "title": "eoalemesos vacancies2026 dioikitikos litourgos",
-      "url": "https://eoalemesos.org.cy/el/news-details/eoalemesos-vacancies2026-dioikitikos-litourgos",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1594,7 +1597,8 @@
       "reference": "Ε.Ε. 5906 / γνωστοποίηση 2015",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "A13"
+      "scale": "A13",
+      "carriedForward": true
     },
     {
       "id": "cd054432a9bb",
@@ -1609,7 +1613,8 @@
       "reference": "Ε.Ε. 5906 / γνωστοποίηση 2016",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "€6,859/μ"
+      "scale": "€6,859/μ",
+      "carriedForward": true
     },
     {
       "id": "e2062a269e1e",
@@ -1815,15 +1820,15 @@
       "locationFrom": "district"
     },
     {
-      "id": "7e6e05bd877e",
+      "id": "7e80e1911c35",
       "sourceId": "cyi",
       "employer": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
       "sector": "research",
       "district": "nicosia",
-      "title": "Post-doctoral Research Fellow in Archaeobotany (ref. no. STARC_PDF_26_16)",
-      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0435",
+      "title": "Post-doctoral Research Fellow in Climate Analysis (ref. no. CARE-C_PDF_26_08)",
+      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0443",
       "published": null,
-      "deadline": "2026-12-10",
+      "deadline": "2026-12-31",
       "reference": null,
       "locations": [
         {
@@ -1837,15 +1842,15 @@
       "locationFrom": "district"
     },
     {
-      "id": "899fa9b8487f",
+      "id": "cb90be4e6f2e",
       "sourceId": "cyi",
       "employer": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
       "sector": "research",
       "district": "nicosia",
-      "title": "Post-doctoral Research Fellow in Evidence-Based Archaeological Science Communication (ref. no. STARC_PDF_26_15)",
-      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0434",
+      "title": "Post-Doctoral Research Fellow in Quantum Computing (ref. no. CaSToRC_PDF_26_08)",
+      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0442",
       "published": null,
-      "deadline": "2026-12-10",
+      "deadline": "2027-01-31",
       "reference": null,
       "locations": [
         {
@@ -1856,7 +1861,8 @@
           "lon": 33.3823
         }
       ],
-      "locationFrom": "district"
+      "locationFrom": "district",
+      "scale": "€2,899/μ"
     },
     {
       "id": "1718524a7093",
@@ -1905,15 +1911,15 @@
       "scale": "€2,335/μ"
     },
     {
-      "id": "c4ad560a1d27",
-      "sourceId": "cing",
-      "employer": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
+      "id": "636cdc3c69af",
+      "sourceId": "cyi",
+      "employer": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
       "sector": "research",
       "district": "nicosia",
-      "title": "VACANCY FOR CLINICAL GENETICIST",
-      "url": "https://www.cing.ac.cy/en/vacancies#collapse4",
+      "title": "Specialised IT Officer (ref. no. CYI_SITO_26_29)",
+      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0441",
       "published": null,
-      "deadline": null,
+      "deadline": "2027-01-06",
       "reference": null,
       "locations": [
         {
@@ -1924,8 +1930,29 @@
           "lon": 33.3823
         }
       ],
-      "locationFrom": "district",
-      "scale": "A4–A7"
+      "locationFrom": "district"
+    },
+    {
+      "id": "cbada227f709",
+      "sourceId": "cyi",
+      "employer": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
+      "sector": "research",
+      "district": "nicosia",
+      "title": "Technological Services and Support Officer (ref. no. CYI_TSSO_26_28)",
+      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0440",
+      "published": null,
+      "deadline": "2027-01-06",
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λευκωσία",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1856,
+          "lon": 33.3823
+        }
+      ],
+      "locationFrom": "district"
     },
     {
       "id": "03e6b37648f5",
@@ -1933,7 +1960,7 @@
       "employer": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "sector": "research",
       "district": "nicosia",
-      "title": "VACANCY FOR LABORATORY SCIENTIFIC OFFICER",
+      "title": "VACANCY FOR CLINICAL GENETICIST",
       "url": "https://www.cing.ac.cy/en/vacancies#collapse2",
       "published": null,
       "deadline": null,
@@ -1956,31 +1983,8 @@
       "employer": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "sector": "research",
       "district": "nicosia",
-      "title": "VACANCY FOR POST DOCTORAL FELLOW",
-      "url": "https://www.cing.ac.cy/en/vacancies#collapse1",
-      "published": null,
-      "deadline": null,
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "district",
-      "scale": "A4–A7"
-    },
-    {
-      "id": "0f52c29a08bd",
-      "sourceId": "cing",
-      "employer": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
-      "sector": "research",
-      "district": "nicosia",
       "title": "VACANCY FOR SENIOR CLINICAL GENETICIST / DEPARTMENT HEAD",
-      "url": "https://www.cing.ac.cy/en/vacancies#collapse3",
+      "url": "https://www.cing.ac.cy/en/vacancies#collapse1",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -2025,6 +2029,57 @@
       ],
       "locationFrom": "title",
       "scale": "€4,438/μ"
+    },
+    {
+      "id": "8b71720a2294",
+      "sourceId": "shso",
+      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "sector": "semi-government",
+      "district": "pancyprus",
+      "title": "Δεκέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΘΕΣΕΩΝ ΛΕΙΤΟΥΡΓΩΝ ΑΝΘΡΩΠΙΝΟΥ ΔΥΝΑΜΙΚΟΥ (1/1/2027) Αναρτήθηκε 11/12/26 Αμμόχωστος, Λάρνακα, Λεμεσός, Λευκωσία, Πάφος Πλήρης Απασχόλησης",
+      "url": "https://www.shso.org.cy/job-position/prokiryxi-theseon-leitourgon-anthropinou-dynamikou-1-1-2027/",
+      "published": null,
+      "deadline": "2027-01-01",
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λευκωσία",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1856,
+          "lon": 33.3823
+        },
+        {
+          "name": "Λεμεσός",
+          "district": "limassol",
+          "districtName": "Λεμεσός",
+          "lat": 34.7071,
+          "lon": 33.0226
+        },
+        {
+          "name": "Λάρνακα",
+          "district": "larnaca",
+          "districtName": "Λάρνακα",
+          "lat": 34.9182,
+          "lon": 33.6201
+        },
+        {
+          "name": "Πάφος",
+          "district": "paphos",
+          "districtName": "Πάφος",
+          "lat": 34.7754,
+          "lon": 32.4245
+        },
+        {
+          "name": "Αμμόχωστος (ελεύθερη επαρχία)",
+          "district": "famagusta",
+          "districtName": "Αμμόχωστος",
+          "lat": 35.0353,
+          "lon": 33.9614
+        }
+      ],
+      "locationFrom": "title",
+      "scale": "€2,042/μ"
     },
     {
       "id": "7a4977520bee",
@@ -2129,6 +2184,59 @@
       "scale": "€2,534/μ"
     },
     {
+      "id": "8161cd25f18e",
+      "sourceId": "shso",
+      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "sector": "semi-government",
+      "district": "pancyprus",
+      "title": "Δεκέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΜΙΑΣ (1) ΚΕΝΗΣ ΘΕΣΗΣ ΟΙΚΟΝΟΜΙΚΟΥ ΔΙΕΥΘΥΝΤΗ ΔΙΕΥΘΥΝΣΗΣ ΛΕΜΕΣΟΥ – ΠΑΦΟΥ (1/1/2027) Αναρτήθηκε 11/12/26 Λεμεσός, Πάφος Πλήρης Απασχόλησης",
+      "url": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-oikonomikou-diefthynti-diefthynsis-lemesou-pafou-1-1-2027/",
+      "published": null,
+      "deadline": "2027-01-01",
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λεμεσός",
+          "district": "limassol",
+          "districtName": "Λεμεσός",
+          "lat": 34.7071,
+          "lon": 33.0226
+        },
+        {
+          "name": "Πάφος",
+          "district": "paphos",
+          "districtName": "Πάφος",
+          "lat": 34.7754,
+          "lon": 32.4245
+        }
+      ],
+      "locationFrom": "title",
+      "scale": "€5,177/μ"
+    },
+    {
+      "id": "1c16bb01cad5",
+      "sourceId": "shso",
+      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "sector": "semi-government",
+      "district": "pancyprus",
+      "title": "Δεκέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΜΙΑΣ (1) ΚΕΝΗΣ ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ ΜΟΝΑΔΑΣ ΔΙΑΔΙΚΑΣΙΩΝ ΚΑΙ ΔΙΚΤΥΟΥ ΠΟΙΟΤΗΤΑΣ (1/1/2027) Αναρτήθηκε 11/12/26 Λευκωσία Κεντρική Διοίκηση ΟΚΥπΥ Πλήρης Απασχόλησης",
+      "url": "https://www.shso.org.cy/job-position/proistamenou-monadas-diadikasion-kai-diktyou-poiotitas-1-1-2027/",
+      "published": null,
+      "deadline": "2027-01-01",
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λευκωσία",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1856,
+          "lon": 33.3823
+        }
+      ],
+      "locationFrom": "title",
+      "scale": "€4,438/μ"
+    },
+    {
       "id": "edb24d74cf98",
       "sourceId": "shso",
       "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
@@ -2142,29 +2250,6 @@
       "locations": [],
       "locationFrom": "pancyprus",
       "scale": "E2–E3"
-    },
-    {
-      "id": "63e505c1d771",
-      "sourceId": "shso",
-      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "sector": "semi-government",
-      "district": "pancyprus",
-      "title": "Νοέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΜΙΑΣ (1) ΚΕΝΗΣ ΘΕΣΗΣ ΙΑΤΡΙΚΟΥ ΛΕΙΤΟΥΡΓΟΥ (11/12/2026) Αναρτήθηκε 20/11/26 Λευκωσία Νοσοκομείο Αρχιεπίσκοπος Μακάριος ΙΙΙ Πλήρης Απασχόλησης",
-      "url": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-iatrikou-leitourgou-11-12-2026/",
-      "published": null,
-      "deadline": "2026-12-11",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "title",
-      "scale": "€4,438/μ"
     },
     {
       "id": "af1a3a7298fa",
@@ -2203,28 +2288,6 @@
       "locations": [],
       "locationFrom": "pancyprus",
       "scale": "E2–E3"
-    },
-    {
-      "id": "20f7cdbd4e61",
-      "sourceId": "onek",
-      "employer": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "sector": "semi-government",
-      "district": "nicosia",
-      "title": "Κενές Θέσεις Λειτουργού Νεολαίας στον Οργανισμό Νεολαίας Κύπρου",
-      "url": "https://onek.org.cy/kenes-theseis-leitourgou-neolaias-ston-organismo-neolaias-kyprou/",
-      "published": "2026-11-13",
-      "deadline": null,
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "district"
     },
     {
       "id": "d1c8d0dd4fee",

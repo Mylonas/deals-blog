@@ -22,8 +22,26 @@ const HIDDEN_SLUGS = [
   "supermarket-price-watch",
 ];
 
+const JOBS_DEV_HOST = "jobs-dev.deals-blog.pages.dev";
+
+// Jobs dev preview: no redirect to mouxti.com, jobs pages are served, never indexed.
+async function jobsDev(context, url) {
+  const roots = { "/": "/jobs", "/el": "/el/jobs", "/el/": "/el/jobs", "/ru": "/ru/jobs", "/ru/": "/ru/jobs" };
+  if (roots[url.pathname]) {
+    return new Response(null, {
+      status: 302,
+      headers: { Location: roots[url.pathname] + url.search, "X-Robots-Tag": "noindex, nofollow" },
+    });
+  }
+  const res = await context.next();
+  const out = new Response(res.body, res);
+  out.headers.set("X-Robots-Tag", "noindex, nofollow");
+  return out;
+}
+
 export function onRequest(context) {
   const url = new URL(context.request.url);
+  if (url.hostname === JOBS_DEV_HOST) return jobsDev(context, url);
   if (url.hostname.endsWith(".pages.dev")) {
     return Response.redirect("https://mouxti.com" + url.pathname + url.search, 301);
   }

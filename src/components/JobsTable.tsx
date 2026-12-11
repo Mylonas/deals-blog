@@ -1,6 +1,6 @@
 "use client";
 import { STR } from "@/lib/i18n";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 
 import { PANCYPRUS_PLACE } from "./JobsMap";
@@ -150,8 +150,18 @@ function daysUntil(date: string) {
   return Math.round((Date.parse(date) - Date.now()) / 86_400_000);
 }
 
-export default function JobsTable({ data, lang }: { data: JobsData; lang: Lang }) {
+export default function JobsTable({ data: rawData, lang }: { data: JobsData; lang: Lang }) {
   const t = T[lang];
+  // Hide jobs whose deadline is before today (Asia/Nicosia), computed in the
+  // browser so the static page never shows expired posts between refreshes.
+  const [today, setToday] = useState<string | null>(null);
+  useEffect(() => {
+    setToday(new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Nicosia" }).format(new Date()));
+  }, []);
+  const data = useMemo<JobsData>(
+    () => (today ? { ...rawData, jobs: rawData.jobs.filter((j) => !j.deadline || j.deadline.slice(0, 10) >= today) } : rawData),
+    [rawData, today],
+  );
   const [q, setQ] = useState("");
   const [sector, setSector] = useState("");
   const [district, setDistrict] = useState("");

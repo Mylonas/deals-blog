@@ -3,6 +3,7 @@ import JobsTable, { type JobsData } from "@/components/JobsTable";
 import data from "@/data/public-jobs.json";
 
 export const metadata = {
+  robots: { index: false, follow: false },
   title: "Cyprus Public Sector Jobs — Live Vacancies",
   description:
     "Every open public-sector vacancy in Cyprus in one place: the civil service (ΕΔΥ), semi-government organisations, the public universities and research institutes, the five district organisations and all 20 municipalities — filterable by district.",

@@ -3,6 +3,7 @@ import JobsTable, { type JobsData } from "@/components/JobsTable";
 import data from "@/data/public-jobs.json";
 
 export const metadata = {
+  robots: { index: false, follow: false },
   title: "Κενές Θέσεις Δημοσίου Κύπρου — Ζωντανή Ενημέρωση",
   description:
     "Όλες οι ανοικτές θέσεις του δημόσιου τομέα στην Κύπρο σε ένα σημείο: Δημόσια Υπηρεσία (ΕΔΥ), ημικρατικοί οργανισμοί, δημόσια πανεπιστήμια και ερευνητικά κέντρα, οι πέντε Επαρχιακοί Οργανισμοί Αυτοδιοίκησης και οι 20 δήμοι — με φίλτρο ανά επαρχία.",
