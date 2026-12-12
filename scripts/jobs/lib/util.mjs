@@ -90,21 +90,42 @@ const GREEK_MONTHS = [
   'ιανουαρ', 'φεβρουαρ', 'μαρτ', 'απριλ', 'μα[ιϊ]', 'ιουν', 'ιουλ', 'αυγουστ',
   'σεπτεμβρ', 'οκτωβρ', 'νοεμβρ', 'δεκεμβρ',
 ];
+const EN_MONTHS = [
+  'jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec',
+];
 // Tolerates the ordinal suffix and stray punctuation that notices use:
 // «14 Αυγούστου 2026», «την 31 η Αυγούστου , 2026», «1ης Σεπτεμβρίου 2026».
 const GREEK_DATE_RE = new RegExp(
   `(\\d{1,2})\\s*(?:η[σν]?|ον|ου)?\\s+(${GREEK_MONTHS.join('|')})\\S*\\s*,?\\s*(\\d{4})`,
 );
+// «31 August 2026», «31st of August, 2026», «August 31, 2026».
+const EN_DATE_RE = new RegExp(
+  `(\\d{1,2})\\s*(?:st|nd|rd|th)?\\s+(?:of\\s+)?(${EN_MONTHS.join('|')})[a-z]*\\.?\\s*,?\\s*(\\d{4})`,
+);
+const EN_DATE_US_RE = new RegExp(
+  `(${EN_MONTHS.join('|')})[a-z]*\\.?\\s+(\\d{1,2})\\s*(?:st|nd|rd|th)?\\s*,?\\s*(\\d{4})`,
+);
 
-/** A date anywhere in a string -> yyyy-mm-dd. Handles dd/mm/yyyy and Greek long form. */
-export function findDate(value) {
+// Index = Date#getUTCDay(): Sunday first. Accent-free, final sigma folded.
+const WEEKDAYS = [/^κυριακ|^sun/, /^δευτερ|^mon/, /^τριτ|^tue/, /^τεταρτ|^wed/, /^πεμπτ|^thu/, /^παρασκευ|^fri/, /^σαββατ|^sat/];
+const WEEKDAY_RE = /(κυριακ\S*|δευτερ\S*|τριτ\S*|τεταρτ\S*|πεμπτ\S*|παρασκευ\S*|σαββατ\S*|sun\w*|mon\w*|tue\w*|wed\w*|thu\w*|fri\w*|sat\w*)[\s,.]*(?:την\s+|τη\s+|\d)?[^a-zα-ω]*$/;
+
+const iso = (y, m, d) => `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
+
+/**
+ * First date in a string, with where it sits: { date: yyyy-mm-dd, index, end }
+ * or null. Handles dd/mm/yyyy, Greek long form and English long form. Never
+ * guesses: a date with no year is not a date.
+ */
+export function findDateMatch(value) {
   const str = fold(value);
+  const hits = [];
 
   const numeric = /(\d{1,2})[/.-](\d{1,2})[/.-](\d{4})/.exec(str);
   if (numeric) {
     const [, d, mo, y] = numeric;
-    if (Number(d) <= 31 && Number(mo) <= 12) {
-      return `${y}-${mo.padStart(2, '0')}-${d.padStart(2, '0')}`;
+    if (Number(d) <= 31 && Number(mo) >= 1 && Number(mo) <= 12) {
+      hits.push({ date: iso(y, mo, d), index: numeric.index, end: numeric.index + numeric[0].length });
     }
   }
 
@@ -112,10 +133,74 @@ export function findDate(value) {
   if (greek) {
     const [, d, monthWord, y] = greek;
     const month = GREEK_MONTHS.findIndex((m) => new RegExp(`^${m}`).test(monthWord)) + 1;
-    if (month > 0) return `${y}-${String(month).padStart(2, '0')}-${d.padStart(2, '0')}`;
+    if (month > 0) hits.push({ date: iso(y, month, d), index: greek.index, end: greek.index + greek[0].length });
   }
 
-  return null;
+  const en = EN_DATE_RE.exec(str);
+  if (en) {
+    const month = EN_MONTHS.indexOf(en[2]) + 1;
+    hits.push({ date: iso(en[3], month, en[1]), index: en.index, end: en.index + en[0].length });
+  }
+  const us = EN_DATE_US_RE.exec(str);
+  if (us) {
+    const month = EN_MONTHS.indexOf(us[1]) + 1;
+    hits.push({ date: iso(us[3], month, us[2]), index: us.index, end: us.index + us[0].length });
+  }
+
+  hits.sort((a, b) => a.index - b.index);
+  const first = hits[0];
+  if (!first) return null;
+  // A notice that names a weekday which is not that date's weekday contradicts
+  // itself («Παρασκευή 21 Δεκεμβρίου 2026» is a Monday). Neither reading is
+  // safe, so no date is returned.
+  const named = WEEKDAY_RE.exec(str.slice(Math.max(0, first.index - 22), first.index));
+  if (named) {
+    const [y, m, d] = first.date.split('-').map(Number);
+    const actual = new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+    const said = WEEKDAYS.findIndex((re) => re.test(named[1]));
+    if (said !== -1 && said !== actual) return null;
+  }
+  return first;
+}
+
+/** A date anywhere in a string -> yyyy-mm-dd. */
+export function findDate(value) {
+  return findDateMatch(value)?.date ?? null;
+}
+
+/**
+ * Clock time printed beside a deadline -> «HH:MM», or null. Reads the text just
+ * after the date first («… 18/12/2026 και ώρα 14:00»), then just before it
+ * («… μέχρι τις 2:00 μμ της Παρασκευής 8 Ιανουαρίου»). A bare 1-7 with no
+ * π.μ./μ.μ. marker is ambiguous and is NOT guessed.
+ */
+export function findTimeNear(value, match) {
+  const str = fold(value);
+  const read = (slice) => {
+    for (const m of slice.matchAll(
+      /(?:ωρα\s*)?(\d{1,2})\s*[:.]\s*(\d{2})\s*(π\s*\.?\s*μ|μ\s*\.?\s*μ|am\b|pm\b|a\.m|p\.m)?|ωρα\s*(\d{1,2})\s*(π\s*\.?\s*μ|μ\s*\.?\s*μ|am\b|pm\b)/g,
+    )) {
+      let h = Number(m[1] ?? m[4]);
+      const min = Number(m[2] ?? 0);
+      const mark = (m[3] ?? m[5] ?? '').replace(/[\s.]/g, '');
+      if (h > 23 || min > 59) continue;
+      if (mark === 'μμ' || mark === 'pm') { if (h < 12) h += 12; }
+      else if (mark === 'πμ' || mark === 'am') { /* «12:00 π.μ.» is written for noon here; keep 12 */ }
+      else if (h >= 1 && h <= 7) continue; // ambiguous without a marker
+      return `${String(h).padStart(2, '0')}:${String(min).padStart(2, '0')}`;
+    }
+    return null;
+  };
+  const after = str.slice(match.end, match.end + 60).replace(/\d{1,2}[/.-]\d{1,2}[/.-]\d{4}/g, ' ');
+  const before = str.slice(Math.max(0, match.index - 60), match.index);
+  return read(after) ?? read(before);
+}
+
+/** { date, time } for the first date in the string, or null. */
+export function findDeadline(value) {
+  const m = findDateMatch(value);
+  if (!m) return null;
+  return { date: m.date, time: findTimeNear(value, m) };
 }
 
 // Vacancy wording used across Greek-language public-sector sites, plus the
@@ -151,6 +236,10 @@ export const NOT_A_JOB_RE = new RegExp(
     'privacy\\s+notice',
     // a withdrawn competition, and the property notices that share the wording
     '^ακυρωση', 'ενοικιασ', 'εκμισθωσ',
+    // index, FAQ and committee pages that sit beside the postings
+    'συχνεσ\\s+ερωτησεισ', '\\bfaq\\b', '^προηγουμενεσ\\s+κενεσ', '^ολοκληρωμενεσ\\s+θεσεισ',
+    'βρειτε\\s+τα\\s+παντα', '^επιτροπη\\s+προσληψησ', '^www\\.\\S+$', '^διαδικασια\\s+προσληψησ',
+    '^προκηρυξεισ\\s+(?:θεσεων|τμηματων)', '^κατηγοριεσ\\s+προσωπικου',
   ].join('|'),
 );
 

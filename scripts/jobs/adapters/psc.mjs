@@ -6,9 +6,11 @@ import { get, decode, text, findDate } from '../lib/util.mjs';
 
 const ORIGIN = 'https://www.psc.gov.cy';
 
-export async function scrape(source) {
-  const html = await get(source.url, { timeout: source.timeout });
+// Domino prints this heading in place of the rows when no competition is open.
+// That is a valid, empty answer — not a layout change.
+const NO_DOCUMENTS_RE = /<h2[^>]*>\s*No documents found\s*<\/h2>/i;
 
+export function parse(html, sourceUrl = ORIGIN) {
   // The page ships an unclosed <tbody>, so stop at whichever end tag turns up first.
   const body = /<tbody class="tabuler_data">([\s\S]*?)<\/(?:tbody|table)>/.exec(html);
   if (!body) throw new Error('vacancy table not found — the ΕΔΥ page layout changed');
@@ -24,13 +26,20 @@ export async function scrape(source) {
 
     jobs.push({
       title: text(cells[0]),
-      url: href ? new URL(decode(href[1]), ORIGIN).href : source.url,
+      url: href ? new URL(decode(href[1]), ORIGIN).href : sourceUrl,
       published: findDate(text(cells[2])),
       deadline: findDate(text(cells[4])),
       reference: `Ε.Ε. ${gazette} / γνωστοποίηση ${notification}`,
     });
   }
 
-  if (jobs.length === 0) throw new Error('ΕΔΥ table parsed as empty — check the selectors');
+  if (jobs.length === 0) {
+    if (NO_DOCUMENTS_RE.test(body[1])) return [];
+    throw new Error('ΕΔΥ table parsed as empty — check the selectors');
+  }
   return jobs;
+}
+
+export async function scrape(source) {
+  return parse(await get(source.url, { timeout: source.timeout }), source.url);
 }

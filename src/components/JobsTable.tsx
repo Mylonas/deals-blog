@@ -30,6 +30,10 @@ export type Job = {
   url: string;
   published: string | null;
   deadline: string | null;
+  /** Cyprus wall-clock HH:MM printed beside the deadline, when there is one. */
+  deadlineTime?: string;
+  /** The notice explicitly stays open until the post is filled. */
+  openUntilFilled?: boolean;
   reference: string | null;
   deadlineFrom?: string;
   /** Absent on data scraped before the map was added — treat as unplaced. */
@@ -38,7 +42,33 @@ export type Job = {
   scale?: string;
 };
 
-export type JobsData = { fetchedAt: string; count: number; jobs: Job[] };
+export type JobsData = { fetchedAt: string; count: number; jobs: Job[]; notStated?: Job[] };
+
+/** Which organisations were checked, and how (built by scripts/jobs/build-orgs.mjs). */
+export type OrgsData = {
+  direct: { name: string; url?: string }[];
+  via: { org: string; orgEn?: string; via: string }[];
+  noPage: { org: string; orgEn?: string; url?: string }[];
+  unreachable: { name: string; url?: string }[];
+};
+
+/** Today's date and time in Cyprus, whatever the reader's timezone is. */
+function nicosiaNow(now = new Date()) {
+  const p = Object.fromEntries(
+    new Intl.DateTimeFormat("en-GB", {
+      timeZone: "Asia/Nicosia", year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", hourCycle: "h23",
+    }).formatToParts(now).map((x) => [x.type, x.value]),
+  );
+  return { date: `${p.year}-${p.month}-${p.day}`, time: `${p.hour}:${p.minute}` };
+}
+
+/** A date with no time runs to the end of that day; with a time, to that minute. */
+function isPast(job: Pick<Job, "deadline" | "deadlineTime">, n: { date: string; time: string }) {
+  if (!job.deadline) return false;
+  if (job.deadline < n.date) return true;
+  return job.deadline === n.date && !!job.deadlineTime && job.deadlineTime < n.time;
+}
 
 /**
  * Whether a post goes through the ΕΔΥ general written examination before the
@@ -88,7 +118,13 @@ const T: Record<Lang, Record<string, string>> = {
     clear: "Clear filters", none: "No positions match your filters.",
     showing: "Showing", of: "of", updated: "Updated", noDeadline: "—",
     closingSoon: "closes in", days: "days", today: "closes today",
-    withDeadline: "With a stated deadline only",
+    notStatedTitle: "Closing date not stated, check the announcement",
+    notStatedIntro: "Recently published; no closing date could be read from the notice. Not counted as open positions above.",
+    published: "Published", openUntilFilled: "Open until filled",
+    orgsTitle: "Organisations checked", orgsDirect: "Covered directly", orgsVia: "Covered via another body",
+    orgsNoPage: "No fixed vacancies page, where to look", orgsDown: "Currently unreachable",
+    orgsNoPageHelp: "These organisations advertise posts through the Public Service Commission, the Official Gazette or the press. Check their own site:",
+    orgsDownHelp: "The site did not answer, or refuses automated access; their posts may be missing above.",
     note: "Positions are listed in Greek, as published by each employer.",
     exam: "Written exam", examRequired: "Exam required first", examNone: "No general exam",
     examUnknown: "Check the notice", examTag: "Exam", checkTag: "Check notice",
@@ -102,7 +138,13 @@ const T: Record<Lang, Record<string, string>> = {
     clear: "Καθαρισμός", none: "Καμία θέση με αυτά τα κριτήρια.",
     showing: "Εμφάνιση", of: "από", updated: "Ενημέρωση", noDeadline: "—",
     closingSoon: "λήγει σε", days: "μέρες", today: "λήγει σήμερα",
-    withDeadline: "Μόνο με δηλωμένη προθεσμία",
+    notStatedTitle: "Δεν δηλώνεται ημερομηνία λήξης, δείτε την ανακοίνωση",
+    notStatedIntro: "Πρόσφατες αναρτήσεις· δεν διαβάστηκε προθεσμία από την ανακοίνωση. Δεν προσμετρούνται στις ανοικτές θέσεις παραπάνω.",
+    published: "Ανάρτηση", openUntilFilled: "Ανοικτή μέχρι πλήρωση",
+    orgsTitle: "Οργανισμοί που ελέγχθηκαν", orgsDirect: "Καλύπτονται άμεσα", orgsVia: "Καλύπτονται μέσω άλλου φορέα",
+    orgsNoPage: "Χωρίς σταθερή σελίδα θέσεων, πού να ψάξετε", orgsDown: "Προς το παρόν μη προσβάσιμοι",
+    orgsNoPageHelp: "Οι οργανισμοί αυτοί αναρτούν θέσεις μέσω της Επιτροπής Δημόσιας Υπηρεσίας, της Επίσημης Εφημερίδας ή του Τύπου. Ελέγξτε τον δικό τους ιστότοπο:",
+    orgsDownHelp: "Ο ιστότοπος δεν απάντησε ή δεν επιτρέπει αυτοματοποιημένη πρόσβαση· οι θέσεις τους ενδέχεται να λείπουν παραπάνω.",
     note: "Οι θέσεις παρατίθενται όπως δημοσιεύονται από κάθε εργοδότη.",
     exam: "Γραπτή εξέταση", examRequired: "Απαιτείται εξέταση πρώτα", examNone: "Χωρίς γενική εξέταση",
     examUnknown: "Βλ. προκήρυξη", examTag: "Εξέταση", checkTag: "Βλ. προκήρυξη",
@@ -116,7 +158,13 @@ const T: Record<Lang, Record<string, string>> = {
     clear: "Сбросить", none: "Нет вакансий по этим фильтрам.",
     showing: "Показано", of: "из", updated: "Обновлено", noDeadline: "—",
     closingSoon: "до закрытия", days: "дн.", today: "закрывается сегодня",
-    withDeadline: "Только с указанным сроком",
+    notStatedTitle: "Срок подачи не указан, смотрите объявление",
+    notStatedIntro: "Недавние публикации; срок в объявлении прочитать не удалось. В число открытых вакансий выше не входят.",
+    published: "Опубликовано", openUntilFilled: "Открыто до заполнения",
+    orgsTitle: "Проверенные организации", orgsDirect: "Проверяются напрямую", orgsVia: "Через другой орган",
+    orgsNoPage: "Нет постоянной страницы вакансий, где искать", orgsDown: "Сейчас недоступны",
+    orgsNoPageHelp: "Эти организации публикуют вакансии через Комиссию по государственной службе, Официальный вестник или прессу. Смотрите их собственный сайт:",
+    orgsDownHelp: "Сайт не ответил или не пускает автоматические запросы; их вакансий выше может не хватать.",
     note: "Вакансии приводятся на греческом языке, как их публикует работодатель.",
     exam: "Письменный экзамен", examRequired: "Сначала нужен экзамен", examNone: "Без общего экзамена",
     examUnknown: "См. объявление", examTag: "Экзамен", checkTag: "См. объявление",
@@ -146,28 +194,28 @@ const DISTRICTS: Record<string, Record<Lang, string>> = {
 
 const PAGE_SIZE = 40;
 
-function daysUntil(date: string) {
-  return Math.round((Date.parse(date) - Date.now()) / 86_400_000);
+function daysUntil(date: string, today: string) {
+  return Math.round((Date.parse(date) - Date.parse(today)) / 86_400_000);
 }
 
-export default function JobsTable({ data: rawData, lang }: { data: JobsData; lang: Lang }) {
+export default function JobsTable({ data: rawData, orgs, lang }: { data: JobsData; orgs?: OrgsData; lang: Lang }) {
   const t = T[lang];
-  // Hide jobs whose deadline is before today (Asia/Nicosia), computed in the
-  // browser so the static page never shows expired posts between refreshes.
-  const [today, setToday] = useState<string | null>(null);
+  // Hide jobs whose deadline has passed in Asia/Nicosia, computed in the
+  // browser so the static page never shows an expired post between refreshes.
+  const [now, setNow] = useState<{ date: string; time: string } | null>(null);
   useEffect(() => {
-    setToday(new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Nicosia" }).format(new Date()));
+    setNow(nicosiaNow());
   }, []);
   const data = useMemo<JobsData>(
-    () => (today ? { ...rawData, jobs: rawData.jobs.filter((j) => !j.deadline || j.deadline.slice(0, 10) >= today) } : rawData),
-    [rawData, today],
+    () => (now ? { ...rawData, jobs: rawData.jobs.filter((j) => !isPast(j, now)) } : rawData),
+    [rawData, now],
   );
+  const today = now?.date ?? nicosiaNow().date;
   const [q, setQ] = useState("");
   const [sector, setSector] = useState("");
   const [district, setDistrict] = useState("");
   const [employer, setEmployer] = useState("");
   const [exam, setExam] = useState<"" | ExamStatus>("");
-  const [datedOnly, setDatedOnly] = useState(false);
   const [sort, setSort] = useState<"deadline" | "employer" | "newest">("deadline");
   const [page, setPage] = useState(1);
   // A town name, PANCYPRUS_PLACE, or null for everywhere. Separate from the
@@ -204,7 +252,6 @@ export default function JobsTable({ data: rawData, lang }: { data: JobsData; lan
       if (district && job.district !== district && job.district !== "pancyprus") return false;
       if (employer && job.employer !== employer) return false;
       if (exam && classifyExam(job) !== exam) return false;
-      if (datedOnly && !job.deadline) return false;
       // The island-wide chip is the complement of the pins: a post with no town
       // is not shown anywhere on the map, so this is the only way to reach it.
       if (place === PANCYPRUS_PLACE && (job.locations ?? []).length > 0) return false;
@@ -222,11 +269,24 @@ export default function JobsTable({ data: rawData, lang }: { data: JobsData; lan
       if (b.deadline) return 1;
       return a.employer.localeCompare(b.employer, "el");
     });
-  }, [data.jobs, q, sector, district, employer, exam, datedOnly, place, sort]);
+  }, [data.jobs, q, sector, district, employer, exam, place, sort]);
 
   const visible = filtered.slice(0, page * PAGE_SIZE);
+
+  // Recently published posts whose closing date could not be read. Same search
+  // and dropdown filters as the list above, but never counted as open positions.
+  const notStated = useMemo(() => {
+    const needle = q.trim().toLowerCase();
+    return (rawData.notStated ?? []).filter((job) => {
+      if (sector && job.sector !== sector) return false;
+      if (district && job.district !== district && job.district !== "pancyprus") return false;
+      if (employer && job.employer !== employer) return false;
+      if (needle && !`${job.title} ${job.employer}`.toLowerCase().includes(needle)) return false;
+      return true;
+    });
+  }, [rawData.notStated, q, sector, district, employer]);
   const reset = () => {
-    setQ(""); setSector(""); setDistrict(""); setEmployer(""); setExam(""); setDatedOnly(false); setPlace(null); setPage(1);
+    setQ(""); setSector(""); setDistrict(""); setEmployer(""); setExam(""); setPlace(null); setPage(1);
   };
 
   return (
@@ -299,10 +359,6 @@ export default function JobsTable({ data: rawData, lang }: { data: JobsData; lan
           <option value="employer">{t.sortEmployer}</option>
           <option value="newest">{t.sortNewest}</option>
         </select>
-        <label className="flex items-center gap-2 cursor-pointer">
-          <input type="checkbox" checked={datedOnly} onChange={(e) => { setDatedOnly(e.target.checked); setPage(1); }} />
-          {t.withDeadline}
-        </label>
         <button onClick={reset} className="inline-flex items-center min-h-[44px] px-2 text-blue-700 dark:text-blue-400 underline">{t.clear}</button>
       </div>
 
@@ -322,7 +378,7 @@ export default function JobsTable({ data: rawData, lang }: { data: JobsData; lan
             </thead>
             <tbody>
               {visible.map((job) => {
-                const left = job.deadline ? daysUntil(job.deadline) : null;
+                const left = job.deadline ? daysUntil(job.deadline, today) : null;
                 const urgent = left !== null && left <= 7;
                 const ex = classifyExam(job);
                 return (
@@ -360,7 +416,8 @@ export default function JobsTable({ data: rawData, lang }: { data: JobsData; lan
                       {job.scale ?? parseScale(job.title) ?? "—"}
                     </td>
                     <td className={`py-2.5 whitespace-nowrap tabular-nums ${urgent ? "text-red-600 dark:text-red-400 font-semibold" : ""}`}>
-                      {job.deadline ?? t.noDeadline}
+                      {job.deadline ?? (job.openUntilFilled ? t.openUntilFilled : t.noDeadline)}
+                      {job.deadline && job.deadlineTime && <span className="block text-xs font-normal">{job.deadlineTime}</span>}
                       {left !== null && left >= 0 && left <= 7 && (
                         <span className="block text-xs font-normal">
                           {left === 0 ? t.today : `${t.closingSoon} ${left} ${t.days}`}
@@ -386,8 +443,72 @@ export default function JobsTable({ data: rawData, lang }: { data: JobsData; lan
         </div>
       )}
 
+      {notStated.length > 0 && (
+        <section className="mt-10" aria-labelledby="not-stated-heading">
+          <h2 id="not-stated-heading" className="text-lg font-semibold mb-1">{t.notStatedTitle}</h2>
+          <p className="text-sm text-gray-600 dark:text-gray-400 mb-3">{t.notStatedIntro}</p>
+          <ul className="text-sm divide-y divide-gray-200 dark:divide-gray-800 border-y border-gray-200 dark:border-gray-800">
+            {notStated.map((job) => (
+              <li key={job.id} className="py-2 flex flex-wrap gap-x-3 gap-y-1">
+                <span className="text-gray-600 dark:text-gray-400">{job.employer}</span>
+                <a href={job.url} target="_blank" rel="noopener noreferrer" className="text-blue-700 dark:text-blue-400 hover:underline">
+                  {job.title}
+                </a>
+                {job.published && (
+                  <span className="text-xs text-gray-600 dark:text-gray-400 tabular-nums">{t.published} {job.published}</span>
+                )}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <p className="text-xs text-gray-600 dark:text-gray-400 mt-6">{t.note}</p>
       <p className="text-xs text-gray-600 dark:text-gray-400 mt-2">{t.examNote}</p>
+
+      {orgs && (
+        <details className="mt-8 text-sm">
+          <summary className="cursor-pointer font-semibold min-h-[44px] flex items-center">
+            {t.orgsTitle} ({orgs.direct.length + orgs.via.length + orgs.noPage.length + orgs.unreachable.length})
+          </summary>
+          <div className="mt-2 space-y-4">
+            <OrgGroup title={`${t.orgsDirect} (${orgs.direct.length})`}>
+              {orgs.direct.map((o) => <OrgItem key={o.name} name={o.name} url={o.url} />)}
+            </OrgGroup>
+            <OrgGroup title={`${t.orgsVia} (${orgs.via.length})`}>
+              {orgs.via.map((o) => <li key={o.org}>{lang === "el" ? o.org : o.orgEn ?? o.org} <span className="text-gray-600 dark:text-gray-400">· {o.via}</span></li>)}
+            </OrgGroup>
+            <OrgGroup title={`${t.orgsNoPage} (${orgs.noPage.length})`} help={t.orgsNoPageHelp}>
+              {orgs.noPage.map((o) => <OrgItem key={o.org} name={lang === "el" ? o.org : o.orgEn ?? o.org} url={o.url} />)}
+            </OrgGroup>
+            <OrgGroup title={`${t.orgsDown} (${orgs.unreachable.length})`} help={t.orgsDownHelp}>
+              {orgs.unreachable.map((o) => <OrgItem key={o.name} name={o.name} url={o.url} />)}
+            </OrgGroup>
+          </div>
+        </details>
+      )}
     </div>
+  );
+}
+
+function OrgGroup({ title, help, children }: { title: string; help?: string; children: React.ReactNode }) {
+  return (
+    <div>
+      <h3 className="font-medium">{title}</h3>
+      {help && <p className="text-xs text-gray-600 dark:text-gray-400 mb-1">{help}</p>}
+      <ul className="columns-1 sm:columns-2 gap-6 list-disc pl-5">{children}</ul>
+    </div>
+  );
+}
+
+function OrgItem({ name, url }: { name: string; url?: string }) {
+  return (
+    <li>
+      {url ? (
+        <a href={url} target="_blank" rel="noopener noreferrer" className="text-blue-700 dark:text-blue-400 hover:underline">{name}</a>
+      ) : (
+        name
+      )}
+    </li>
   );
 }

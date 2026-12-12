@@ -1,6 +1,7 @@
 import ToolPage from "@/components/ToolPage";
-import JobsTable, { type JobsData } from "@/components/JobsTable";
+import JobsTable, { type JobsData, type OrgsData } from "@/components/JobsTable";
 import data from "@/data/public-jobs.json";
+import orgs from "@/data/public-jobs-orgs.json";
 
 export const metadata = {
   robots: { index: false, follow: false },
@@ -10,16 +11,17 @@ export const metadata = {
 };
 
 export default function PublicJobsRu() {
+  const sourceCount = ((data as any).sources ?? []).length;
   return (
     <ToolPage
       lang="ru"
       tool="jobs"
       title="Вакансии госсектора Кипра"
       updatedAt={(data as any).updatedAt ?? (data as any).fetchedAt}
-      source={{ label: "62 официальных источника" }}
+      source={{ label: `${sourceCount} официальных источников` }}
       wide
       details={<p>
-        Все открытые вакансии государственного сектора Кипра из 62 официальных
+        Все открытые вакансии государственного сектора Кипра из {sourceCount} официальных
         источников: конкурсы госслужбы (ΕΔΥ), полугосударственные организации
         (Cyta, ΑΗΚ, Управление портов, ΟΚΥπΥ, ΟΑΥ, регулирующие органы),
         государственные университеты, научные центры (Институт неврологии и
@@ -32,7 +34,7 @@ export default function PublicJobsRu() {
         })}.
       </p>}
     >
-      <JobsTable data={data as unknown as JobsData} lang="ru" />
+      <JobsTable data={data as unknown as JobsData} orgs={orgs as unknown as OrgsData} lang="ru" />
 
       <p className="text-sm text-gray-600 dark:text-gray-400 mt-8">
         Юридически обязательным источником остаётся Официальная газета Республики

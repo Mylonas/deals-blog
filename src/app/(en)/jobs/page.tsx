@@ -1,6 +1,7 @@
 import ToolPage from "@/components/ToolPage";
-import JobsTable, { type JobsData } from "@/components/JobsTable";
+import JobsTable, { type JobsData, type OrgsData } from "@/components/JobsTable";
 import data from "@/data/public-jobs.json";
+import orgs from "@/data/public-jobs-orgs.json";
 
 export const metadata = {
   robots: { index: false, follow: false },
@@ -10,16 +11,17 @@ export const metadata = {
 };
 
 export default function PublicJobsEN() {
+  const sourceCount = ((data as any).sources ?? []).length;
   return (
     <ToolPage
       lang="en"
       tool="jobs"
       title="Cyprus Public Sector Jobs"
       updatedAt={(data as any).updatedAt ?? (data as any).fetchedAt}
-      source={{ label: "62 official sources" }}
+      source={{ label: `${sourceCount} official sources` }}
       wide
       details={<p>
-        Every open public-sector vacancy in Cyprus, gathered from 62 official sources:
+        Every open public-sector vacancy in Cyprus, gathered from {sourceCount} official sources:
         the civil service competitions published by the ΕΔΥ, the semi-government
         organisations (Cyta, ΑΗΚ, Αρχή Λιμένων, ΟΚΥπΥ, ΟΑΥ, the regulators), the
         public universities, the research institutes (Ινστιτούτο Νευρολογίας και
@@ -31,7 +33,7 @@ export default function PublicJobsEN() {
         })}.
       </p>}
     >
-      <JobsTable data={data as unknown as JobsData} lang="en" />
+      <JobsTable data={data as unknown as JobsData} orgs={orgs as unknown as OrgsData} lang="en" />
 
       <p className="text-sm text-gray-600 dark:text-gray-400 mt-8">
         The legally binding source is always the Επίσημη Εφημερίδα της Δημοκρατίας,
