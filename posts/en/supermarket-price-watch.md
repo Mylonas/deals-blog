@@ -2,7 +2,7 @@
 hidden: true
 title: "Cyprus Supermarket Price Watch — 10 Household Staples"
 date: "2026-06-28"
-updated: "2026-12-11"
+updated: "2026-12-12"
 category: "Food & Drink"
 summary: "Live prices for 10 essential household products tracked across all major Cyprus supermarkets. Updated 4× daily from the official e-kalathi.gov.cy price observatory."
 pinned: false
@@ -12,7 +12,7 @@ Live prices for the 10 most-bought household staples in Cyprus, sourced from the
 
 <!-- PRICES_START -->
 
-> Updated 11 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
+> Updated 12 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
 
 | Staple | Cheapest Price | Brand |
 |---------|---------|--------|
