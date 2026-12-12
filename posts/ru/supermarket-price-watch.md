@@ -19,7 +19,7 @@ pinned: false
 | Свежее молоко 1L | **[€1.29](https://www.e-kalathi.gov.cy/product-information/30)** | Charalambides |
 | Яйца | **[€3.89](https://www.e-kalathi.gov.cy/product-information/413)** | Nikiforou |
 | Халлуми 200г | **[€1.79](https://www.e-kalathi.gov.cy/product-information/254)** | Charalambides Christis |
-| Спагетти 500г | **[€0.93](https://www.e-kalathi.gov.cy/product-information/1069)** | Mitsides |
+| Спагетти 500г | **[€0.89](https://www.e-kalathi.gov.cy/product-information/1069)** | Mitsides |
 | Оливковое масло 1L | **[€3.84](https://www.e-kalathi.gov.cy/product-information/904)** | Despina |
 | Вода 1.5L ×6 | **[€1.99](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
 | Йогурт 450г | **[€1.59](https://www.e-kalathi.gov.cy/product-information/303)** | Charalambides Christis |
