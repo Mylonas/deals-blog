@@ -1,0 +1,84 @@
+name: Update jobs dev page
+
+# Daily refresh of https://jobs-dev.deals-blog.pages.dev (branch jobs-dev).
+# The schedule only fires from master; the workflow itself checks out and
+# commits to jobs-dev, and never touches master/dev data or production.
+on:
+  schedule:
+    - cron: "20 4 * * *"   # 06:20 Cyprus
+  workflow_dispatch:
+
+concurrency:
+  group: update-jobs-dev
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout jobs-dev
+        uses: actions/checkout@v4
+        with:
+          ref: jobs-dev
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      - name: Scrape public-sector vacancies
+        run: |
+          BEFORE=$(node -p "require('./src/data/public-jobs.json').jobs.length")
+          echo "BEFORE=$BEFORE" >> "$GITHUB_ENV"
+          npm run jobs
+          AFTER=$(node -p "require('./src/data/public-jobs.json').jobs.length")
+          echo "Jobs before: $BEFORE, after: $AFTER"
+          if [ "$AFTER" -eq 0 ] && [ "$BEFORE" -gt 0 ]; then
+            echo "::error::Job count dropped to 0 (was $BEFORE) - refusing to commit."
+            git checkout -- src/data
+            exit 1
+          fi
+        timeout-minutes: 30
+
+      - name: Commit data to jobs-dev
+        run: |
+          git config user.name "DealsHub Bot"
+          git config user.email "bot@dealshub.cy"
+          FILES="src/data/public-jobs.json src/data/public-jobs-seen.json src/data/public-jobs-pdf-cache.json src/data/public-jobs-review.json src/data/public-jobs-orgs.json"
+          SNAP="$(mktemp -d)"
+          mkdir -p "$SNAP/src/data"
+          for f in $FILES; do [ -e "$f" ] && cp "$f" "$SNAP/$f"; done
+          for attempt in 1 2 3 4 5 6; do
+            git fetch origin jobs-dev
+            git reset --hard origin/jobs-dev
+            for f in $FILES; do [ -e "$SNAP/$f" ] && cp "$SNAP/$f" "$f"; done
+            git add -- $FILES
+            if git diff --cached --quiet; then echo "No data changes."; exit 0; fi
+            git commit -m "chore(jobs-dev): refresh public-sector jobs $(date +'%Y-%m-%d')"
+            if git push origin HEAD:jobs-dev; then exit 0; fi
+            sleep $(( RANDOM % 20 + 5 ))
+          done
+          echo "::error::Could not push to jobs-dev"; exit 1
+
+      - name: Build
+        run: npm run build
+        env:
+          NEXT_PUBLIC_SITE_NAME: Mouxti
+          NEXT_PUBLIC_SITE_URL: https://jobs-dev.deals-blog.pages.dev
+
+      - name: Deploy to Cloudflare Pages (jobs-dev preview)
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy out --project-name=deals-blog --branch=jobs-dev
