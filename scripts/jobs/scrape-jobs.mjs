@@ -243,8 +243,8 @@ async function main() {
 
   const sorter = (a, b) => a.employer.localeCompare(b.employer, 'el') || a.title.localeCompare(b.title, 'el');
   const everything = [...fresh, ...carried];
-  const jobs = everything.filter((job) => classify(job, now) === 'main').sort(sorter);
-  const notStated = everything.filter((job) => classify(job, now) === 'notStated').sort(sorter);
+  let jobs = everything.filter((job) => classify(job, now) === 'main').sort(sorter);
+  let notStated = everything.filter((job) => classify(job, now) === 'notStated').sort(sorter);
   const kept = new Map(results.map((r) => [r.source.id, jobs.filter((job) => job.sourceId === r.source.id).length]));
   const keptNotStated = new Map(
     results.map((r) => [r.source.id, notStated.filter((job) => job.sourceId === r.source.id).length]),
@@ -266,6 +266,13 @@ async function main() {
   );
   for (const [id] of closed) seen[id].closed = fetchedAt;
 
+  // --only run: keep every other source's rows from the previous file instead of dropping them.
+  const prevSources = only ? (previous.sources ?? []).filter((s) => !only.includes(s.id)) : [];
+  if (only) {
+    const others = (list) => (list ?? []).filter((job) => !only.includes(job.sourceId));
+    jobs = [...others(previous.jobs), ...jobs].sort(sorter);
+    notStated = [...others(previous.notStated), ...notStated].sort(sorter);
+  }
   await mkdir(DATA_DIR, { recursive: true });
   await writeFile(
     JOBS_FILE,
@@ -274,7 +281,7 @@ async function main() {
         fetchedAt,
         count: jobs.length,
         notStatedCount: notStated.length,
-        sources: results.map((r) => ({
+        sources: [...prevSources, ...results.map((r) => ({
           id: r.source.id,
           name: r.source.name,
           // Rows the source itself returned this run, before the open/closed filters.
@@ -288,7 +295,7 @@ async function main() {
           ...(r.blocked ? { blocked: true } : {}),
           // Errored this run, but its prior openings were kept rather than dropped.
           ...((r.error || r.jobs.length === 0) && (kept.get(r.source.id) ?? 0) + (keptNotStated.get(r.source.id) ?? 0) > 0 ? { carriedForward: true } : {}),
-        })),
+        }))],
         jobs,
         notStated,
       },
