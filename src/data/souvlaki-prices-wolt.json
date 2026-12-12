@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:24:27.035Z",
+  "updatedAt": "2026-12-12T08:22:21.432Z",
   "cities": [
     {
       "key": "nicosia",
@@ -4430,28 +4430,68 @@
           "open": false
         },
         {
-          "name": "Rastoni Mezedopoleio",
-          "slug": "rastoni-mezedopoleio",
-          "address": "Georgiou Gennadiou 2",
-          "lat": 34.6760391170496,
-          "lng": 33.04405392709407,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/rastoni-mezedopoleio",
+          "name": "Souvlakia Orphanides",
+          "slug": "orphanides-souvlakia",
+          "address": "Agias Zonis 57 D",
+          "lat": 34.68830136013712,
+          "lng": 33.04433218657002,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/orphanides-souvlakia",
           "prices": {
-            "porkchop": 15,
-            "souvlaki": 7
+            "porkchop": 12,
+            "mix": 7,
+            "mixLarge": 8,
+            "chicken": 7.5,
+            "chickenLarge": 9.5,
+            "souvlaki": 7,
+            "souvlakiLarge": 8
           },
           "items": {
             "porkchop": {
-              "name": "Μπριζόλα Χοιρινή (Jumbo)",
-              "cat": "κυριως",
-              "desc": "Πατάτες, ντομάτα, αγγούρι, μαρούλι",
-              "price": 15
+              "name": "Pork Chop",
+              "cat": "cyprus pittas",
+              "desc": "Served with pitta bread, fries, tomato and cucumber",
+              "price": 12
             },
-            "souvlaki": {
-              "name": "Πίτα Χοιρινό Σουβλάκι",
-              "cat": "κυριως",
+            "mix": {
+              "name": "Mix Pork Souvlaki Pita",
+              "cat": "cyprus pittas",
               "desc": "",
               "price": 7,
+              "tier": "generic"
+            },
+            "mixLarge": {
+              "name": "Mix Pork Souvlaki Pita",
+              "cat": "cyprus pittas",
+              "desc": "",
+              "price": 8,
+              "tier": "generic"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Pita ",
+              "cat": "cyprus pittas",
+              "desc": "",
+              "price": 7.5,
+              "tier": "generic"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Pita ",
+              "cat": "cyprus pittas",
+              "desc": "",
+              "price": 9.5,
+              "tier": "generic"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Pita ",
+              "cat": "cyprus pittas",
+              "desc": "",
+              "price": 7,
+              "tier": "generic"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Pita ",
+              "cat": "cyprus pittas",
+              "desc": "",
+              "price": 8,
               "tier": "generic"
             }
           },
@@ -4526,68 +4566,28 @@
           "open": false
         },
         {
-          "name": "Souvlakia Orphanides",
-          "slug": "orphanides-souvlakia",
-          "address": "Agias Zonis 57 D",
-          "lat": 34.68830136013712,
-          "lng": 33.04433218657002,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/orphanides-souvlakia",
+          "name": "Rastoni Mezedopoleio",
+          "slug": "rastoni-mezedopoleio",
+          "address": "Georgiou Gennadiou 2",
+          "lat": 34.6760391170496,
+          "lng": 33.04405392709407,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/rastoni-mezedopoleio",
           "prices": {
-            "porkchop": 12,
-            "mix": 7,
-            "mixLarge": 8,
-            "chicken": 7.5,
-            "chickenLarge": 9.5,
-            "souvlaki": 7,
-            "souvlakiLarge": 8
+            "porkchop": 15,
+            "souvlaki": 7
           },
           "items": {
             "porkchop": {
-              "name": "Pork Chop",
-              "cat": "cyprus pittas",
-              "desc": "Served with pitta bread, fries, tomato and cucumber",
-              "price": 12
-            },
-            "mix": {
-              "name": "Mix Pork Souvlaki Pita",
-              "cat": "cyprus pittas",
-              "desc": "",
-              "price": 7,
-              "tier": "generic"
-            },
-            "mixLarge": {
-              "name": "Mix Pork Souvlaki Pita",
-              "cat": "cyprus pittas",
-              "desc": "",
-              "price": 8,
-              "tier": "generic"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki Pita ",
-              "cat": "cyprus pittas",
-              "desc": "",
-              "price": 7.5,
-              "tier": "generic"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Pita ",
-              "cat": "cyprus pittas",
-              "desc": "",
-              "price": 9.5,
-              "tier": "generic"
+              "name": "Μπριζόλα Χοιρινή (Jumbo)",
+              "cat": "κυριως",
+              "desc": "Πατάτες, ντομάτα, αγγούρι, μαρούλι",
+              "price": 15
             },
             "souvlaki": {
-              "name": "Pork Souvlaki Pita ",
-              "cat": "cyprus pittas",
+              "name": "Πίτα Χοιρινό Σουβλάκι",
+              "cat": "κυριως",
               "desc": "",
               "price": 7,
-              "tier": "generic"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Pita ",
-              "cat": "cyprus pittas",
-              "desc": "",
-              "price": 8,
               "tier": "generic"
             }
           },
@@ -4859,6 +4859,74 @@
           "open": false
         },
         {
+          "name": "Christakis Kebab",
+          "slug": "christakis-kebab",
+          "address": "Annis Marias 1",
+          "lat": 34.68750029,
+          "lng": 33.02143509,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/christakis-kebab",
+          "prices": {
+            "porkchop": 16,
+            "souvlaki": 7.5,
+            "souvlakiLarge": 9,
+            "mix": 7.5,
+            "mixLarge": 9,
+            "chicken": 7.5,
+            "chickenLarge": 9
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα Μερίδα",
+              "cat": "μεριδες",
+              "desc": "",
+              "price": 16
+            },
+            "souvlaki": {
+              "name": "Χοιρινό Σουβλάκι στην Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Χοιρινό Σουβλάκι στην Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "ΜΙΧ Χοιρινό Σουβλάκι & Σεφταλιά στην Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "ΜΙΧ Χοιρινό Σουβλάκι & Σεφταλιά στην Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Κοτόπουλο Σουβλάκι στην Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Κοτόπουλο Σουβλάκι στην Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "",
+              "price": 9,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
           "name": "Streat Grill",
           "slug": "streat-grill",
           "address": "This is a virtual venue",
@@ -4968,74 +5036,6 @@
               "tier": "cypriot"
             }
           },
-          "open": true
-        },
-        {
-          "name": "Christakis Kebab",
-          "slug": "christakis-kebab",
-          "address": "Annis Marias 1",
-          "lat": 34.68750029,
-          "lng": 33.02143509,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/christakis-kebab",
-          "prices": {
-            "porkchop": 16,
-            "souvlaki": 7.5,
-            "souvlakiLarge": 9,
-            "mix": 7.5,
-            "mixLarge": 9,
-            "chicken": 7.5,
-            "chickenLarge": 9
-          },
-          "items": {
-            "porkchop": {
-              "name": "Μπριζόλα Μερίδα",
-              "cat": "μεριδες",
-              "desc": "",
-              "price": 16
-            },
-            "souvlaki": {
-              "name": "Χοιρινό Σουβλάκι στην Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "",
-              "price": 7.5,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Χοιρινό Σουβλάκι στην Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "",
-              "price": 9,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "ΜΙΧ Χοιρινό Σουβλάκι & Σεφταλιά στην Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "",
-              "price": 7.5,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "ΜΙΧ Χοιρινό Σουβλάκι & Σεφταλιά στην Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "",
-              "price": 9,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Κοτόπουλο Σουβλάκι στην Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "",
-              "price": 7.5,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Κοτόπουλο Σουβλάκι στην Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "",
-              "price": 9,
-              "tier": "cypriot"
-            }
-          },
           "open": false
         },
         {
@@ -5082,19 +5082,12 @@
           "lng": 33.02500526,
           "url": "https://wolt.com/en/cyp/limassol/restaurant/romios-kebab-cy",
           "prices": {
-            "porkchop": 16,
             "chicken": 8.25,
             "chickenLarge": 10.2,
             "souvlaki": 7.95,
             "souvlakiLarge": 9.9
           },
           "items": {
-            "porkchop": {
-              "name": "Pork Chop Portion",
-              "cat": "portions",
-              "desc": "Served with fries, salad and cypriot pita",
-              "price": 16
-            },
             "chicken": {
               "name": "Chicken Souvlaki in Cypriot Pita",
               "cat": "cypriot pita",
@@ -5121,6 +5114,271 @@
               "cat": "cypriot pita",
               "desc": "Onion, parsley, cabbage, tomato, cucumber. Half pita includes 1 skewer, regular pita includes 2 skewers and large pita includes 3 skewers",
               "price": 9.9,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Orexi Na Exeis",
+          "slug": "orexi-na-exeis",
+          "address": "Grigori Afxentiou & Eptanisou ",
+          "lat": 34.69757425,
+          "lng": 33.04894711,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/orexi-na-exeis",
+          "prices": {
+            "porkchop": 17,
+            "souvlaki": 8,
+            "souvlakiLarge": 10,
+            "chicken": 8.5,
+            "chickenLarge": 10.5,
+            "mix": 8,
+            "mixLarge": 10
+          },
+          "items": {
+            "porkchop": {
+              "name": "Χοιρινή Μπριζόλα Μερίδα",
+              "cat": "μεριδες",
+              "desc": "",
+              "price": 17
+            },
+            "souvlaki": {
+              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα Κανονική",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 10,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλου Κυπριακή Πιτα Κανονική",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Σουβλάκι Κοτόπουλου Κυπριακή Πιτα Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 10.5,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Μιξ Χοιρινό Κυπριακή Πίτα Κανονική",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Μιξ Χοιρινό Κυπριακή Πίτα  Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 10,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "To Agrinio Kebab",
+          "slug": "to-agrinio-kebab",
+          "address": "Agias Sofias 93a",
+          "lat": 34.6859983,
+          "lng": 33.018122,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/to-agrinio-kebab",
+          "prices": {
+            "souvlaki": 8,
+            "souvlakiLarge": 10,
+            "chicken": 8,
+            "chickenLarge": 10,
+            "mix": 8,
+            "mixLarge": 10
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
+              "price": 10,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
+              "price": 10,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Μιξ Κοτόπουλο Κυπριακή Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Μιξ Κοτόπουλο Κυπριακή Πίτα",
+              "cat": "κυπριακες πιτες",
+              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
+              "price": 10,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Souvlakia Xavouzas",
+          "slug": "souvlakia-xavouzas",
+          "address": "111, Nikou Patixi ",
+          "lat": 34.69198114,
+          "lng": 33.01606966,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/souvlakia-xavouzas",
+          "prices": {
+            "porkchop": 16.5,
+            "souvlaki": 8,
+            "souvlakiLarge": 10.5,
+            "chicken": 8.5,
+            "chickenLarge": 11,
+            "mix": 8,
+            "mixLarge": 10.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Χοιρινή Μπριζόλα Μερίδα",
+              "cat": "μεριδες",
+              "desc": "",
+              "price": 16.5
+            },
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 10.5,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 11,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Χοιρινό Μιξ Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Χοιρινό Μιξ Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 10.5,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Oraios Trellos Taverna",
+          "slug": "oraios-trellos-taverna",
+          "address": "Kallikrati 43 & Frinis 1, Apostolon Petrou & Pavlou",
+          "lat": 34.69081256,
+          "lng": 33.0305893,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/oraios-trellos-taverna",
+          "prices": {
+            "porkchop": 16.5,
+            "souvlaki": 8,
+            "souvlakiLarge": 10,
+            "mix": 8,
+            "mixLarge": 10,
+            "chicken": 8.5,
+            "chickenLarge": 10.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα Χοιρινή Μερίδα",
+              "cat": "μεριδες - ποικιλιες",
+              "desc": "Σαλατα.πατατες",
+              "price": 16.5
+            },
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
+              "cat": "κυπριακες πιττες",
+              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
+              "cat": "κυπριακες πιττες",
+              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "price": 10,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Σιεφταλιά Χοιρινή Κυπριακή Πίτα",
+              "cat": "κυπριακες πιττες",
+              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Σιεφταλιά Χοιρινή Κυπριακή Πίτα",
+              "cat": "κυπριακες πιττες",
+              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "price": 10,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
+              "cat": "κυπριακες πιττες",
+              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
+              "cat": "κυπριακες πιττες",
+              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "price": 10.5,
               "tier": "cypriot"
             }
           },
@@ -5263,69 +5521,62 @@
           "open": false
         },
         {
-          "name": "Oraios Trellos Taverna",
-          "slug": "oraios-trellos-taverna",
-          "address": "Kallikrati 43 & Frinis 1, Apostolon Petrou & Pavlou",
-          "lat": 34.69081256,
-          "lng": 33.0305893,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/oraios-trellos-taverna",
+          "name": "Sharomelodies E.N.A.F",
+          "slug": "sharomelodies",
+          "address": "Mavrokordartou 50",
+          "lat": 34.7136659060847,
+          "lng": 33.022606112726265,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/sharomelodies",
           "prices": {
-            "porkchop": 16.5,
-            "souvlaki": 8,
-            "souvlakiLarge": 10,
             "mix": 8,
-            "mixLarge": 10,
+            "mixLarge": 9.5,
             "chicken": 8.5,
-            "chickenLarge": 10.5
+            "chickenLarge": 10.5,
+            "souvlaki": 8,
+            "souvlakiLarge": 9.5
           },
           "items": {
-            "porkchop": {
-              "name": "Μπριζόλα Χοιρινή Μερίδα",
-              "cat": "μεριδες - ποικιλιες",
-              "desc": "Σαλατα.πατατες",
-              "price": 16.5
-            },
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
-              "cat": "κυπριακες πιττες",
-              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
-              "cat": "κυπριακες πιττες",
-              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
-              "price": 10,
-              "tier": "cypriot"
-            },
             "mix": {
-              "name": "Σιεφταλιά Χοιρινή Κυπριακή Πίτα",
-              "cat": "κυπριακες πιττες",
-              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "name": "Mix in Pita",
+              "cat": "pita",
+              "desc": "With tomato, cucumber, onion, cabbage and parsley",
               "price": 8,
-              "tier": "cypriot"
+              "tier": "generic"
             },
             "mixLarge": {
-              "name": "Σιεφταλιά Χοιρινή Κυπριακή Πίτα",
-              "cat": "κυπριακες πιττες",
-              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
-              "price": 10,
-              "tier": "cypriot"
+              "name": "Mix in Pita",
+              "cat": "pita",
+              "desc": "With tomato, cucumber, onion, cabbage and parsley",
+              "price": 9.5,
+              "tier": "generic"
             },
             "chicken": {
-              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
-              "cat": "κυπριακες πιττες",
-              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "name": "Chicken Souvlaki in Pita",
+              "cat": "pita",
+              "desc": "With tomato, cucumber, onion, cabbage and parsley",
               "price": 8.5,
-              "tier": "cypriot"
+              "tier": "generic"
             },
             "chickenLarge": {
-              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
-              "cat": "κυπριακες πιττες",
-              "desc": "Περιέχει ντομάτα, αγγουράκι, μαϊντανό και κραμπί",
+              "name": "Chicken Souvlaki in Pita",
+              "cat": "pita",
+              "desc": "With tomato, cucumber, onion, cabbage and parsley",
               "price": 10.5,
-              "tier": "cypriot"
+              "tier": "generic"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki in Pita",
+              "cat": "pita",
+              "desc": "With tomato, cucumber, onion, cabbage and parsley",
+              "price": 8,
+              "tier": "generic"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki in Pita",
+              "cat": "pita",
+              "desc": "With tomato, cucumber, onion, cabbage and parsley",
+              "price": 9.5,
+              "tier": "generic"
             }
           },
           "open": false
@@ -5555,264 +5806,6 @@
           "open": false
         },
         {
-          "name": "Souvlakia Xavouzas",
-          "slug": "souvlakia-xavouzas",
-          "address": "111, Nikou Patixi ",
-          "lat": 34.69198114,
-          "lng": 33.01606966,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/souvlakia-xavouzas",
-          "prices": {
-            "porkchop": 16.5,
-            "souvlaki": 8,
-            "souvlakiLarge": 10.5,
-            "chicken": 8.5,
-            "chickenLarge": 11,
-            "mix": 8,
-            "mixLarge": 10.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Χοιρινή Μπριζόλα Μερίδα",
-              "cat": "μεριδες",
-              "desc": "",
-              "price": 16.5
-            },
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 10.5,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 11,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Χοιρινό Μιξ Κυπριακή Πίτα",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Χοιρινό Μιξ Κυπριακή Πίτα",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 10.5,
-              "tier": "cypriot"
-            }
-          },
-          "open": true
-        },
-        {
-          "name": "To Agrinio Kebab",
-          "slug": "to-agrinio-kebab",
-          "address": "Agias Sofias 93a",
-          "lat": 34.6859983,
-          "lng": 33.018122,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/to-agrinio-kebab",
-          "prices": {
-            "souvlaki": 8,
-            "souvlakiLarge": 10,
-            "chicken": 8,
-            "chickenLarge": 10,
-            "mix": 8,
-            "mixLarge": 10
-          },
-          "items": {
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Μιξ Κοτόπουλο Κυπριακή Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Μιξ Κοτόπουλο Κυπριακή Πίτα",
-              "cat": "κυπριακες πιτες",
-              "desc": "Μαϊντανός, αγγούρι, κραμπί, ντομάτα",
-              "price": 10,
-              "tier": "cypriot"
-            }
-          },
-          "open": true
-        },
-        {
-          "name": "Sharomelodies E.N.A.F",
-          "slug": "sharomelodies",
-          "address": "Mavrokordartou 50",
-          "lat": 34.7136659060847,
-          "lng": 33.022606112726265,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/sharomelodies",
-          "prices": {
-            "mix": 8,
-            "mixLarge": 9.5,
-            "chicken": 8.5,
-            "chickenLarge": 10.5,
-            "souvlaki": 8,
-            "souvlakiLarge": 9.5
-          },
-          "items": {
-            "mix": {
-              "name": "Mix in Pita",
-              "cat": "pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 8,
-              "tier": "generic"
-            },
-            "mixLarge": {
-              "name": "Mix in Pita",
-              "cat": "pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 9.5,
-              "tier": "generic"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki in Pita",
-              "cat": "pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 8.5,
-              "tier": "generic"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki in Pita",
-              "cat": "pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 10.5,
-              "tier": "generic"
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki in Pita",
-              "cat": "pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 8,
-              "tier": "generic"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki in Pita",
-              "cat": "pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 9.5,
-              "tier": "generic"
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Orexi Na Exeis",
-          "slug": "orexi-na-exeis",
-          "address": "Grigori Afxentiou & Eptanisou ",
-          "lat": 34.69757425,
-          "lng": 33.04894711,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/orexi-na-exeis",
-          "prices": {
-            "porkchop": 17,
-            "souvlaki": 8,
-            "souvlakiLarge": 10,
-            "chicken": 8.5,
-            "chickenLarge": 10.5,
-            "mix": 8,
-            "mixLarge": 10
-          },
-          "items": {
-            "porkchop": {
-              "name": "Χοιρινή Μπριζόλα Μερίδα",
-              "cat": "μεριδες",
-              "desc": "",
-              "price": 17
-            },
-            "souvlaki": {
-              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα Κανονική",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα Ενισχυμένη",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλου Κυπριακή Πιτα Κανονική",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Σουβλάκι Κοτόπουλου Κυπριακή Πιτα Ενισχυμένη",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 10.5,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Μιξ Χοιρινό Κυπριακή Πίτα Κανονική",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Μιξ Χοιρινό Κυπριακή Πίτα  Ενισχυμένη",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 10,
-              "tier": "cypriot"
-            }
-          },
-          "open": false
-        },
-        {
           "name": "Pitta Tou Pappou",
           "slug": "pitta-tou-pappou",
           "address": "Aisopou 14",
@@ -5878,7 +5871,7 @@
               "tier": "generic"
             }
           },
-          "open": true
+          "open": false
         },
         {
           "name": "Jimmy's Kebab",
@@ -5943,6 +5936,187 @@
               "cat": "κυπριακη πιτα",
               "desc": "Με μαϊντανό, κρεμμύδια, αγγούρι, ντομάτες και λάχανο",
               "price": 10,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Gyros Stavros O Salonikios Pafou",
+          "slug": "gyros-stavros-o-salonikios-pafou",
+          "address": "Pafou 40",
+          "lat": 34.67505775,
+          "lng": 33.01254873,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/gyros-stavros-o-salonikios-pafou",
+          "prices": {
+            "souvlaki": 8.3,
+            "souvlakiLarge": 10.100000000000001,
+            "chicken": 9,
+            "chickenLarge": 10.8
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Σουβλακι Χοιρινο σε Κυπριακη πιτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 8.3,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Σουβλακι Χοιρινο σε Κυπριακη πιτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 10.100000000000001,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Σουβλακι κοτοπουλο σε Κυπριακη πιτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Σουβλακι κοτοπουλο σε Κυπριακη πιτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 10.8,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "To Pafitiko Souvlaki Grill House",
+          "slug": "to-pafitiko-souvlaki-grill-house",
+          "address": "Georgiou Neofytou 51, Mesa Geitonia",
+          "lat": 34.69703255445572,
+          "lng": 33.05962714241451,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/to-pafitiko-souvlaki-grill-house",
+          "prices": {
+            "porkchop": 17,
+            "mix": 8.5,
+            "mixLarge": 10,
+            "souvlaki": 8.5,
+            "souvlakiLarge": 10,
+            "chicken": 9,
+            "chickenLarge": 10.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Jumbo Pork Chop Portion",
+              "cat": "portions",
+              "desc": "Jumbo pork chop, 900-1,000gr. All portions are served with fries, salad, pitta and one sauce of your choice",
+              "price": 17
+            },
+            "mix": {
+              "name": "Mixed Pork Pita",
+              "cat": "pittas",
+              "desc": "All pittas are served with tomato, cucumber, onion, parsley and cabbage",
+              "price": 8.5,
+              "tier": "generic"
+            },
+            "mixLarge": {
+              "name": "Mixed Pork Pita",
+              "cat": "pittas",
+              "desc": "All pittas are served with tomato, cucumber, onion, parsley and cabbage",
+              "price": 10,
+              "tier": "generic"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Pita",
+              "cat": "pittas",
+              "desc": "All pittas are served with tomato, cucumber, onion, parsley and cabbage",
+              "price": 8.5,
+              "tier": "generic"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Pita",
+              "cat": "pittas",
+              "desc": "All pittas are served with tomato, cucumber, onion, parsley and cabbage",
+              "price": 10,
+              "tier": "generic"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Pita",
+              "cat": "pittas",
+              "desc": "All pittas are served with tomato, cucumber, onion, parsley, and cabbage. Our chicken souvlaki is made with chicken breast, marinated in our",
+              "price": 9,
+              "tier": "generic"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Pita",
+              "cat": "pittas",
+              "desc": "All pittas are served with tomato, cucumber, onion, parsley, and cabbage. Our chicken souvlaki is made with chicken breast, marinated in our",
+              "price": 10.5,
+              "tier": "generic"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Lefteris Meet & Eat",
+          "slug": "lefteris-meet-and-eat",
+          "address": "Pafou 13, Alexandria Tower",
+          "lat": 34.67413765,
+          "lng": 33.01547961,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/lefteris-meet-and-eat",
+          "prices": {
+            "porkchop": 17,
+            "mix": 8.5,
+            "souvlakiLarge": 10,
+            "mixLarge": 10,
+            "chickenLarge": 10,
+            "souvlaki": 8.5,
+            "chicken": 9
+          },
+          "items": {
+            "porkchop": {
+              "name": "3 Χοιρινές Μπριζόλες Μερίδα",
+              "cat": "μεριδες",
+              "desc": "Περιλαμβάνει κυπριακή πίττα και σαλάτα (μαρούλι, ντομάτα, αγγούρι και κραμπί) και συνοδευτικό της αρεσκείας σας.",
+              "price": 17
+            },
+            "mix": {
+              "name": "Μιξ Χοιρινό Kυπριακή Πίτα Κανονική",
+              "cat": "κυπριακη πιτα κανονικη",
+              "desc": "",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Χοιρινό Σουβλάκι Kυπριακή Ενισχυμένη Πίτα",
+              "cat": "κυπριακη ενισχυμενη πιτα",
+              "desc": "",
+              "price": 10,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Μιξ Χοιρινό Kυπριακή Ενισχυμένη Πίτα",
+              "cat": "κυπριακη ενισχυμενη πιτα",
+              "desc": "",
+              "price": 10,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Κοτόπουλο Σουβλάκι Kυπριακή Ενισχυμένη Πίτα",
+              "cat": "κυπριακη ενισχυμενη πιτα",
+              "desc": "",
+              "price": 10,
+              "tier": "cypriot"
+            },
+            "souvlaki": {
+              "name": "Χοιρινό Σουβλάκι Kυπριακή Πίτα Κανονική",
+              "cat": "κυπριακη πιτα κανονικη",
+              "desc": "",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Κοτόπουλο Σουβλάκι Kυπριακή Πίτα Κανονική",
+              "cat": "κυπριακη πιτα κανονικη",
+              "desc": "",
+              "price": 9,
               "tier": "cypriot"
             }
           },
@@ -6015,142 +6189,6 @@
             }
           },
           "open": false
-        },
-        {
-          "name": "Lefteris Meet & Eat",
-          "slug": "lefteris-meet-and-eat",
-          "address": "Pafou 13, Alexandria Tower",
-          "lat": 34.67413765,
-          "lng": 33.01547961,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/lefteris-meet-and-eat",
-          "prices": {
-            "porkchop": 17,
-            "mix": 8.5,
-            "souvlakiLarge": 10,
-            "mixLarge": 10,
-            "chickenLarge": 10,
-            "souvlaki": 8.5,
-            "chicken": 9
-          },
-          "items": {
-            "porkchop": {
-              "name": "3 Χοιρινές Μπριζόλες Μερίδα",
-              "cat": "μεριδες",
-              "desc": "Περιλαμβάνει κυπριακή πίττα και σαλάτα (μαρούλι, ντομάτα, αγγούρι και κραμπί) και συνοδευτικό της αρεσκείας σας.",
-              "price": 17
-            },
-            "mix": {
-              "name": "Μιξ Χοιρινό Kυπριακή Πίτα Κανονική",
-              "cat": "κυπριακη πιτα κανονικη",
-              "desc": "",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Χοιρινό Σουβλάκι Kυπριακή Ενισχυμένη Πίτα",
-              "cat": "κυπριακη ενισχυμενη πιτα",
-              "desc": "",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Μιξ Χοιρινό Kυπριακή Ενισχυμένη Πίτα",
-              "cat": "κυπριακη ενισχυμενη πιτα",
-              "desc": "",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Κοτόπουλο Σουβλάκι Kυπριακή Ενισχυμένη Πίτα",
-              "cat": "κυπριακη ενισχυμενη πιτα",
-              "desc": "",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "souvlaki": {
-              "name": "Χοιρινό Σουβλάκι Kυπριακή Πίτα Κανονική",
-              "cat": "κυπριακη πιτα κανονικη",
-              "desc": "",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Κοτόπουλο Σουβλάκι Kυπριακή Πίτα Κανονική",
-              "cat": "κυπριακη πιτα κανονικη",
-              "desc": "",
-              "price": 9,
-              "tier": "cypriot"
-            }
-          },
-          "open": true
-        },
-        {
-          "name": "To Pafitiko Souvlaki Grill House",
-          "slug": "to-pafitiko-souvlaki-grill-house",
-          "address": "Georgiou Neofytou 51, Mesa Geitonia",
-          "lat": 34.69703255445572,
-          "lng": 33.05962714241451,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/to-pafitiko-souvlaki-grill-house",
-          "prices": {
-            "porkchop": 16,
-            "mix": 8.5,
-            "mixLarge": 10,
-            "souvlaki": 8.5,
-            "souvlakiLarge": 10,
-            "chicken": 9,
-            "chickenLarge": 10.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Jumbo Pork Chop Portion",
-              "cat": "portions",
-              "desc": "Jumbo pork chop, 900-1,000gr. All portions are served with fries, salad, pitta and one sauce of your choice",
-              "price": 16
-            },
-            "mix": {
-              "name": "Mixed Pork Pita",
-              "cat": "pittas",
-              "desc": "All pittas are served with tomato, cucumber, onion, parsley and cabbage",
-              "price": 8.5,
-              "tier": "generic"
-            },
-            "mixLarge": {
-              "name": "Mixed Pork Pita",
-              "cat": "pittas",
-              "desc": "All pittas are served with tomato, cucumber, onion, parsley and cabbage",
-              "price": 10,
-              "tier": "generic"
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki Pita",
-              "cat": "pittas",
-              "desc": "All pittas are served with tomato, cucumber, onion, parsley and cabbage",
-              "price": 8.5,
-              "tier": "generic"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Pita",
-              "cat": "pittas",
-              "desc": "All pittas are served with tomato, cucumber, onion, parsley and cabbage",
-              "price": 10,
-              "tier": "generic"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki Pita",
-              "cat": "pittas",
-              "desc": "All pittas are served with tomato, cucumber, onion, parsley, and cabbage. Our chicken souvlaki is made with chicken breast, marinated in our",
-              "price": 9,
-              "tier": "generic"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Pita",
-              "cat": "pittas",
-              "desc": "All pittas are served with tomato, cucumber, onion, parsley, and cabbage. Our chicken souvlaki is made with chicken breast, marinated in our",
-              "price": 10.5,
-              "tier": "generic"
-            }
-          },
-          "open": true
         },
         {
           "name": "Thymari Griva Digeni",
@@ -6466,6 +6504,66 @@
           "open": false
         },
         {
+          "name": "Confuzio Cafe Snack Bar",
+          "slug": "confuzio-cafe",
+          "address": "Leoforos Archiepiskopou Makariou 136Α",
+          "lat": 34.68610155,
+          "lng": 33.03457736,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/confuzio-cafe",
+          "prices": {
+            "porkchop": 18.8
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "main dishes",
+              "desc": "Grilled marinated pork chop served with french fries, salad and barbecue sauce",
+              "price": 18.8
+            }
+          },
+          "open": true
+        },
+        {
+          "name": "Caesars Souvlaki",
+          "slug": "caesars-souvlaki",
+          "address": "Giannou Kranidioti 37 , Pano Polemidia",
+          "lat": 34.70069859205225,
+          "lng": 33.00668220458223,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/caesars-souvlaki",
+          "prices": {
+            "porkchop": 17
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "portions",
+              "desc": "",
+              "price": 17
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Chris Grill House",
+          "slug": "chris-grill-house",
+          "address": "Agias Paraskevis 39, Germasogia",
+          "lat": 34.72039875,
+          "lng": 33.08487517,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/chris-grill-house",
+          "prices": {
+            "porkchop": 13
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop Portion",
+              "cat": "portion",
+              "desc": "",
+              "price": 13
+            }
+          },
+          "open": false
+        },
+        {
           "name": "GyRo Goodies",
           "slug": "gyro-goodies",
           "address": "131, Agias Filaxeos",
@@ -6506,61 +6604,49 @@
           "open": false
         },
         {
-          "name": "Chris Grill House",
-          "slug": "chris-grill-house",
-          "address": "Agias Paraskevis 39, Germasogia",
-          "lat": 34.72039875,
-          "lng": 33.08487517,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/chris-grill-house",
+          "name": "Kilikia Armenian Cuisine",
+          "slug": "kilikia-armenian-cuisine",
+          "address": "Makariou avenue 233G",
+          "lat": 34.685996437475595,
+          "lng": 33.05864778867331,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/kilikia-armenian-cuisine",
           "prices": {
-            "porkchop": 13
+            "porkchop": 18.5
           },
           "items": {
             "porkchop": {
-              "name": "Pork Chop Portion",
-              "cat": "portion",
-              "desc": "",
-              "price": 13
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Katsarola Mageirio",
-          "slug": "katsarola-mageirio",
-          "address": "Franklin Roosevelt 106,",
-          "lat": 34.6656573,
-          "lng": 33.0221147,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/katsarola-mageirio",
-          "prices": {
-            "porkchop": 10
-          },
-          "items": {
-            "porkchop": {
-              "name": "Jumbo Pork Chop",
-              "cat": "κρεας",
-              "desc": "ca. 650g",
-              "price": 10
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Mpourlotto Sti Sxara",
-          "slug": "mpourlotto-sti-shara",
-          "address": "Evas 3",
-          "lat": 34.66801722252532,
-          "lng": 33.01331671822061,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/mpourlotto-sti-shara",
-          "prices": {
-            "porkchop": 16
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop Jumbo",
+              "name": "Pork Chop Shashlik",
               "cat": "main dishes",
-              "desc": "700-800g",
-              "price": 16
+              "desc": "Grilled on coals, served with vegetables, potatoes and sauce",
+              "price": 18.5
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Souvlakia Despo",
+          "slug": "souvlakia-despo-lim",
+          "address": "Archiepiskopou Leontiou A, 175",
+          "lat": 34.68146963,
+          "lng": 33.0331618,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/souvlakia-despo-lim",
+          "prices": {
+            "porkchop": 18.9,
+            "mix": 7.9
+          },
+          "items": {
+            "porkchop": {
+              "name": "Χοιρινή Μπριζόλα",
+              "cat": "μεριδες",
+              "desc": "Σερβίρεται με σαλάτα, πατάτες και πίτα",
+              "price": 18.9
+            },
+            "mix": {
+              "name": "Μιξ Χοιρινό Σουβλάκι Πίτα Κανονική",
+              "cat": "wolt exclusive offers",
+              "desc": "",
+              "price": 7.9,
+              "tier": "generic"
             }
           },
           "open": false
@@ -6586,21 +6672,81 @@
           "open": false
         },
         {
-          "name": "4grill",
-          "slug": "4grill",
-          "address": "Miltwnos 89A",
-          "lat": 34.66593547,
-          "lng": 33.0039494,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/4grill",
+          "name": "Mpourlotto Sti Sxara",
+          "slug": "mpourlotto-sti-shara",
+          "address": "Evas 3",
+          "lat": 34.66801722252532,
+          "lng": 33.01331671822061,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/mpourlotto-sti-shara",
           "prices": {
-            "porkchop": 15
+            "porkchop": 16
           },
           "items": {
             "porkchop": {
-              "name": "Χοιρινή Μπριζόλα",
-              "cat": "ειδη σχαρας",
-              "desc": "Μαιντανός, ντομάτα, αγγουράκι, κραμπί, κρεμμύδι, πατάτες, Κυπριακή πίττα",
-              "price": 15
+              "name": "Pork Chop Jumbo",
+              "cat": "main dishes",
+              "desc": "700-800g",
+              "price": 16
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Proastio Taverna",
+          "slug": "proastio-taverna",
+          "address": "60os Dromos 27, kato polemidia",
+          "lat": 34.69807363,
+          "lng": 32.99376456,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/proastio-taverna",
+          "prices": {
+            "porkchop": 13
+          },
+          "items": {
+            "porkchop": {
+              "name": "Χοιρινή Μπριζόλα Μερίδα",
+              "cat": "μεριδες",
+              "desc": "700 γρ",
+              "price": 13
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "To Tsigkeli",
+          "slug": "to-tsigkeli",
+          "address": "Stavraetou Machaira 44, Agios Athanasios",
+          "lat": 34.70933654,
+          "lng": 33.05056625,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/to-tsigkeli",
+          "prices": {
+            "porkchop": 17
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "portions",
+              "desc": "800 g",
+              "price": 17
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "I Gefsi Restaurant & Park",
+          "slug": "gefsi",
+          "address": "Charalambou Evagorou 1",
+          "lat": 34.71108224,
+          "lng": 33.0601248,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/gefsi",
+          "prices": {
+            "porkchop": 13
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chops",
+              "cat": "portions",
+              "desc": "",
+              "price": 13
             }
           },
           "open": false
@@ -6646,21 +6792,81 @@
           "open": false
         },
         {
-          "name": "Confuzio Cafe Snack Bar",
-          "slug": "confuzio-cafe",
-          "address": "Leoforos Archiepiskopou Makariou 136Α",
-          "lat": 34.68610155,
-          "lng": 33.03457736,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/confuzio-cafe",
+          "name": "Katsarola Mageirio",
+          "slug": "katsarola-mageirio",
+          "address": "Franklin Roosevelt 106,",
+          "lat": 34.6656573,
+          "lng": 33.0221147,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/katsarola-mageirio",
           "prices": {
-            "porkchop": 18.8
+            "porkchop": 10
           },
           "items": {
             "porkchop": {
-              "name": "Pork Chop",
-              "cat": "main dishes",
-              "desc": "Grilled marinated pork chop served with french fries, salad and barbecue sauce",
-              "price": 18.8
+              "name": "Μπριζόλες , Με Μουστάρδα, Κρεμμύδι Και Μανιτάρια Με Συνοδευτικό",
+              "cat": "κρεας",
+              "desc": "2 λεπτοκομμένες χοιρινές μπριζόλες",
+              "price": 10
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "4grill",
+          "slug": "4grill",
+          "address": "Miltwnos 89A",
+          "lat": 34.66593547,
+          "lng": 33.0039494,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/4grill",
+          "prices": {
+            "porkchop": 15
+          },
+          "items": {
+            "porkchop": {
+              "name": "Χοιρινή Μπριζόλα",
+              "cat": "ειδη σχαρας",
+              "desc": "Μαιντανός, ντομάτα, αγγουράκι, κραμπί, κρεμμύδι, πατάτες, Κυπριακή πίττα",
+              "price": 15
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "I Gonia Tis Gefsis",
+          "slug": "i-gwnia-tis-geusis",
+          "address": "Lamprou Porfira 2a, Agios Nikolaos",
+          "lat": 34.69006765,
+          "lng": 33.05814362,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/i-gwnia-tis-geusis",
+          "prices": {
+            "porkchop": 13
+          },
+          "items": {
+            "porkchop": {
+              "name": "Gigas Pork Chop",
+              "cat": "grill",
+              "desc": "Served with fries and salad",
+              "price": 13
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Megusta Cafe Restaurant",
+          "slug": "megusta-lim",
+          "address": "Leoforos Omonoias 123",
+          "lat": 34.66276632,
+          "lng": 33.01748641,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/megusta-lim",
+          "prices": {
+            "porkchop": 17.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Grilled Pork Chop",
+              "cat": "on the grill",
+              "desc": "700g, wtih lightly spiced wedges or jacket potato, fresh salad and BBQ sauce",
+              "price": 17.5
             }
           },
           "open": false
@@ -6706,6 +6912,26 @@
           "open": false
         },
         {
+          "name": "Psistaria Cozy Kitchen",
+          "slug": "cozy-kitchen-41476",
+          "address": "Andrea Kariolou 40, Agios Athanasios, Lemesos, Cyprus",
+          "lat": 34.703701747739075,
+          "lng": 33.062937247358946,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/cozy-kitchen-41476",
+          "prices": {
+            "porkchop": 14.9
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "grilled",
+              "desc": "Pork chop served with a side dish of your choice.",
+              "price": 14.9
+            }
+          },
+          "open": false
+        },
+        {
           "name": "Souvlakia Theodosis",
           "slug": "souvlakia-theodosis",
           "address": "Dikaiosinis 10A",
@@ -6726,26 +6952,6 @@
           "open": false
         },
         {
-          "name": "I Gonia Tis Gefsis",
-          "slug": "i-gwnia-tis-geusis",
-          "address": "Lamprou Porfira 2a, Agios Nikolaos",
-          "lat": 34.69006765,
-          "lng": 33.05814362,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/i-gwnia-tis-geusis",
-          "prices": {
-            "porkchop": 13
-          },
-          "items": {
-            "porkchop": {
-              "name": "Gigas Pork Chop",
-              "cat": "grill",
-              "desc": "Served with fries and salad",
-              "price": 13
-            }
-          },
-          "open": false
-        },
-        {
           "name": "Estiatorio Pantelis",
           "slug": "estiatorio-pantelis",
           "address": "Spyrou Kyprianou 56, Kato Polemidia ",
@@ -6761,154 +6967,6 @@
               "cat": "μεριδες",
               "desc": "Σερβίρονται με Μαιντανό, Ντομάτα, Αγγουράκι Κραμπί, Πατάτες και Πίτα",
               "price": 12
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "I Gefsi Restaurant & Park",
-          "slug": "gefsi",
-          "address": "Charalambou Evagorou 1",
-          "lat": 34.71108224,
-          "lng": 33.0601248,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/gefsi",
-          "prices": {
-            "porkchop": 13
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chops",
-              "cat": "portions",
-              "desc": "",
-              "price": 13
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "To Tsigkeli",
-          "slug": "to-tsigkeli",
-          "address": "Stavraetou Machaira 44, Agios Athanasios",
-          "lat": 34.70933654,
-          "lng": 33.05056625,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/to-tsigkeli",
-          "prices": {
-            "porkchop": 17
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop",
-              "cat": "portions",
-              "desc": "800 g",
-              "price": 17
-            }
-          },
-          "open": true
-        },
-        {
-          "name": "Caesars Souvlaki",
-          "slug": "caesars-souvlaki",
-          "address": "Giannou Kranidioti 37 , Pano Polemidia",
-          "lat": 34.6998715,
-          "lng": 33.0083028,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/caesars-souvlaki",
-          "prices": {
-            "porkchop": 17
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop",
-              "cat": "portions",
-              "desc": "",
-              "price": 17
-            }
-          },
-          "open": true
-        },
-        {
-          "name": "Kilikia Armenian Cuisine",
-          "slug": "kilikia-armenian-cuisine",
-          "address": "Makariou avenue 233G",
-          "lat": 34.685996437475595,
-          "lng": 33.05864778867331,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/kilikia-armenian-cuisine",
-          "prices": {
-            "porkchop": 18.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop Shashlik",
-              "cat": "main dishes",
-              "desc": "Grilled on coals, served with vegetables, potatoes and sauce",
-              "price": 18.5
-            }
-          },
-          "open": true
-        },
-        {
-          "name": "Megusta Cafe Restaurant",
-          "slug": "megusta-lim",
-          "address": "Leoforos Omonoias 123",
-          "lat": 34.66276632,
-          "lng": 33.01748641,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/megusta-lim",
-          "prices": {
-            "porkchop": 17.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Grilled Pork Chop",
-              "cat": "on the grill",
-              "desc": "700g, wtih lightly spiced wedges or jacket potato, fresh salad and BBQ sauce",
-              "price": 17.5
-            }
-          },
-          "open": true
-        },
-        {
-          "name": "Souvlakia Despo",
-          "slug": "souvlakia-despo-lim",
-          "address": "Archiepiskopou Leontiou A, 175",
-          "lat": 34.68146963,
-          "lng": 33.0331618,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/souvlakia-despo-lim",
-          "prices": {
-            "porkchop": 18.9,
-            "mix": 7.9
-          },
-          "items": {
-            "porkchop": {
-              "name": "Χοιρινή Μπριζόλα",
-              "cat": "μεριδες",
-              "desc": "Σερβίρεται με σαλάτα, πατάτες και πίτα",
-              "price": 18.9
-            },
-            "mix": {
-              "name": "Μιξ Χοιρινό Σουβλάκι Πίτα Κανονική",
-              "cat": "wolt exclusive offers",
-              "desc": "",
-              "price": 7.9,
-              "tier": "generic"
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Proastio Taverna",
-          "slug": "proastio-taverna",
-          "address": "60os Dromos 27, kato polemidia",
-          "lat": 34.69807363,
-          "lng": 32.99376456,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/proastio-taverna",
-          "prices": {
-            "porkchop": 15.9
-          },
-          "items": {
-            "porkchop": {
-              "name": "Χοιρινή Μπριζόλα Μερίδα",
-              "cat": "μεριδες",
-              "desc": "700 γρ",
-              "price": 15.9
             }
           },
           "open": false
@@ -6992,42 +7050,6 @@
           "open": false
         },
         {
-          "name": "Gyrevontas Ellada",
-          "slug": "gyrevontas-ellada",
-          "address": "Gregori Auxentiou 8 ",
-          "lat": 34.91774435,
-          "lng": 33.6356516,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/gyrevontas-ellada",
-          "prices": {
-            "porkchop": 12.8,
-            "souvlaki": 7.5,
-            "chicken": 7.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Μπριζόλα Χοιρινή",
-              "cat": "μεριδες",
-              "desc": "",
-              "price": 12.8
-            },
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό",
-              "cat": "στην πιτα",
-              "desc": "",
-              "price": 7.5,
-              "tier": "generic"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο",
-              "cat": "στην πιτα",
-              "desc": "",
-              "price": 7.5,
-              "tier": "generic"
-            }
-          },
-          "open": false
-        },
-        {
           "name": "Polinos Kebab House",
           "slug": "polinos-kebab-house",
           "address": "Nikodimou Mylona 24",
@@ -7091,6 +7113,42 @@
               "desc": "Η κανονική πίτα περιέχει 1 ξυλάκια σουβλάκι και 2 σεφταλιές και η μεγάλη πίτα περιέχει 2 ξυλάκια σουβλάκια και 2 σεφταλιές",
               "price": 9,
               "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Gyrevontas Ellada",
+          "slug": "gyrevontas-ellada",
+          "address": "Gregori Auxentiou 8 ",
+          "lat": 34.91774435,
+          "lng": 33.6356516,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/gyrevontas-ellada",
+          "prices": {
+            "porkchop": 12.8,
+            "souvlaki": 7.5,
+            "chicken": 7.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα Χοιρινή",
+              "cat": "μεριδες",
+              "desc": "",
+              "price": 12.8
+            },
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό",
+              "cat": "στην πιτα",
+              "desc": "",
+              "price": 7.5,
+              "tier": "generic"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο",
+              "cat": "στην πιτα",
+              "desc": "",
+              "price": 7.5,
+              "tier": "generic"
             }
           },
           "open": false
@@ -7560,67 +7618,6 @@
           "open": false
         },
         {
-          "name": "Green Corner Kebab House",
-          "slug": "geen-corner-kebab-house",
-          "address": "Faneromenis 212",
-          "lat": 34.91213702,
-          "lng": 33.60767102,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/geen-corner-kebab-house",
-          "prices": {
-            "mix": 8.5,
-            "mixLarge": 10.5,
-            "souvlaki": 8.5,
-            "souvlakiLarge": 10.5,
-            "chicken": 9,
-            "chickenLarge": 11
-          },
-          "items": {
-            "mix": {
-              "name": "Μιξ Χοιρινό Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Μιξ Χοιρινό Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 10.5,
-              "tier": "cypriot"
-            },
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 10.5,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 9,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "",
-              "price": 11,
-              "tier": "cypriot"
-            }
-          },
-          "open": false
-        },
-        {
           "name": "Gyrogefstiko",
           "slug": "gyrogefstiko",
           "address": "21A Larisis",
@@ -7689,67 +7686,60 @@
           "open": false
         },
         {
-          "name": "The Souvlaki Code",
-          "slug": "the-souvlaki-code",
-          "address": "This is a virtual venue",
-          "lat": 34.9388564,
-          "lng": 33.6159689,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/the-souvlaki-code",
+          "name": "Green Corner Kebab House",
+          "slug": "geen-corner-kebab-house",
+          "address": "Faneromenis 212",
+          "lat": 34.91213702,
+          "lng": 33.60767102,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/geen-corner-kebab-house",
           "prices": {
-            "porkchop": 14.5,
             "mix": 8.5,
-            "mixLarge": 11,
-            "chicken": 9,
-            "chickenLarge": 12,
+            "mixLarge": 10.5,
             "souvlaki": 8.5,
-            "souvlakiLarge": 11
+            "souvlakiLarge": 10.5,
+            "chicken": 9,
+            "chickenLarge": 11
           },
           "items": {
-            "porkchop": {
-              "name": "Χοιρινή Μπριζόλα Jumbo",
-              "cat": "μεριδες",
-              "desc": "600 γρ. Σερβίρεται με πατάτες τηγανητές",
-              "price": 14.5
-            },
             "mix": {
-              "name": "Μιξ  Κυπριακή Πίτα",
+              "name": "Μιξ Χοιρινό Κυπριακή",
               "cat": "κυπριακη πιτα",
-              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "desc": "",
               "price": 8.5,
               "tier": "cypriot"
             },
             "mixLarge": {
-              "name": "Μιξ Κυπριακή Πίτα Ενισχυμένη",
+              "name": "Μιξ Χοιρινό Κυπριακή",
               "cat": "κυπριακη πιτα",
-              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
-              "price": 11,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
-              "cat": "κυπριακη πιτα",
-              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
-              "price": 9,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα Ενισχυμένη",
-              "cat": "κυπριακη πιτα",
-              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
-              "price": 12,
+              "desc": "",
+              "price": 10.5,
               "tier": "cypriot"
             },
             "souvlaki": {
-              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα",
+              "name": "Σουβλάκι Χοιρινό Κυπριακή",
               "cat": "κυπριακη πιτα",
-              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "desc": "",
               "price": 8.5,
               "tier": "cypriot"
             },
             "souvlakiLarge": {
-              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα Ενισχυμένη",
+              "name": "Σουβλάκι Χοιρινό Κυπριακή",
               "cat": "κυπριακη πιτα",
-              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "desc": "",
+              "price": 10.5,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή",
+              "cat": "κυπριακη πιτα",
+              "desc": "",
               "price": 11,
               "tier": "cypriot"
             }
@@ -7788,142 +7778,6 @@
               "cat": "σε πιτα",
               "desc": "Ντομάτα, αγγούρι, μαϊντανός, κρεμμύδι",
               "price": 8.5,
-              "tier": "generic"
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Souvlakia Katsios",
-          "slug": "souvlakia-katsios",
-          "address": " Adamou Adamou 33A, Dromolaxia",
-          "lat": 34.87547066,
-          "lng": 33.59173631,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/souvlakia-katsios",
-          "prices": {
-            "porkchop": 13.5,
-            "chicken": 8.5,
-            "chickenLarge": 9.5,
-            "mix": 8.5,
-            "mixLarge": 9.5,
-            "souvlaki": 8.5,
-            "souvlakiLarge": 9.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Χοιρινή Μπριζόλα 700γρ",
-              "cat": "μεριδα",
-              "desc": "Με σαλάτα, πατάτες τηγανιτές και κυπριακή πίτα",
-              "price": 13.5
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
-              "cat": "κυπρικη πιττα",
-              "desc": "Περιλαμβάνει 3 σουβλάκια",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
-              "cat": "κυπρικη πιττα",
-              "desc": "Περιλαμβάνει 3 σουβλάκια",
-              "price": 9.5,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "ΜΙΧ (Σουβλάκι & Σεφταλιά )Κυπριακή Πίτα",
-              "cat": "κυπρικη πιττα",
-              "desc": "Περιλαμβάνει 2 σουβλάκια και 3 σεφταλιές",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "ΜΙΧ (Σουβλάκι & Σεφταλιά )Κυπριακή Πίτα",
-              "cat": "κυπρικη πιττα",
-              "desc": "Περιλαμβάνει 2 σουβλάκια και 3 σεφταλιές",
-              "price": 9.5,
-              "tier": "cypriot"
-            },
-            "souvlaki": {
-              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα",
-              "cat": "κυπρικη πιττα",
-              "desc": "Περιλαμβάνει 3 σουβλάκια",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα",
-              "cat": "κυπρικη πιττα",
-              "desc": "Περιλαμβάνει 3 σουβλάκια",
-              "price": 9.5,
-              "tier": "cypriot"
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "I Xrisi Smila",
-          "slug": "i-xrisi-smila",
-          "address": "120A Efxeinou Pontou ",
-          "lat": 34.94506652123863,
-          "lng": 33.62834563438895,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/i-xrisi-smila",
-          "prices": {
-            "porkchop": 15,
-            "mix": 8.5,
-            "souvlakiLarge": 9.5,
-            "souvlaki": 8.5,
-            "mixLarge": 9.5,
-            "chickenLarge": 10,
-            "chicken": 9
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop",
-              "cat": "μεριδες",
-              "desc": "",
-              "price": 15
-            },
-            "mix": {
-              "name": "MIxed Souvlaki and Sheftalia",
-              "cat": "στην πιτα",
-              "desc": "",
-              "price": 8.5,
-              "tier": "generic"
-            },
-            "souvlakiLarge": {
-              "name": "Large Pork Souvlaki (Psaxno)",
-              "cat": "στην πιτα",
-              "desc": "",
-              "price": 9.5,
-              "tier": "generic"
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki (Psaxno)",
-              "cat": "στην πιτα",
-              "desc": "",
-              "price": 8.5,
-              "tier": "generic"
-            },
-            "mixLarge": {
-              "name": "Large mixed Souvlaki and Sheftalia",
-              "cat": "στην πιτα",
-              "desc": "",
-              "price": 9.5,
-              "tier": "generic"
-            },
-            "chickenLarge": {
-              "name": "Large Chicken Souvlaki",
-              "cat": "στην πιτα",
-              "desc": "",
-              "price": 10,
-              "tier": "generic"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki",
-              "cat": "στην πιτα",
-              "desc": "",
-              "price": 9,
               "tier": "generic"
             }
           },
@@ -7998,6 +7852,210 @@
           "open": false
         },
         {
+          "name": "The Souvlaki Code",
+          "slug": "the-souvlaki-code",
+          "address": "This is a virtual venue",
+          "lat": 34.9388564,
+          "lng": 33.6159689,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/the-souvlaki-code",
+          "prices": {
+            "porkchop": 14.5,
+            "mix": 8.5,
+            "mixLarge": 11,
+            "chicken": 9,
+            "chickenLarge": 12,
+            "souvlaki": 8.5,
+            "souvlakiLarge": 11
+          },
+          "items": {
+            "porkchop": {
+              "name": "Χοιρινή Μπριζόλα Jumbo",
+              "cat": "μεριδες",
+              "desc": "600 γρ. Σερβίρεται με πατάτες τηγανητές",
+              "price": 14.5
+            },
+            "mix": {
+              "name": "Μιξ  Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Μιξ Κυπριακή Πίτα Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "price": 11,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Κοτόπουλο Σουβλάκι Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "price": 12,
+              "tier": "cypriot"
+            },
+            "souvlaki": {
+              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα",
+              "cat": "κυπριακη πιτα",
+              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "Περιέχει ντομάτα, αγγούρι, κρεμμύδι, μαϊντανό",
+              "price": 11,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "I Xrisi Smila",
+          "slug": "i-xrisi-smila",
+          "address": "120A Efxeinou Pontou ",
+          "lat": 34.94506652123863,
+          "lng": 33.62834563438895,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/i-xrisi-smila",
+          "prices": {
+            "porkchop": 15,
+            "mix": 8.5,
+            "souvlakiLarge": 9.5,
+            "souvlaki": 8.5,
+            "mixLarge": 9.5,
+            "chickenLarge": 10,
+            "chicken": 9
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "μεριδες",
+              "desc": "",
+              "price": 15
+            },
+            "mix": {
+              "name": "MIxed Souvlaki and Sheftalia",
+              "cat": "στην πιτα",
+              "desc": "",
+              "price": 8.5,
+              "tier": "generic"
+            },
+            "souvlakiLarge": {
+              "name": "Large Pork Souvlaki (Psaxno)",
+              "cat": "στην πιτα",
+              "desc": "",
+              "price": 9.5,
+              "tier": "generic"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki (Psaxno)",
+              "cat": "στην πιτα",
+              "desc": "",
+              "price": 8.5,
+              "tier": "generic"
+            },
+            "mixLarge": {
+              "name": "Large mixed Souvlaki and Sheftalia",
+              "cat": "στην πιτα",
+              "desc": "",
+              "price": 9.5,
+              "tier": "generic"
+            },
+            "chickenLarge": {
+              "name": "Large Chicken Souvlaki",
+              "cat": "στην πιτα",
+              "desc": "",
+              "price": 10,
+              "tier": "generic"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki",
+              "cat": "στην πιτα",
+              "desc": "",
+              "price": 9,
+              "tier": "generic"
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Souvlakia Katsios",
+          "slug": "souvlakia-katsios",
+          "address": " Adamou Adamou 33A, Dromolaxia",
+          "lat": 34.87547066,
+          "lng": 33.59173631,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/souvlakia-katsios",
+          "prices": {
+            "porkchop": 13.5,
+            "chicken": 8.5,
+            "chickenLarge": 9.5,
+            "mix": 8.5,
+            "mixLarge": 9.5,
+            "souvlaki": 8.5,
+            "souvlakiLarge": 9.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Χοιρινή Μπριζόλα 700γρ",
+              "cat": "μεριδα",
+              "desc": "Με σαλάτα, πατάτες τηγανιτές και κυπριακή πίτα",
+              "price": 13.5
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
+              "cat": "κυπρικη πιττα",
+              "desc": "Περιλαμβάνει 3 σουβλάκια",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
+              "cat": "κυπρικη πιττα",
+              "desc": "Περιλαμβάνει 3 σουβλάκια",
+              "price": 9.5,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "ΜΙΧ (Σουβλάκι & Σεφταλιά )Κυπριακή Πίτα",
+              "cat": "κυπρικη πιττα",
+              "desc": "Περιλαμβάνει 2 σουβλάκια και 3 σεφταλιές",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "ΜΙΧ (Σουβλάκι & Σεφταλιά )Κυπριακή Πίτα",
+              "cat": "κυπρικη πιττα",
+              "desc": "Περιλαμβάνει 2 σουβλάκια και 3 σεφταλιές",
+              "price": 9.5,
+              "tier": "cypriot"
+            },
+            "souvlaki": {
+              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα",
+              "cat": "κυπρικη πιττα",
+              "desc": "Περιλαμβάνει 3 σουβλάκια",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Χοιρινό Σουβλάκι Κυπριακή Πίτα",
+              "cat": "κυπρικη πιττα",
+              "desc": "Περιλαμβάνει 3 σουβλάκια",
+              "price": 9.5,
+              "tier": "cypriot"
+            }
+          },
+          "open": false
+        },
+        {
           "name": "Tavernaki Kettiros",
           "slug": "tavernaki-kettirosnic",
           "address": "Petraki Kyprianou 9",
@@ -8036,74 +8094,6 @@
               "cat": "κυπριακη πιτα 🌮",
               "desc": "Χοιρινό Σουβλάκι Μπέικον στην Πίτα με Σαλάτα  \n(ντομάτα, αγγουράκι,  μαϊντανό, κρεμμύδι)",
               "price": 8.5,
-              "tier": "cypriot"
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "To Xoiropiasto",
-          "slug": "to-xoiropiasto5",
-          "address": "1hs Apriliou 44",
-          "lat": 34.91485654,
-          "lng": 33.61576036,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/to-xoiropiasto5",
-          "prices": {
-            "porkchop": 15,
-            "souvlaki": 8.5,
-            "souvlakiLarge": 9.5,
-            "mix": 9,
-            "mixLarge": 10,
-            "chicken": 9,
-            "chickenLarge": 10
-          },
-          "items": {
-            "porkchop": {
-              "name": "Χοιρινή Μπριζόλα",
-              "cat": "μεριδες",
-              "desc": "Σερβίρεται με πατάτες και σαλάτα",
-              "price": 15
-            },
-            "souvlaki": {
-              "name": "Χοιρινό Σουβλάκι",
-              "cat": "κυπριακη πιτα",
-              "desc": "Κυπριακή πιτα με σουβλάκι χοιρινό και υλικά της επιλογής σας",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Χοιρινό Σουβλάκι",
-              "cat": "κυπριακη πιτα",
-              "desc": "Κυπριακή πιτα με σουβλάκι χοιρινό και υλικά της επιλογής σας",
-              "price": 9.5,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Χοιρινό Σουβλάκι Μιξ",
-              "cat": "κυπριακη πιτα",
-              "desc": "Κυπριακή πιτα με χοιρινό σουβλάκι, σεφταλιά και υλικά της επιλογής σας",
-              "price": 9,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Χοιρινό Σουβλάκι Μιξ",
-              "cat": "κυπριακη πιτα",
-              "desc": "Κυπριακή πιτα με χοιρινό σουβλάκι, σεφταλιά και υλικά της επιλογής σας",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Κοτόπουλο Σουβλάκι",
-              "cat": "κυπριακη πιτα",
-              "desc": "Κυπριακή πιτα με σουβλάκι κοτόπουλο και υλικά της επιλογής σας",
-              "price": 9,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Κοτόπουλο Σουβλάκι",
-              "cat": "κυπριακη πιτα",
-              "desc": "Κυπριακή πιτα με σουβλάκι κοτόπουλο και υλικά της επιλογής σας",
-              "price": 10,
               "tier": "cypriot"
             }
           },
@@ -8619,57 +8609,21 @@
           "open": false
         },
         {
-          "name": "To Xitroulo",
-          "slug": "to-xitroulo",
-          "address": "Odysseos 5",
-          "lat": 34.9161644,
-          "lng": 33.62204342,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/to-xitroulo",
+          "name": "Special Kebab House ",
+          "slug": "special-kebab-house",
+          "address": "31 Pavlou Valsamaki",
+          "lat": 34.91134837,
+          "lng": 33.63619859,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/special-kebab-house",
           "prices": {
-            "porkchop": 17,
-            "mix": 9.5,
-            "mixLarge": 11.5
+            "porkchop": 15
           },
           "items": {
             "porkchop": {
-              "name": "Μπριζόλα στα Κάρβουνα 800γρ",
-              "cat": "σπεσιαλιτε",
-              "desc": "Σερβίρεται με πίτα παφίτικη, φρέσκες τηγανητές πατάτες, ντομάτα, αγγουράκι, κρεμμύδι, μαϊντανό και λεμόνι",
-              "price": 17
-            },
-            "mix": {
-              "name": "Πίτα Χοιρινό με Σιεφταλιές",
-              "cat": "πιτες",
+              "name": "Pork Chops",
+              "cat": "grill",
               "desc": "",
-              "price": 9.5,
-              "tier": "generic"
-            },
-            "mixLarge": {
-              "name": "Πίτα Χοιρινό με Σιεφταλιές",
-              "cat": "πιτες",
-              "desc": "",
-              "price": 11.5,
-              "tier": "generic"
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Epilogi - N.Topakas",
-          "slug": "epilogi",
-          "address": "Sittika Hanoum 9-11",
-          "lat": 34.9229618264483,
-          "lng": 33.621744224729184,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/epilogi",
-          "prices": {
-            "porkchop": 12
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop",
-              "cat": "grilled",
-              "desc": "",
-              "price": 12
+              "price": 15
             }
           },
           "open": false
@@ -8720,6 +8674,62 @@
           "open": false
         },
         {
+          "name": "Epilogi - N.Topakas",
+          "slug": "epilogi",
+          "address": "Sittika Hanoum 9-11",
+          "lat": 34.9229618264483,
+          "lng": 33.621744224729184,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/epilogi",
+          "prices": {
+            "porkchop": 12
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "grilled",
+              "desc": "",
+              "price": 12
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "To Xitroulo",
+          "slug": "to-xitroulo",
+          "address": "Odysseos 5",
+          "lat": 34.9161644,
+          "lng": 33.62204342,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/to-xitroulo",
+          "prices": {
+            "porkchop": 17,
+            "mix": 9.5,
+            "mixLarge": 11.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα στα Κάρβουνα 800γρ",
+              "cat": "σπεσιαλιτε",
+              "desc": "Σερβίρεται με πίτα παφίτικη, φρέσκες τηγανητές πατάτες, ντομάτα, αγγουράκι, κρεμμύδι, μαϊντανό και λεμόνι",
+              "price": 17
+            },
+            "mix": {
+              "name": "Πίτα Χοιρινό με Σιεφταλιές",
+              "cat": "πιτες",
+              "desc": "",
+              "price": 9.5,
+              "tier": "generic"
+            },
+            "mixLarge": {
+              "name": "Πίτα Χοιρινό με Σιεφταλιές",
+              "cat": "πιτες",
+              "desc": "",
+              "price": 11.5,
+              "tier": "generic"
+            }
+          },
+          "open": false
+        },
+        {
           "name": "Delicious Kebab",
           "slug": "delicious-kebab",
           "address": "1is Apriliou 25b",
@@ -8735,86 +8745,6 @@
               "cat": "στη σχαρα",
               "desc": "650γρ",
               "price": 12
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Panos Steakhouse",
-          "slug": "panos-steakhouse",
-          "address": "7 Agkyras, Seafront Phinikoudes",
-          "lat": 34.91096928,
-          "lng": 33.63771181,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/panos-steakhouse",
-          "prices": {
-            "porkchop": 15.95
-          },
-          "items": {
-            "porkchop": {
-              "name": "Grilled Pork Chop (600gr)",
-              "cat": "main courses",
-              "desc": "Topped with grilled pineapple",
-              "price": 15.95
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Special Kebab House ",
-          "slug": "special-kebab-house",
-          "address": "31 Pavlou Valsamaki",
-          "lat": 34.91134837,
-          "lng": 33.63619859,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/special-kebab-house",
-          "prices": {
-            "porkchop": 15
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chops",
-              "cat": "grill",
-              "desc": "",
-              "price": 15
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Souvlakia I PrigkiPetsa",
-          "slug": "souvlakia-i-prigkipetsa",
-          "address": "Agiou Vasileiou 45A, Kamares",
-          "lat": 34.90735212,
-          "lng": 33.5975896,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/souvlakia-i-prigkipetsa",
-          "prices": {
-            "porkchop": 14
-          },
-          "items": {
-            "porkchop": {
-              "name": "Μπριζόλα Χοιρινή",
-              "cat": "στη σχαρα",
-              "desc": "750gr Μπριζόλα χοιρινή με κραμπί, μαϊντανός, ντομάτα, αγγουράκι κρεμμύδι, τηγανιτές πατάτες",
-              "price": 14
-            }
-          },
-          "open": false
-        },
-        {
-          "name": "Anergoi Ptixiouxoi Fastfood",
-          "slug": "anergoi-ptixiouxi-fastfood",
-          "address": "Grigori Afxentiou 15, Livadia",
-          "lat": 34.94909791,
-          "lng": 33.62295328,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/anergoi-ptixiouxi-fastfood",
-          "prices": {
-            "porkchop": 13.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Jumbo Pork Chop",
-              "cat": "on the grill",
-              "desc": "Served with a side of your choice",
-              "price": 13.5
             }
           },
           "open": false
@@ -8840,21 +8770,41 @@
           "open": false
         },
         {
-          "name": "Bellelene",
-          "slug": "bellelene",
-          "address": "Spartis 1 Pyla",
-          "lat": 34.97748709,
-          "lng": 33.68575925,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/bellelene",
+          "name": "Anergoi Ptixiouxoi Fastfood",
+          "slug": "anergoi-ptixiouxi-fastfood",
+          "address": "Grigori Afxentiou 15, Livadia",
+          "lat": 34.94909791,
+          "lng": 33.62295328,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/anergoi-ptixiouxi-fastfood",
           "prices": {
-            "porkchop": 14
+            "porkchop": 13.5
           },
           "items": {
             "porkchop": {
-              "name": "Pork Chop",
-              "cat": "grilled meat & traditional food",
-              "desc": "Served with fries and salad",
-              "price": 14
+              "name": "Jumbo Pork Chop",
+              "cat": "on the grill",
+              "desc": "Served with a side of your choice",
+              "price": 13.5
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Panos Steakhouse",
+          "slug": "panos-steakhouse",
+          "address": "7 Agkyras, Seafront Phinikoudes",
+          "lat": 34.91096928,
+          "lng": 33.63771181,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/panos-steakhouse",
+          "prices": {
+            "porkchop": 15.95
+          },
+          "items": {
+            "porkchop": {
+              "name": "Grilled Pork Chop (600gr)",
+              "cat": "main courses",
+              "desc": "Topped with grilled pineapple",
+              "price": 15.95
             }
           },
           "open": false
@@ -8880,26 +8830,6 @@
           "open": false
         },
         {
-          "name": "A33",
-          "slug": "a33",
-          "address": "33 Aigyptou avenue , Larnaca",
-          "lat": 34.91495244,
-          "lng": 33.62286089,
-          "url": "https://wolt.com/en/cyp/larnaca/restaurant/a33",
-          "prices": {
-            "porkchop": 14.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Jumbo Pork Chop",
-              "cat": "grilled dishes",
-              "desc": "Served with fries, salad, and French mustard",
-              "price": 14.5
-            }
-          },
-          "open": false
-        },
-        {
           "name": "Theatrale",
           "slug": "amfitheatro-grill-more",
           "address": "Dimosthenous Severi 5, Dromolaxia",
@@ -8915,6 +8845,66 @@
               "cat": "on the grill",
               "desc": "Served with pitta, jack Daniel sauce, french fries and salad",
               "price": 12
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Souvlakia I PrigkiPetsa",
+          "slug": "souvlakia-i-prigkipetsa",
+          "address": "Agiou Vasileiou 45A, Kamares",
+          "lat": 34.90735212,
+          "lng": 33.5975896,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/souvlakia-i-prigkipetsa",
+          "prices": {
+            "porkchop": 14
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα Χοιρινή",
+              "cat": "στη σχαρα",
+              "desc": "750gr Μπριζόλα χοιρινή με κραμπί, μαϊντανός, ντομάτα, αγγουράκι κρεμμύδι, τηγανιτές πατάτες",
+              "price": 14
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "Bellelene",
+          "slug": "bellelene",
+          "address": "Spartis 1 Pyla",
+          "lat": 34.97748709,
+          "lng": 33.68575925,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/bellelene",
+          "prices": {
+            "porkchop": 14
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "grilled meat & traditional food",
+              "desc": "Served with fries and salad",
+              "price": 14
+            }
+          },
+          "open": false
+        },
+        {
+          "name": "A33",
+          "slug": "a33",
+          "address": "33 Aigyptou avenue , Larnaca",
+          "lat": 34.91495244,
+          "lng": 33.62286089,
+          "url": "https://wolt.com/en/cyp/larnaca/restaurant/a33",
+          "prices": {
+            "porkchop": 14.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Jumbo Pork Chop",
+              "cat": "grilled dishes",
+              "desc": "Served with fries, salad, and French mustard",
+              "price": 14.5
             }
           },
           "open": false
