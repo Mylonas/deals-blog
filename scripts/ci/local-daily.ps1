@@ -135,8 +135,26 @@ if ($branch -ne 'master') {
 
 Step 'pull' {
   Log 'Pulling latest master'
+  # A run that died mid-rebase would block every later run: clear it first.
+  if ((Test-Path .git/rebase-merge) -or (Test-Path .git/rebase-apply)) {
+    Log '  a rebase from an earlier run was left open; aborting it'
+    git rebase --abort 2>&1 | ForEach-Object { Log "  git: $_" }
+  }
   git pull --rebase --autostash origin master 2>&1 | ForEach-Object { Log "  git: $_" }
-  if ($LASTEXITCODE -ne 0) { throw "git pull --rebase exited $LASTEXITCODE" }
+  if ($LASTEXITCODE -ne 0) {
+    Log '  pull failed; aborting the rebase so the checkout is not left half-done'
+    git rebase --abort 2>&1 | ForEach-Object { Log "  git: $_" }
+    # Unpushed commits made only of daily data ("chore: ...") are rebuilt by this
+    # run anyway, so drop them and start from GitHub. Anything else is kept.
+    $local = @(git log --format=%s origin/master..HEAD)
+    $other = @($local | Where-Object { $_ -notmatch '^chore' })
+    if ($local.Count -gt 0 -and $other.Count -eq 0) {
+      Log "  dropping $($local.Count) unpushed data commit(s); this run makes fresh ones"
+      git reset --hard origin/master 2>&1 | ForEach-Object { Log "  git: $_" }
+    } else {
+      throw "git pull --rebase exited $LASTEXITCODE (unpushed work kept, fix by hand)"
+    }
+  }
 }
 
 Step 'jobs' {
