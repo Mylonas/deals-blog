@@ -1,8 +1,15 @@
 {
-  "fetchedAt": "2026-12-12T10:30:42.550Z",
+  "fetchedAt": "2026-12-12T10:33:51.995Z",
   "count": 33,
   "notStatedCount": 2,
   "sources": [
+    {
+      "id": "eey",
+      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
     {
       "id": "dsa",
       "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
@@ -32,13 +39,6 @@
       "error": null
     },
     {
-      "id": "eey",
-      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "cyta",
       "name": "Cyta (ΑΤΗΚ)",
       "found": 15,
@@ -46,33 +46,16 @@
       "error": null
     },
     {
-      "id": "shso",
-      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "found": 0,
-      "count": 7,
-      "error": null,
-      "carriedForward": true
-    },
-    {
       "id": "cpa",
       "name": "Αρχή Λιμένων Κύπρου",
-      "found": 0,
+      "found": 2,
       "count": 0,
-      "error": null,
-      "via": "site→browser"
+      "error": null
     },
     {
       "id": "cera",
       "name": "ΡΑΕΚ (Ρυθμιστική Αρχή Ενέργειας)",
       "found": 3,
-      "count": 0,
-      "error": null,
-      "via": "site→browser"
-    },
-    {
-      "id": "ocecpr",
-      "name": "ΓΕΡΗΕΤ (Επίτροπος Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων)",
-      "found": 13,
       "count": 0,
       "error": null,
       "via": "site→browser"
@@ -85,11 +68,12 @@
       "error": null
     },
     {
-      "id": "cso",
-      "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
-      "found": 0,
+      "id": "ocecpr",
+      "name": "ΓΕΡΗΕΤ (Επίτροπος Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων)",
+      "found": 13,
       "count": 0,
-      "error": null
+      "error": null,
+      "via": "site→browser"
     },
     {
       "id": "competition",
@@ -100,12 +84,27 @@
       "blocked": true
     },
     {
+      "id": "cso",
+      "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "crta",
       "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
       "found": 0,
       "count": 0,
       "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\n",
       "blocked": true
+    },
+    {
+      "id": "cna",
+      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
+      "found": 6,
+      "count": 0,
+      "error": null,
+      "via": "cna→browser"
     },
     {
       "id": "thoc",
@@ -129,13 +128,6 @@
       "error": null
     },
     {
-      "id": "cysec",
-      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
-      "found": 3,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "centralbank",
       "name": "Κεντρική Τράπεζα της Κύπρου",
       "found": 0,
@@ -143,24 +135,30 @@
       "error": null
     },
     {
-      "id": "cna",
-      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
-      "found": 6,
-      "count": 0,
-      "error": null,
-      "via": "cna→browser"
-    },
-    {
-      "id": "hfc",
-      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
-      "found": 4,
+      "id": "cysec",
+      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
+      "found": 3,
       "count": 0,
       "error": null
     },
     {
       "id": "kedipes",
       "name": "ΚΕΔΙΠΕΣ",
-      "found": 0,
+      "found": 1,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hfc",
+      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
+      "found": 29,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "onek",
+      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
+      "found": 16,
       "count": 0,
       "error": null
     },
@@ -187,10 +185,10 @@
       "error": null
     },
     {
-      "id": "onek",
-      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "found": 16,
-      "count": 0,
+      "id": "shso",
+      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "found": 76,
+      "count": 7,
       "error": null
     },
     {
@@ -208,16 +206,16 @@
       "error": null
     },
     {
-      "id": "ekk",
-      "name": "Ένωση Κοινοτήτων Κύπρου",
-      "found": 3,
+      "id": "research",
+      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
+      "found": 5,
       "count": 0,
       "error": null
     },
     {
-      "id": "research",
-      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
-      "found": 5,
+      "id": "ekk",
+      "name": "Ένωση Κοινοτήτων Κύπρου",
+      "found": 3,
       "count": 0,
       "error": null
     },
@@ -243,17 +241,17 @@
       "error": null
     },
     {
-      "id": "ucy",
-      "name": "Πανεπιστήμιο Κύπρου",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "cing",
       "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "found": 3,
       "count": 2,
+      "error": null
+    },
+    {
+      "id": "cyens",
+      "name": "CYENS Centre of Excellence",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -264,8 +262,8 @@
       "error": null
     },
     {
-      "id": "cyens",
-      "name": "CYENS Centre of Excellence",
+      "id": "ucy",
+      "name": "Πανεπιστήμιο Κύπρου",
       "found": 0,
       "count": 0,
       "error": null
@@ -285,8 +283,22 @@
       "error": null
     },
     {
+      "id": "govcy",
+      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
+      "found": 1,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "eoa-pafou",
       "name": "ΕΟΑ Πάφου",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "eoa-ammochostou",
+      "name": "ΕΟΑ Αμμοχώστου",
       "found": 0,
       "count": 0,
       "error": null
@@ -299,11 +311,12 @@
       "error": null
     },
     {
-      "id": "eoa-ammochostou",
-      "name": "ΕΟΑ Αμμοχώστου",
+      "id": "eoa-lefkosias",
+      "name": "ΕΟΑ Λευκωσίας",
       "found": 0,
-      "count": 0,
-      "error": null
+      "count": 2,
+      "error": null,
+      "carriedForward": true
     },
     {
       "id": "dimos-lefkosias",
@@ -320,9 +333,9 @@
       "error": null
     },
     {
-      "id": "govcy",
-      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
-      "found": 1,
+      "id": "dimos-notias-lefkosias",
+      "name": "Δήμος Νότιας Λευκωσίας-Ιδαλίου",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -334,33 +347,15 @@
       "error": null
     },
     {
-      "id": "dimos-notias-lefkosias",
-      "name": "Δήμος Νότιας Λευκωσίας-Ιδαλίου",
-      "found": 0,
-      "count": 0,
-      "error": null,
-      "via": "site→browser"
-    },
-    {
       "id": "dimos-lemesou",
       "name": "Δήμος Λεμεσού",
-      "found": 0,
+      "found": 3,
       "count": 1,
-      "error": null,
-      "via": "site→browser",
-      "carriedForward": true
+      "error": null
     },
     {
       "id": "dimos-polemidion",
       "name": "Δήμος Πολεμιδιών",
-      "found": 0,
-      "count": 0,
-      "error": null,
-      "via": "site→browser"
-    },
-    {
-      "id": "dimos-anatolikis-lemesou",
-      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
       "found": 0,
       "count": 0,
       "error": null
@@ -369,6 +364,13 @@
       "id": "dimos-dytikis-lemesou",
       "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
       "found": 7,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-anatolikis-lemesou",
+      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -399,8 +401,7 @@
       "name": "Δήμος Λευκάρων",
       "found": 0,
       "count": 0,
-      "error": null,
-      "via": "site→browser"
+      "error": null
     },
     {
       "id": "dimos-pafou",
@@ -428,8 +429,7 @@
       "name": "Δήμος Πόλης Χρυσοχούς",
       "found": 0,
       "count": 0,
-      "error": null,
-      "via": "site→browser"
+      "error": null
     },
     {
       "id": "dimos-akama",
@@ -439,16 +439,24 @@
       "error": null
     },
     {
-      "id": "dimos-ammochostou",
-      "name": "Δήμος Παραλιμνίου-Δερύνειας",
-      "found": 30,
-      "count": 0,
-      "error": null
+      "id": "dimos-agias-napas",
+      "name": "Δήμος Αγίας Νάπας",
+      "found": 0,
+      "count": 1,
+      "error": null,
+      "carriedForward": true
     },
     {
       "id": "dimos-athienou",
       "name": "Δήμος Αθηένου",
       "found": 27,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-ammochostou",
+      "name": "Δήμος Παραλιμνίου-Δερύνειας",
+      "found": 30,
       "count": 0,
       "error": null
     },
@@ -470,23 +478,10 @@
     {
       "id": "hio",
       "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
-      "found": 5,
+      "found": 0,
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "eoa-lefkosias",
-      "name": "ΕΟΑ Λευκωσίας",
-      "found": 43,
-      "count": 2,
-      "error": null
-    },
-    {
-      "id": "dimos-agias-napas",
-      "name": "Δήμος Αγίας Νάπας",
-      "found": 11,
-      "count": 1,
-      "error": null
+      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
+      "blocked": true
     }
   ],
   "jobs": [
@@ -539,7 +534,8 @@
       "deadlineFrom": "page",
       "scale": "A9–A11",
       "reviewed": "open",
-      "evidenceUrl": "https://www.agianapa.org.cy/el/enimerosi/nea-anakoinoseis/new/1746-πλήρωση-κενής-θέσης-λειτουργού-τεχνικής-υπηρεσίας-πολιτική-μηχανική"
+      "evidenceUrl": "https://www.agianapa.org.cy/el/enimerosi/nea-anakoinoseis/new/1746-πλήρωση-κενής-θέσης-λειτουργού-τεχνικής-υπηρεσίας-πολιτική-μηχανική",
+      "carriedForward": true
     },
     {
       "id": "573b297b52ea",
@@ -564,8 +560,7 @@
       "locationFrom": "title",
       "deadlineFrom": "page",
       "reviewed": "open",
-      "evidenceUrl": "https://www.limassol.org.cy/el/news/%CF%80%CF%81%CE%BF%CF%83%CE%BB%CE%B7%CF%88%CE%B7-%CE%B5%CF%81%CE%B3%CE%BF%CE%B4%CE%BF%CF%84%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CF%89%CE%BD-%CE%BA%CE%B1%CE%B8%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%B5%CE%BD%CE%B7%CF%82-%CE%B4%CE%B9%CE%B1%CF%81%CE%BA%CE%B5%CE%B9%CE%B1%CF%82-%CF%83%CF%84%CE%BF%CE%BD-%CE%B4%CE%B7%CE%BC%CE%BF-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CE%BF%CF%85-3",
-      "carriedForward": true
+      "evidenceUrl": "https://www.limassol.org.cy/el/news/%CF%80%CF%81%CE%BF%CF%83%CE%BB%CE%B7%CF%88%CE%B7-%CE%B5%CF%81%CE%B3%CE%BF%CE%B4%CE%BF%CF%84%CE%BF%CF%85%CE%BC%CE%B5%CE%BD%CF%89%CE%BD-%CE%BA%CE%B1%CE%B8%CE%BF%CF%81%CE%B9%CF%83%CE%BC%CE%B5%CE%BD%CE%B7%CF%82-%CE%B4%CE%B9%CE%B1%CF%81%CE%BA%CE%B5%CE%B9%CE%B1%CF%82-%CF%83%CF%84%CE%BF%CE%BD-%CE%B4%CE%B7%CE%BC%CE%BF-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CE%BF%CF%85-3"
     },
     {
       "id": "cf5e39ed2f32",
@@ -618,7 +613,8 @@
       "deadlineFrom": "pdf",
       "scale": "A13",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf"
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf",
+      "carriedForward": true
     },
     {
       "id": "f24ac60a3eaa",
@@ -645,7 +641,8 @@
       "deadlineFrom": "pdf",
       "scale": "A9–A12",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf"
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf",
+      "carriedForward": true
     },
     {
       "id": "a376137b2805",
@@ -932,8 +929,7 @@
       "deadlineTime": "14:30",
       "deadlineFrom": "listing",
       "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-dyo-2-kenon-theseon-iatrikon-leitourgon/",
-      "carriedForward": true
+      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-dyo-2-kenon-theseon-iatrikon-leitourgon/"
     },
     {
       "id": "8b71720a2294",
@@ -988,8 +984,7 @@
       "deadlineTime": "14:30",
       "deadlineFrom": "listing",
       "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-theseon-leitourgon-anthropinou-dynamikou-1-1-2027/",
-      "carriedForward": true
+      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-theseon-leitourgon-anthropinou-dynamikou-1-1-2027/"
     },
     {
       "id": "7a4977520bee",
@@ -1044,8 +1039,7 @@
       "deadlineTime": "14:30",
       "deadlineFrom": "listing",
       "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-iatrikou-leitourgou-3/",
-      "carriedForward": true
+      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-iatrikou-leitourgou-3/"
     },
     {
       "id": "93eb38cf4f64",
@@ -1100,8 +1094,7 @@
       "deadlineTime": "14:30",
       "deadlineFrom": "listing",
       "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-michanikou-ktirion-kai-ypodomon-ilektrologiki-michaniki-25-12-2026/",
-      "carriedForward": true
+      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-michanikou-ktirion-kai-ypodomon-ilektrologiki-michaniki-25-12-2026/"
     },
     {
       "id": "8161cd25f18e",
@@ -1135,8 +1128,7 @@
       "deadlineTime": "14:30",
       "deadlineFrom": "listing",
       "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-oikonomikou-diefthynti-diefthynsis-lemesou-pafou-1-1-2027/",
-      "carriedForward": true
+      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-oikonomikou-diefthynti-diefthynsis-lemesou-pafou-1-1-2027/"
     },
     {
       "id": "1c16bb01cad5",
@@ -1163,8 +1155,7 @@
       "deadlineTime": "14:30",
       "deadlineFrom": "listing",
       "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/proistamenou-monadas-diadikasion-kai-diktyou-poiotitas-1-1-2027/",
-      "carriedForward": true
+      "evidenceUrl": "https://www.shso.org.cy/job-position/proistamenou-monadas-diadikasion-kai-diktyou-poiotitas-1-1-2027/"
     },
     {
       "id": "af1a3a7298fa",
@@ -1191,8 +1182,7 @@
       "deadlineTime": "14:30",
       "deadlineFrom": "listing",
       "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-iatrikou-leitourgou-18-12-2026/",
-      "carriedForward": true
+      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-iatrikou-leitourgou-18-12-2026/"
     },
     {
       "id": "264b7bd961d6",
