@@ -16,6 +16,7 @@ import { deadlineFromPdf, saveCache } from './lib/pdf.mjs';
 import { deadlineFromPage } from './lib/page.mjs';
 import { isPastDeadline, nicosiaNow } from './lib/time.mjs';
 import { applyReviews } from './lib/review.mjs';
+import { pickCarried } from './lib/carry.mjs';
 import { buildOrgs } from './build-orgs.mjs';
 import { addScaleData } from './lib/scale.mjs';
 import * as psc from './adapters/psc.mjs';
@@ -236,12 +237,9 @@ async function main() {
   // that has genuinely closed still ages out; the entries refresh the next time
   // that source is reachable — e.g. the local daily run, which scrapes from a
   // residential IP the government firewalls do not block.
-  const failedIds = new Set(failures.map((r) => r.source.id));
   const freshIds = new Set(fresh.map((job) => job.id));
   const previous = await readJson(JOBS_FILE, { jobs: [] });
-  const carried = [...(previous.jobs ?? []), ...(previous.notStated ?? [])]
-    .filter((job) => failedIds.has(job.sourceId) && !freshIds.has(job.id) && classify(job, now) !== 'drop')
-    .map((job) => ({ ...job, carriedForward: true }));
+  const carried = pickCarried({ previous, results, freshIds, isLive: (job) => classify(job, now) !== 'drop' });
 
   const sorter = (a, b) => a.employer.localeCompare(b.employer, 'el') || a.title.localeCompare(b.title, 'el');
   const everything = [...fresh, ...carried];
@@ -289,7 +287,7 @@ async function main() {
           ...(r.via && r.via !== r.source.adapter ? { via: r.via } : {}),
           ...(r.blocked ? { blocked: true } : {}),
           // Errored this run, but its prior openings were kept rather than dropped.
-          ...(r.error && (kept.get(r.source.id) ?? 0) + (keptNotStated.get(r.source.id) ?? 0) > 0 ? { carriedForward: true } : {}),
+          ...((r.error || r.jobs.length === 0) && (kept.get(r.source.id) ?? 0) + (keptNotStated.get(r.source.id) ?? 0) > 0 ? { carriedForward: true } : {}),
         })),
         jobs,
         notStated,
