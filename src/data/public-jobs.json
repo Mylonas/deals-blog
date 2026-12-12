@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-12T05:57:50.616Z",
-  "count": 33,
+  "fetchedAt": "2026-12-12T06:05:12.408Z",
+  "count": 30,
   "notStatedCount": 2,
   "sources": [
     {
@@ -11,17 +11,10 @@
       "error": null
     },
     {
-      "id": "cna",
-      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
-      "found": 6,
+      "id": "dsa",
+      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
+      "found": 12,
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "defa",
-      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
-      "found": 1,
-      "count": 1,
       "error": null
     },
     {
@@ -32,10 +25,10 @@
       "error": null
     },
     {
-      "id": "dsa",
-      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
-      "found": 12,
-      "count": 0,
+      "id": "defa",
+      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
+      "found": 1,
+      "count": 1,
       "error": null
     },
     {
@@ -60,9 +53,9 @@
       "error": null
     },
     {
-      "id": "hio",
-      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
-      "found": 5,
+      "id": "eac",
+      "name": "ΑΗΚ / Electricity Authority of Cyprus",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -75,34 +68,43 @@
       "via": "site→browser"
     },
     {
-      "id": "crta",
-      "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
-      "found": 0,
+      "id": "ocecpr",
+      "name": "ΓΕΡΗΕΤ (Επίτροπος Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων)",
+      "found": 13,
       "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n\u001b[2m  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\u001b[22m\n",
-      "blocked": true
-    },
-    {
-      "id": "eac",
-      "name": "ΑΗΚ / Electricity Authority of Cyprus",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "cso",
-      "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
-      "found": 7,
-      "count": 0,
-      "error": null
+      "error": null,
+      "via": "site→browser"
     },
     {
       "id": "competition",
       "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
       "found": 0,
       "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CONNECTION_RESET at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n\u001b[2m  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\u001b[22m\n",
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
       "blocked": true
+    },
+    {
+      "id": "cso",
+      "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "crta",
+      "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
+      "found": 0,
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\n",
+      "blocked": true
+    },
+    {
+      "id": "cna",
+      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
+      "found": 6,
+      "count": 0,
+      "error": null,
+      "via": "cna→browser"
     },
     {
       "id": "thoc",
@@ -140,13 +142,6 @@
       "error": null
     },
     {
-      "id": "ocecpr",
-      "name": "ΓΕΡΗΕΤ (Επίτροπος Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων)",
-      "found": 13,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "hfc",
       "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
       "found": 29,
@@ -173,6 +168,14 @@
       "found": 0,
       "count": 0,
       "error": null
+    },
+    {
+      "id": "anad",
+      "name": "ΑνΑΔ (Αρχή Ανάπτυξης Ανθρώπινου Δυναμικού)",
+      "found": 0,
+      "count": 0,
+      "error": null,
+      "via": "site→browser"
     },
     {
       "id": "onek",
@@ -203,38 +206,9 @@
       "error": null
     },
     {
-      "id": "ucy",
-      "name": "Πανεπιστήμιο Κύπρου",
-      "found": 14,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "anad",
-      "name": "ΑνΑΔ (Αρχή Ανάπτυξης Ανθρώπινου Δυναμικού)",
-      "found": 0,
-      "count": 0,
-      "error": null,
-      "via": "site→browser"
-    },
-    {
       "id": "ekk",
       "name": "Ένωση Κοινοτήτων Κύπρου",
       "found": 3,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
-      "found": 1,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "ouc",
-      "name": "Ανοικτό Πανεπιστήμιο Κύπρου",
-      "found": 0,
       "count": 0,
       "error": null
     },
@@ -253,10 +227,31 @@
       "error": null
     },
     {
+      "id": "ouc",
+      "name": "Ανοικτό Πανεπιστήμιο Κύπρου",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "ucm",
+      "name": "Ένωση Δήμων Κύπρου",
+      "found": 14,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "cing",
       "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "found": 3,
       "count": 2,
+      "error": null
+    },
+    {
+      "id": "cyens",
+      "name": "CYENS Centre of Excellence",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -267,10 +262,17 @@
       "error": null
     },
     {
-      "id": "eoa-lefkosias",
-      "name": "ΕΟΑ Λευκωσίας",
-      "found": 43,
-      "count": 2,
+      "id": "ucy",
+      "name": "Πανεπιστήμιο Κύπρου",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -288,23 +290,23 @@
       "error": null
     },
     {
-      "id": "ucm",
-      "name": "Ένωση Δήμων Κύπρου",
-      "found": 14,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
+      "id": "eoa-pafou",
+      "name": "ΕΟΑ Πάφου",
       "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "eoa-larnakas",
-      "name": "ΕΟΑ Λάρνακας",
-      "found": 46,
+      "id": "eoa-lefkosias",
+      "name": "ΕΟΑ Λευκωσίας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "eoa-ammochostou",
+      "name": "ΕΟΑ Αμμοχώστου",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -316,18 +318,17 @@
       "error": null
     },
     {
-      "id": "govcy",
-      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
-      "found": 1,
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-strovolou",
-      "name": "Δήμος Στροβόλου",
-      "found": 31,
+      "id": "dimos-lakatamias",
+      "name": "Δήμος Λακατάμειας",
+      "found": 0,
       "count": 0,
-      "notStated": 1,
       "error": null
     },
     {
@@ -345,6 +346,27 @@
       "error": null
     },
     {
+      "id": "eoa-larnakas",
+      "name": "ΕΟΑ Λάρνακας",
+      "found": 46,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-polemidion",
+      "name": "Δήμος Πολεμιδιών",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "govcy",
+      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
+      "found": 1,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "dimos-anatolikis-lemesou",
       "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
       "found": 0,
@@ -352,8 +374,22 @@
       "error": null
     },
     {
-      "id": "dimos-polemidion",
-      "name": "Δήμος Πολεμιδιών",
+      "id": "dimos-larnakas",
+      "name": "Δήμος Λάρνακας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-aradippou",
+      "name": "Δήμος Αραδίππου",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-lefkaron",
+      "name": "Δήμος Λευκάρων",
       "found": 0,
       "count": 0,
       "error": null
@@ -366,9 +402,9 @@
       "error": null
     },
     {
-      "id": "dimos-latsion-geriou",
-      "name": "Δήμος Λατσιών-Γερίου",
-      "found": 13,
+      "id": "dimos-pafou",
+      "name": "Δήμος Πάφου",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -380,38 +416,11 @@
       "error": null
     },
     {
-      "id": "dimos-larnakas",
-      "name": "Δήμος Λάρνακας",
-      "found": 40,
+      "id": "dimos-strovolou",
+      "name": "Δήμος Στροβόλου",
+      "found": 31,
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-lefkaron",
-      "name": "Δήμος Λευκάρων",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "cyens",
-      "name": "CYENS Centre of Excellence",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eoa-ammochostou",
-      "name": "ΕΟΑ Αμμοχώστου",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eoa-pafou",
-      "name": "ΕΟΑ Πάφου",
-      "found": 0,
-      "count": 0,
+      "notStated": 1,
       "error": null
     },
     {
@@ -429,9 +438,23 @@
       "error": null
     },
     {
-      "id": "dimos-lakatamias",
-      "name": "Δήμος Λακατάμειας",
+      "id": "dimos-agias-napas",
+      "name": "Δήμος Αγίας Νάπας",
       "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-latsion-geriou",
+      "name": "Δήμος Λατσιών-Γερίου",
+      "found": 13,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-ammochostou",
+      "name": "Δήμος Παραλιμνίου-Δερύνειας",
+      "found": 30,
       "count": 0,
       "error": null
     },
@@ -439,20 +462,6 @@
       "id": "dimos-athienou",
       "name": "Δήμος Αθηένου",
       "found": 27,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-agias-napas",
-      "name": "Δήμος Αγίας Νάπας",
-      "found": 11,
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": "dimos-ammochostou",
-      "name": "Δήμος Παραλιμνίου-Δερύνειας",
-      "found": 32,
       "count": 0,
       "error": null
     },
@@ -465,18 +474,12 @@
       "error": null
     },
     {
-      "id": "dimos-aradippou",
-      "name": "Δήμος Αραδίππου",
+      "id": "hio",
+      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
       "found": 0,
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-pafou",
-      "name": "Δήμος Πάφου",
-      "found": 0,
-      "count": 0,
-      "error": null
+      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
+      "blocked": true
     }
   ],
   "jobs": [
@@ -503,33 +506,6 @@
       "locationFrom": "district",
       "deadlineTime": "14:00",
       "deadlineFrom": "page"
-    },
-    {
-      "id": "46bf50f033e2",
-      "sourceId": "dimos-agias-napas",
-      "employer": "Δήμος Αγίας Νάπας",
-      "sector": "municipality",
-      "district": "famagusta",
-      "title": "Πλήρωση Κενής Θέσης Λειτουργού Τεχνικής Υπηρεσίας (Πολιτική Μηχανική)",
-      "url": "https://www.agianapa.org.cy/el/enimerosi/nea-anakoinoseis/new/1746-%CF%80%CE%BB%CE%AE%CF%81%CF%89%CF%83%CE%B7-%CE%BA%CE%B5%CE%BD%CE%AE%CF%82-%CE%B8%CE%AD%CF%83%CE%B7%CF%82-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%BF%CF%8D-%CF%84%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CE%AE%CF%82-%CF%85%CF%80%CE%B7%CF%81%CE%B5%CF%83%CE%AF%CE%B1%CF%82-%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%AE-%CE%BC%CE%B7%CF%87%CE%B1%CE%BD%CE%B9%CE%BA%CE%AE",
-      "published": null,
-      "deadline": "2026-12-29",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Αγία Νάπα",
-          "district": "famagusta",
-          "districtName": "Αμμόχωστος",
-          "lat": 34.9884,
-          "lon": 33.9993
-        }
-      ],
-      "locationFrom": "employer",
-      "deadlineTime": "12:00",
-      "deadlineFrom": "page",
-      "scale": "A9–A11",
-      "reviewed": "open",
-      "evidenceUrl": "https://www.agianapa.org.cy/el/enimerosi/nea-anakoinoseis/new/1746-πλήρωση-κενής-θέσης-λειτουργού-τεχνικής-υπηρεσίας-πολιτική-μηχανική"
     },
     {
       "id": "573b297b52ea",
@@ -582,59 +558,6 @@
       "scale": "A15",
       "reviewed": "open",
       "evidenceUrl": "https://eoalemesos.org.cy/el/news-details/%CF%80%CF%81%CE%BF%CE%BA%CE%AE%CF%81%CF%85%CE%BE%CE%B7-%CE%B8%CE%AD%CF%83%CE%B7%CF%82-%CE%B4%CE%B9%CE%B5%CF%85%CE%B8%CF%85%CE%BD%CF%84%CE%AE-%CF%84%CE%B5%CF%87%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD-%CF%85%CF%80%CE%B7%CF%81%CE%B5%CF%83%CE%B9%CF%8E%CE%BD-%CF%83%CF%84%CE%BF%CE%BD-%CE%B5%CE%BF%CE%B1-%CE%BB%CE%B5%CE%BC%CE%B5%CF%83%CE%BF%CF%8D"
-    },
-    {
-      "id": "82d722156812",
-      "sourceId": "eoa-lefkosias",
-      "employer": "ΕΟΑ Λευκωσίας",
-      "sector": "district-organisation",
-      "district": "nicosia",
-      "title": "Προκήρυξη (1) Θέσης Ανώτερου Διοικητικού Λειτουργού (Εξυπηρέτηση Πολιτών, Εφαρμογής Κοινωνικής Πολιτικής, Επικοινωνίας και Ευρωπαϊκών Έργων Κοινωνικού Χαρακτήρα)",
-      "url": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf",
-      "published": "2026-11-01",
-      "deadline": "2026-12-31",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "employer",
-      "deadlineFrom": "pdf",
-      "scale": "A13",
-      "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf"
-    },
-    {
-      "id": "f24ac60a3eaa",
-      "sourceId": "eoa-lefkosias",
-      "employer": "ΕΟΑ Λευκωσίας",
-      "sector": "district-organisation",
-      "district": "nicosia",
-      "title": "Προκήρυξη (1) Θέσης Εκτελεστικού Μηχανικού στην Μηχανολογική Μηχανική Οχημάτων (Αυτοκινήτων)",
-      "url": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf",
-      "published": "2026-11-01",
-      "deadline": "2026-12-31",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "employer",
-      "deadlineTime": "12:00",
-      "deadlineFrom": "pdf",
-      "scale": "A9–A12",
-      "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf"
     },
     {
       "id": "a376137b2805",
