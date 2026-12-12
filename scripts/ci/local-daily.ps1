@@ -117,6 +117,14 @@ $today = Get-Date -Format 'yyyy-MM-dd'
 $started = Get-Date
 Log "=== local daily start ==="
 
+# jobs-dev page: sources GitHub runners cannot read (eoa-lefkosias, dimos-agias-napas, hio). Works in its own
+# clone, so it runs first and regardless of the master check below or any other step's outcome.
+try {
+  $jd = Join-Path $PSScriptRoot 'jobs-dev-local.ps1'
+  if (Test-Path $jd) { & powershell -NoProfile -ExecutionPolicy Bypass -File $jd 2>&1 | ForEach-Object { Log "  jobs-dev: $_" } }
+} catch { Log "ERROR: jobs-dev step: $($_.Exception.Message)" }
+Set-Location $repo
+
 # The task commits to master. Refuse to run on a feature branch or with a stuck rebase,
 # otherwise data commits would land on the wrong branch.
 $branch = (git rev-parse --abbrev-ref HEAD 2>&1 | Out-String).Trim()
