@@ -32,7 +32,7 @@ const CONCURRENCY = 6;
 //  - anti-bot protection — a 403/401, a 429, or a Cloudflare interstitial;
 //  - a network-layer refusal — the connection reset / DNS / TLS drop that
 //    `fetch` surfaces as the opaque "fetch failed".
-// In both cases a real (stealth) browser with a genuine fingerprint is often
+// In both cases a real browser is often
 // let straight through, so both are worth a browser retry rather than dropping
 // the employer as if it had no vacancies.
 const BLOCKED_RE = /HTTP\s*(401|403|429)\b|forbidden|just a moment|attention required|checking your browser|cloudflare/i;

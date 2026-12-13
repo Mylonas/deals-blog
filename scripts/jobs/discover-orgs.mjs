@@ -9,7 +9,7 @@
 // list that we do NOT already monitor? It does not wire them in — a human still
 // confirms each new source's vacancy page and adapter — but it makes the gap
 // impossible to overlook. gov.cy 403s datacenter IPs, so this goes through the
-// same stealth browser the scraper uses for blocked sources.
+// same plain browser the scraper uses for blocked sources.
 
 import { readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';

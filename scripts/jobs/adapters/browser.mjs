@@ -11,15 +11,12 @@ import { extractJobs } from './site.mjs';
 
 let browserPromise = null;
 
-// Plain headless Chromium is fingerprinted and served the same Cloudflare
-// challenge as a bare fetch, so the stealth plugin is what actually gets us in.
+// A plain browser, for pages that need JavaScript. No disguise: a site that
+// refuses automated visitors is left alone.
 async function launch() {
-  const { chromium } = await import('playwright-extra');
-  const { default: stealth } = await import('puppeteer-extra-plugin-stealth');
-  chromium.use(stealth());
+  const { chromium } = await import('playwright');
   return chromium.launch({
     headless: true,
-    args: ['--disable-blink-features=AutomationControlled'],
   });
 }
 
