@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:51:58.469Z",
+  "updatedAt": "2026-12-15T06:28:40.127Z",
   "scrapedAt": "2026-12-10T04:58:19.398Z",
   "note": "Top drinks and Freddo prices scraped monthly via Playwright from Wolt/Foody/Bolt Food Cyprus. topDrinks is empty until the first monthly run.",
   "items": [
@@ -1054,21 +1054,6 @@
       },
       "cafes": [
         {
-          "cafe": "Mini Cafe Mini Donuts",
-          "freddo": 1.8,
-          "slug": "75978-mini-cafe-mini-donuts",
-          "provider_id": 75978,
-          "address": "Avraam Antoniou 9, Lakatamia Lakatameia 2330, Lefkosia",
-          "lat": 35.12951,
-          "lng": 33.3197,
-          "url": "https://food.bolt.eu/en/261-nicosia/p/75978-mini-cafe-mini-donuts",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
           "cafe": "Pi Baked & Brew",
           "freddo": 1.9,
           "slug": "pi-baked-kai-brew-2000684747",
@@ -1153,12 +1138,35 @@
           ]
         },
         {
-          "cafe": "Bake On Wood",
+          "cafe": "Donde All Day",
+          "freddo": 2,
+          "slug": "donde-all-day-3407",
+          "url": "https://www.foody.com.cy/delivery/leykosia/donde-all-day-3407",
+          "address": null,
+          "lat": 35.09972,
+          "lng": 33.29855,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:00-18:00",
+            "Monday": "07:00-18:00",
+            "Tuesday": "07:00-18:00",
+            "Wednesday": "07:00-18:00",
+            "Thursday": "07:00-18:00",
+            "Friday": "07:00-18:00",
+            "Saturday": "07:00-18:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Old Town Yiannis Canteen",
           "freddo": 2.2,
-          "address": "Archbishop Makarios III, 19a",
-          "lat": 35.11667357,
-          "lng": 33.37868972,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/bake-on-wood",
+          "address": "Peonos 1",
+          "lat": 35.17296307,
+          "lng": 33.36920577,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/old-town-yiannis-canteen",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -1411,6 +1419,18 @@
           ]
         },
         {
+          "cafe": "Bakalicom",
+          "freddo": 2.3,
+          "address": "Archiepiskopou Makariou III 1 1065, Nicosia, Cyprus",
+          "lat": 35.16884524,
+          "lng": 33.35938454,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/bakalicom",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
           "cafe": "Gusto Cafe",
           "freddo": 2.3,
           "slug": "143523-gusto-cafe",
@@ -1622,8 +1642,8 @@
           "slug": "zorbas",
           "url": "https://www.foody.com.cy/delivery/menu/zorbas",
           "address": null,
-          "lat": 35.102733,
-          "lng": 33.379558,
+          "lat": null,
+          "lng": null,
           "source": "foody",
           "hours": {
             "Sunday": "07:00-21:00",
@@ -1778,102 +1798,6 @@
           ]
         },
         {
-          "cafe": "Loukou Bakery, Confectionary & More",
-          "freddo": 2.5,
-          "address": "Stasikratous 1, Themistokli Dervi 9",
-          "lat": 35.16717338,
-          "lng": 33.35830685,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/loukou-bakery",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Baristro All Day Bar",
-          "freddo": 2.5,
-          "address": "109B Larnakos, Aglantzia",
-          "lat": 35.15506886,
-          "lng": 33.39921028,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/baristro-all-day-bar",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Coffee Cow Strovolos",
-          "freddo": 2.5,
-          "address": "Leoforos Strovolou 227 A",
-          "lat": 35.13291586,
-          "lng": 33.32893083,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/coffee-cow-strovolos",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Just Be",
-          "freddo": 2.5,
-          "address": "Leoforos Kirinias 123",
-          "lat": 35.14878279,
-          "lng": 33.38759726,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/just-be",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Cavello Cafe",
-          "freddo": 2.5,
-          "address": "This is a virtual venue",
-          "lat": 35.1652454,
-          "lng": 33.3188164,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/cavello-cafe",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Efstocho Cafe",
-          "freddo": 2.5,
-          "address": "Lefkotheou, Egkomi",
-          "lat": 35.14451358,
-          "lng": 33.31493392,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/efstocho-cafe",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Kitsios Cafe",
-          "freddo": 2.5,
-          "address": "Ayiou Georgiou 24A, Latsia ",
-          "lat": 35.10428949,
-          "lng": 33.38437254,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/kitsios-cafe",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Bean Story Cafe",
-          "freddo": 2.5,
-          "address": "Agiou Stylianou 30",
-          "lat": 35.12113266,
-          "lng": 33.32412949,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/bean-story-cafe",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
           "cafe": "Street Coffee",
           "freddo": 2.5,
           "slug": "75062-street-coffee",
@@ -1957,6 +1881,21 @@
           "lat": 35.16017,
           "lng": 33.35348,
           "url": "https://food.bolt.eu/en/261-nicosia/p/2691-grind-caffe",
+          "source": "bolt",
+          "freddoSource": "bolt",
+          "platforms": [
+            "bolt"
+          ]
+        },
+        {
+          "cafe": "Coffee Express Acropolis",
+          "freddo": 2.5,
+          "slug": "202357-coffee-express-acropolis",
+          "provider_id": 202357,
+          "address": "Acropoleos Ave 58, Strovolos, 2012",
+          "lat": 35.149792,
+          "lng": 33.359825,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/202357-coffee-express-acropolis",
           "source": "bolt",
           "freddoSource": "bolt",
           "platforms": [
@@ -2355,29 +2294,6 @@
           ]
         },
         {
-          "cafe": "Coffee Express Acropolis",
-          "freddo": 2.5,
-          "slug": "coffee-express-acropolis-2000707491",
-          "url": "https://www.foody.com.cy/delivery/leykosia/coffee-express-acropolis-2000707491",
-          "address": null,
-          "lat": 35.149556,
-          "lng": 33.359782,
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "08:20-16:00",
-            "Tuesday": "08:20-16:00",
-            "Wednesday": "08:20-16:00",
-            "Thursday": "08:20-16:00",
-            "Friday": "07:30-13:50",
-            "Saturday": "closed"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "K.S. Espresso Nine",
           "freddo": 2.5,
           "slug": "k-s-espresso-nine",
@@ -2539,29 +2455,6 @@
           ]
         },
         {
-          "cafe": "ELIZ Espresso Bar",
-          "freddo": 2.5,
-          "slug": "eliz-espresso-bar",
-          "url": "https://www.foody.com.cy/delivery/menu/eliz-espresso-bar",
-          "address": null,
-          "lat": 35.151655,
-          "lng": 33.204467,
-          "source": "foody",
-          "hours": {
-            "Sunday": "08:00-17:30",
-            "Monday": "07:30-18:30",
-            "Tuesday": "07:30-18:30",
-            "Wednesday": "07:30-18:30",
-            "Thursday": "07:30-18:30",
-            "Friday": "07:30-18:30",
-            "Saturday": "07:30-18:30"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "The Train Bar",
           "freddo": 2.5,
           "slug": "the-train-bar-2000604368",
@@ -2578,6 +2471,29 @@
             "Thursday": "10:00-16:00",
             "Friday": "09:00-16:00",
             "Saturday": "closed"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "ELIZ Espresso Bar",
+          "freddo": 2.5,
+          "slug": "eliz-espresso-bar",
+          "url": "https://www.foody.com.cy/delivery/menu/eliz-espresso-bar",
+          "address": null,
+          "lat": 35.151655,
+          "lng": 33.204467,
+          "source": "foody",
+          "hours": {
+            "Sunday": "08:00-17:30",
+            "Monday": "07:30-18:30",
+            "Tuesday": "07:30-18:30",
+            "Wednesday": "07:30-18:30",
+            "Thursday": "07:30-18:30",
+            "Friday": "07:30-18:30",
+            "Saturday": "07:30-18:30"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -2746,29 +2662,6 @@
           ]
         },
         {
-          "cafe": "Qawa espresso bar by Kawa coffee",
-          "freddo": 2.5,
-          "slug": "qawa-espresso-bar-by-kawa-coffee",
-          "url": "https://www.foody.com.cy/delivery/leykosia/qawa-espresso-bar-by-kawa-coffee",
-          "address": null,
-          "lat": 35.146897,
-          "lng": 33.355756,
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "06:00-16:00",
-            "Tuesday": "06:00-16:00",
-            "Wednesday": "06:00-16:00",
-            "Thursday": "06:00-16:00",
-            "Friday": "06:00-16:00",
-            "Saturday": "06:30-14:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Momento De oro",
           "freddo": 2.5,
           "slug": "momento-de-oro-2000501234",
@@ -2792,22 +2685,22 @@
           ]
         },
         {
-          "cafe": "Mikes Square Cafe",
+          "cafe": "Qawa espresso bar by Kawa coffee",
           "freddo": 2.5,
-          "slug": "mikes-square-cafe-2000467034",
-          "url": "https://www.foody.com.cy/delivery/leykosia/mikes-square-cafe-2000467034",
+          "slug": "qawa-espresso-bar-by-kawa-coffee",
+          "url": "https://www.foody.com.cy/delivery/leykosia/qawa-espresso-bar-by-kawa-coffee",
           "address": null,
-          "lat": 35.170031,
-          "lng": 33.360694,
+          "lat": 35.146897,
+          "lng": 33.355756,
           "source": "foody",
           "hours": {
-            "Sunday": "07:00-24:00",
-            "Monday": "08:00-02:00",
-            "Tuesday": "08:00-24:00",
-            "Wednesday": "08:00-24:00",
-            "Thursday": "08:00-24:00",
-            "Friday": "08:00-02:00",
-            "Saturday": "08:00-24:00"
+            "Sunday": "closed",
+            "Monday": "06:00-16:00",
+            "Tuesday": "06:00-16:00",
+            "Wednesday": "06:00-16:00",
+            "Thursday": "06:00-16:00",
+            "Friday": "06:00-16:00",
+            "Saturday": "06:30-14:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -2831,6 +2724,29 @@
             "Thursday": "07:00-20:00",
             "Friday": "07:00-20:00",
             "Saturday": "07:00-16:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Mikes Square Cafe",
+          "freddo": 2.5,
+          "slug": "mikes-square-cafe-2000467034",
+          "url": "https://www.foody.com.cy/delivery/leykosia/mikes-square-cafe-2000467034",
+          "address": null,
+          "lat": 35.170031,
+          "lng": 33.360694,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:00-24:00",
+            "Monday": "08:00-02:00",
+            "Tuesday": "08:00-24:00",
+            "Wednesday": "08:00-24:00",
+            "Thursday": "08:00-24:00",
+            "Friday": "08:00-02:00",
+            "Saturday": "08:00-24:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -3054,7 +2970,7 @@
           "lng": 33.33827,
           "source": "foody",
           "hours": {
-            "Sunday": "09:00-13:00",
+            "Sunday": "16:00-19:30",
             "Monday": "closed",
             "Tuesday": "closed",
             "Wednesday": "closed",
@@ -3130,29 +3046,6 @@
             "Thursday": "06:30-17:00",
             "Friday": "06:30-17:00",
             "Saturday": "06:45-14:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Donde All Day",
-          "freddo": 2.5,
-          "slug": "donde-all-day-3407",
-          "url": "https://www.foody.com.cy/delivery/leykosia/donde-all-day-3407",
-          "address": null,
-          "lat": 35.09972,
-          "lng": 33.29855,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-18:00",
-            "Monday": "07:00-18:00",
-            "Tuesday": "07:00-18:00",
-            "Wednesday": "07:00-18:00",
-            "Thursday": "07:00-18:00",
-            "Friday": "07:00-18:00",
-            "Saturday": "07:00-18:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -3425,30 +3318,6 @@
           ]
         },
         {
-          "cafe": "Teal Gourmet Snack Bar",
-          "freddo": 2.6,
-          "address": "Arxiepiskopou Makariou III 92",
-          "lat": 35.16061554,
-          "lng": 33.37144699,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/teal-gourmet-snack-bar",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Coffee Wave",
-          "freddo": 2.6,
-          "address": "Dimokratias Avenue 85",
-          "lat": 35.1772657,
-          "lng": 33.3235331,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/coffee-wave-cy",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
           "cafe": "IL TOTO",
           "freddo": 2.6,
           "slug": "il-toto",
@@ -3506,7 +3375,7 @@
           "hours": {
             "Sunday": "closed",
             "Monday": "07:00-17:45",
-            "Tuesday": "07:00-15:45",
+            "Tuesday": "07:30-15:45",
             "Wednesday": "07:00-17:45",
             "Thursday": "07:00-17:45",
             "Friday": "07:00-17:45",
@@ -3610,29 +3479,6 @@
           ]
         },
         {
-          "cafe": "Arabica Coffee House",
-          "freddo": 2.6,
-          "slug": "arabica-coffee-house",
-          "url": "https://www.foody.com.cy/delivery/menu/arabica-coffee-house",
-          "address": null,
-          "lat": null,
-          "lng": null,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:30-13:15",
-            "Monday": "07:00-15:00",
-            "Tuesday": "07:00-15:00",
-            "Wednesday": "07:00-15:00",
-            "Thursday": "07:00-15:00",
-            "Friday": "07:00-15:00",
-            "Saturday": "07:30-15:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Lost in Caffeine",
           "freddo": 2.65,
           "slug": "lost-in-caffeine",
@@ -3643,7 +3489,7 @@
           "source": "foody",
           "hours": {
             "Sunday": "08:00-14:00",
-            "Monday": "06:50-15:30",
+            "Monday": "07:15-15:30",
             "Tuesday": "06:50-15:30",
             "Wednesday": "06:50-15:30",
             "Thursday": "06:50-15:30",
@@ -3653,6 +3499,54 @@
           "freddoSource": "foody",
           "platforms": [
             "foody"
+          ]
+        },
+        {
+          "cafe": "Coffee Addicted ",
+          "freddo": 2.7,
+          "address": "Kyrenias 121B Aglantzia",
+          "lat": 35.14882077,
+          "lng": 33.38823636,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/coffee-addicted",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Vivar",
+          "freddo": 2.7,
+          "address": "Leoforos John Kennety 105 Pallouriotissa",
+          "lat": 35.17269669,
+          "lng": 33.3880603,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/vivar",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Palmyra Cafe",
+          "freddo": 2.7,
+          "address": "Agiou Ilarionos 35",
+          "lat": 35.18859626,
+          "lng": 33.38331237,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/palmyra-cafe-b3e5a5",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Makalu Espresso Bar",
+          "freddo": 2.7,
+          "address": "Ifigenias 35A",
+          "lat": 35.1526045,
+          "lng": 33.3641213,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/makalu-espresso-bar",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
           ]
         },
         {
@@ -3810,29 +3704,6 @@
             "Thursday": "closed",
             "Friday": "closed",
             "Saturday": "closed"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Palmyra Cafe",
-          "freddo": 2.7,
-          "slug": "palmyra-cafe-2000788565",
-          "url": "https://www.foody.com.cy/delivery/leykosia/palmyra-cafe-2000788565",
-          "address": null,
-          "lat": 35.188494,
-          "lng": 33.38368,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-22:30",
-            "Monday": "07:00-22:30",
-            "Tuesday": "07:00-22:30",
-            "Wednesday": "07:00-22:30",
-            "Thursday": "07:00-22:30",
-            "Friday": "07:00-22:30",
-            "Saturday": "07:00-22:30"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -4071,29 +3942,6 @@
           ]
         },
         {
-          "cafe": "Coffee Addicted",
-          "freddo": 2.7,
-          "slug": "coffee-addicted-2000576598",
-          "url": "https://www.foody.com.cy/delivery/leykosia/coffee-addicted-2000576598",
-          "address": null,
-          "lat": 35.148688,
-          "lng": 33.388062,
-          "source": "foody",
-          "hours": {
-            "Sunday": "08:15-12:30",
-            "Monday": "06:45-15:30",
-            "Tuesday": "06:45-15:30",
-            "Wednesday": "06:45-15:30",
-            "Thursday": "06:45-15:30",
-            "Friday": "06:45-15:30",
-            "Saturday": "07:45-13:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Fast Utopia",
           "freddo": 2.7,
           "slug": "Fast-Utopia-2000567607",
@@ -4191,17 +4039,17 @@
           "slug": "red-sheep-coffee",
           "url": "https://www.foody.com.cy/delivery/menu/red-sheep-coffee",
           "address": null,
-          "lat": 35.16084,
-          "lng": 33.356271,
+          "lat": 35.149117,
+          "lng": 33.210824,
           "source": "foody",
           "hours": {
             "Sunday": "closed",
-            "Monday": "07:30-18:00",
-            "Tuesday": "07:30-18:00",
-            "Wednesday": "07:30-18:00",
-            "Thursday": "07:30-18:00",
-            "Friday": "07:30-18:00",
-            "Saturday": "08:00-13:00"
+            "Monday": "07:30-18:30",
+            "Tuesday": "07:30-18:30",
+            "Wednesday": "07:30-18:30",
+            "Thursday": "07:30-18:30",
+            "Friday": "07:30-18:30",
+            "Saturday": "07:30-16:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -4278,29 +4126,6 @@
           ]
         },
         {
-          "cafe": "MAKALU ESPRESSO BAR",
-          "freddo": 2.7,
-          "slug": "makalu-espresso-bar",
-          "url": "https://www.foody.com.cy/delivery/menu/makalu-espresso-bar",
-          "address": null,
-          "lat": 35.15266,
-          "lng": 33.364277,
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "06:30-17:30",
-            "Tuesday": "06:30-17:30",
-            "Wednesday": "06:30-17:30",
-            "Thursday": "06:30-17:30",
-            "Friday": "06:30-17:30",
-            "Saturday": "06:30-13:30"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Bruno Coffee Stores",
           "freddo": 2.7,
           "slug": "bruno-coffee-stores-2000333940",
@@ -4333,36 +4158,13 @@
           "lng": 33.36376,
           "source": "foody",
           "hours": {
-            "Sunday": "closed",
-            "Monday": "07:00-15:00",
-            "Tuesday": "07:00-15:00",
-            "Wednesday": "07:00-15:00",
-            "Thursday": "07:00-15:00",
-            "Friday": "07:00-15:00",
-            "Saturday": "08:00-12:30"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Vivar Cyprus Nicosia",
-          "freddo": 2.7,
-          "slug": "vivar-cyprus-levkosia-2000271376",
-          "url": "https://www.foody.com.cy/delivery/leykosia/vivar-cyprus-levkosia-2000271376",
-          "address": null,
-          "lat": 35.172822,
-          "lng": 33.388271,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-20:00",
-            "Monday": "07:00-20:00",
-            "Tuesday": "07:00-20:00",
-            "Wednesday": "07:00-20:00",
-            "Thursday": "08:00-20:00",
-            "Friday": "07:00-20:00",
-            "Saturday": "07:00-20:00"
+            "Sunday": "13:00-23:00",
+            "Monday": "13:00-23:00",
+            "Tuesday": "13:00-23:00",
+            "Wednesday": "13:00-23:00",
+            "Thursday": "13:00-23:00",
+            "Friday": "13:00-23:00",
+            "Saturday": "13:00-23:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -4578,6 +4380,66 @@
           ]
         },
         {
+          "cafe": "51 Coffee Bar Pallouriotissa",
+          "freddo": 2.8,
+          "address": "Larnacos 137, Pallouriotissa",
+          "lat": 35.1642929,
+          "lng": 33.3836646,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/51-coffee-bar-pallouriotissa",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Cafe Route 66 Aglantzia",
+          "freddo": 2.8,
+          "address": "Larnakos 62A, 2101, Aglantzia",
+          "lat": 35.15766457,
+          "lng": 33.39308351,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/cafe-route-66-aglantzia",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Le Gout Athalassas",
+          "freddo": 2.8,
+          "address": "Athalassas Avenue 159",
+          "lat": 35.1422639,
+          "lng": 33.3692551,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/le-gout-athalassas",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Kawacom’s Diagorou",
+          "freddo": 2.8,
+          "address": "4H diagorou street ",
+          "lat": 35.16961168,
+          "lng": 33.3571099,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/kawacoms-diagorou",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Sandwichtsadiko",
+          "freddo": 2.8,
+          "address": "Themistokli Dervi 43D ",
+          "lat": 35.16345265,
+          "lng": 33.35891173,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/sandwichtsadiko",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
           "cafe": "Zaki Coffee Shop",
           "freddo": 2.8,
           "slug": "zaki-coffee-shop-2000835939",
@@ -4663,29 +4525,6 @@
             "Thursday": "07:00-19:00",
             "Friday": "07:00-19:00",
             "Saturday": "07:00-19:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Le Goût",
-          "freddo": 2.8,
-          "slug": "le-gout",
-          "url": "https://www.foody.com.cy/delivery/menu/le-gout",
-          "address": null,
-          "lat": 35.105341,
-          "lng": 33.41344,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-21:30",
-            "Monday": "06:00-21:30",
-            "Tuesday": "06:00-21:30",
-            "Wednesday": "06:00-21:30",
-            "Thursday": "06:00-21:30",
-            "Friday": "06:00-21:30",
-            "Saturday": "06:00-21:30"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -4923,29 +4762,6 @@
           ]
         },
         {
-          "cafe": "Gellissimo Biscoto",
-          "freddo": 2.8,
-          "slug": "gellissimo-biscoto",
-          "url": "https://www.foody.com.cy/delivery/menu/gellissimo-biscoto",
-          "address": null,
-          "lat": 35.134449,
-          "lng": 33.356346,
-          "source": "foody",
-          "hours": {
-            "Sunday": "08:00-23:00",
-            "Monday": "08:00-23:00",
-            "Tuesday": "08:00-23:00",
-            "Wednesday": "08:00-23:00",
-            "Thursday": "08:00-23:00",
-            "Friday": "08:00-23:00",
-            "Saturday": "08:00-23:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "KAWA Bull's-i Coffee Tseri",
           "freddo": 2.8,
           "slug": "kawa-bulls-i-coffee-tseri-2000669772",
@@ -4962,6 +4778,29 @@
             "Thursday": "06:30-17:45",
             "Friday": "06:30-17:45",
             "Saturday": "06:00-17:45"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Gellissimo Biscoto",
+          "freddo": 2.8,
+          "slug": "gellissimo-biscoto",
+          "url": "https://www.foody.com.cy/delivery/menu/gellissimo-biscoto",
+          "address": null,
+          "lat": 35.134449,
+          "lng": 33.356346,
+          "source": "foody",
+          "hours": {
+            "Sunday": "08:00-23:00",
+            "Monday": "08:00-23:00",
+            "Tuesday": "08:00-23:00",
+            "Wednesday": "08:00-23:00",
+            "Thursday": "08:00-23:00",
+            "Friday": "08:00-23:00",
+            "Saturday": "08:00-23:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -5077,29 +4916,6 @@
             "Thursday": "closed",
             "Friday": "15:30-20:00",
             "Saturday": "09:00-22:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Cafe Route 66",
-          "freddo": 2.8,
-          "slug": "cafe-route-66",
-          "url": "https://www.foody.com.cy/delivery/menu/cafe-route-66",
-          "address": null,
-          "lat": null,
-          "lng": null,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-17:45",
-            "Monday": "07:00-17:45",
-            "Tuesday": "07:00-17:45",
-            "Wednesday": "07:00-17:45",
-            "Thursday": "07:00-17:45",
-            "Friday": "07:00-17:45",
-            "Saturday": "07:00-17:45"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -5740,7 +5556,7 @@
             "Sunday": "closed",
             "Monday": "07:00-15:20",
             "Tuesday": "07:00-15:30",
-            "Wednesday": "07:00-14:30",
+            "Wednesday": "07:00-15:30",
             "Thursday": "07:00-15:30",
             "Friday": "07:00-13:30",
             "Saturday": "closed"
@@ -5843,29 +5659,6 @@
           ]
         },
         {
-          "cafe": "Cranky microroastery",
-          "freddo": 2.9,
-          "slug": "cranky-microroastery-2000662144",
-          "url": "https://www.foody.com.cy/delivery/leykosia/cranky-microroastery-2000662144",
-          "address": null,
-          "lat": 35.163633,
-          "lng": 33.357974,
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "07:30-16:45",
-            "Tuesday": "07:30-16:45",
-            "Wednesday": "07:30-16:45",
-            "Thursday": "07:30-16:45",
-            "Friday": "07:30-16:45",
-            "Saturday": "09:30-16:45"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Cozy Coffee",
           "freddo": 2.9,
           "slug": "cozy-coffee-2000662152",
@@ -5882,6 +5675,29 @@
             "Thursday": "07:00-22:00",
             "Friday": "07:00-22:00",
             "Saturday": "07:00-22:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Cranky microroastery",
+          "freddo": 2.9,
+          "slug": "cranky-microroastery-2000662144",
+          "url": "https://www.foody.com.cy/delivery/leykosia/cranky-microroastery-2000662144",
+          "address": null,
+          "lat": 35.163633,
+          "lng": 33.357974,
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "07:30-16:45",
+            "Tuesday": "07:30-16:45",
+            "Wednesday": "07:30-16:45",
+            "Thursday": "07:30-16:45",
+            "Friday": "07:30-16:45",
+            "Saturday": "09:30-16:45"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -6129,12 +5945,12 @@
           "source": "foody",
           "hours": {
             "Sunday": "closed",
-            "Monday": "07:00-17:00",
-            "Tuesday": "07:00-17:00",
-            "Wednesday": "07:00-17:00",
-            "Thursday": "07:00-17:00",
-            "Friday": "07:00-17:00",
-            "Saturday": "07:00-14:30"
+            "Monday": "07:00-17:30",
+            "Tuesday": "07:00-17:30",
+            "Wednesday": "07:00-17:30",
+            "Thursday": "07:00-17:30",
+            "Friday": "07:00-17:30",
+            "Saturday": "07:30-14:30"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -6303,29 +6119,6 @@
           ]
         },
         {
-          "cafe": "To Mpaxari Cafe",
-          "freddo": 3,
-          "slug": "to-mpaxari-cafe-2000394237",
-          "url": "https://www.foody.com.cy/delivery/leykosia/to-mpaxari-cafe-2000394237",
-          "address": null,
-          "lat": 35.137573,
-          "lng": 33.332463,
-          "source": "foody",
-          "hours": {
-            "Sunday": "09:00-17:00",
-            "Monday": "08:00-19:00",
-            "Tuesday": "08:00-19:00",
-            "Wednesday": "08:00-19:00",
-            "Thursday": "08:00-19:00",
-            "Friday": "08:00-19:00",
-            "Saturday": "08:00-17:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "LOCAL All Day",
           "freddo": 3,
           "slug": "local-all-day-2000396836",
@@ -6342,6 +6135,29 @@
             "Thursday": "08:30-22:30",
             "Friday": "08:30-22:30",
             "Saturday": "09:00-22:30"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "To Mpaxari Cafe",
+          "freddo": 3,
+          "slug": "to-mpaxari-cafe-2000394237",
+          "url": "https://www.foody.com.cy/delivery/leykosia/to-mpaxari-cafe-2000394237",
+          "address": null,
+          "lat": 35.137573,
+          "lng": 33.332463,
+          "source": "foody",
+          "hours": {
+            "Sunday": "09:00-17:00",
+            "Monday": "08:00-19:00",
+            "Tuesday": "08:00-19:00",
+            "Wednesday": "08:00-19:00",
+            "Thursday": "08:00-19:00",
+            "Friday": "08:00-19:00",
+            "Saturday": "08:00-17:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -6809,29 +6625,6 @@
           ]
         },
         {
-          "cafe": "George Snack",
-          "freddo": 3.2,
-          "slug": "george-snack",
-          "url": "https://www.foody.com.cy/delivery/leykosia/george-snack",
-          "address": null,
-          "lat": 35.167541,
-          "lng": 33.368248,
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "08:00-18:00",
-            "Tuesday": "08:00-18:00",
-            "Wednesday": "08:00-18:00",
-            "Thursday": "08:00-18:00",
-            "Friday": "08:00-18:00",
-            "Saturday": "08:00-14:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Green Colibri Specialty Coffee",
           "freddo": 3.2,
           "slug": "green-colibri-specialty-coffee",
@@ -6848,6 +6641,29 @@
             "Thursday": "07:00-16:45",
             "Friday": "07:00-16:45",
             "Saturday": "08:00-14:45"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "George Snack",
+          "freddo": 3.2,
+          "slug": "george-snack",
+          "url": "https://www.foody.com.cy/delivery/leykosia/george-snack",
+          "address": null,
+          "lat": 35.167541,
+          "lng": 33.368248,
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "08:00-18:00",
+            "Tuesday": "08:00-18:00",
+            "Wednesday": "08:00-18:00",
+            "Thursday": "08:00-18:00",
+            "Friday": "08:00-18:00",
+            "Saturday": "08:00-14:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -6888,11 +6704,11 @@
           "source": "foody",
           "hours": {
             "Sunday": "closed",
-            "Monday": "08:00-16:45",
-            "Tuesday": "08:00-16:45",
-            "Wednesday": "08:00-16:45",
-            "Thursday": "00:00-16:45",
-            "Friday": "08:00-16:45",
+            "Monday": "08:00-17:45",
+            "Tuesday": "08:00-17:45",
+            "Wednesday": "08:00-17:45",
+            "Thursday": "08:00-17:45",
+            "Friday": "08:00-17:45",
             "Saturday": "08:00-13:45"
           },
           "freddoSource": "foody",
@@ -7108,22 +6924,22 @@
           ]
         },
         {
-          "cafe": "Coffee Lab",
+          "cafe": "Arabica Coffee House Engomi",
           "freddo": 3.5,
-          "slug": "coffee-lab",
-          "url": "https://www.foody.com.cy/delivery/menu/coffee-lab",
+          "slug": "arabica-coffee-house-engomi-2000516315",
+          "url": "https://www.foody.com.cy/delivery/leykosia/arabica-coffee-house-engomi-2000516315",
           "address": null,
-          "lat": 35.146743,
-          "lng": 33.326426,
+          "lat": 35.165344,
+          "lng": 33.318867,
           "source": "foody",
           "hours": {
-            "Sunday": "08:00-15:45",
-            "Monday": "08:00-15:45",
-            "Tuesday": "08:00-15:45",
-            "Wednesday": "08:00-15:45",
-            "Thursday": "08:00-15:45",
-            "Friday": "08:00-15:45",
-            "Saturday": "08:00-15:45"
+            "Sunday": "08:15-22:00",
+            "Monday": "07:45-22:00",
+            "Tuesday": "07:45-22:00",
+            "Wednesday": "07:45-22:00",
+            "Thursday": "07:45-22:00",
+            "Friday": "07:45-22:00",
+            "Saturday": "08:15-22:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -7140,13 +6956,36 @@
           "lng": null,
           "source": "foody",
           "hours": {
-            "Sunday": "07:00-15:30",
+            "Sunday": "07:00-17:00",
             "Monday": "07:00-17:00",
             "Tuesday": "07:00-17:00",
             "Wednesday": "07:00-17:00",
             "Thursday": "07:00-17:00",
             "Friday": "07:00-17:00",
-            "Saturday": "07:00-15:30"
+            "Saturday": "07:00-17:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Arabica Coffee House",
+          "freddo": 3.6,
+          "slug": "arabica-coffee-house",
+          "url": "https://www.foody.com.cy/delivery/menu/arabica-coffee-house",
+          "address": null,
+          "lat": 35.14212,
+          "lng": 33.353233,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:00-21:30",
+            "Monday": "07:00-21:30",
+            "Tuesday": "07:00-21:30",
+            "Wednesday": "07:00-21:30",
+            "Thursday": "07:00-21:30",
+            "Friday": "07:00-21:30",
+            "Saturday": "07:00-21:30"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -7407,21 +7246,6 @@
           ]
         },
         {
-          "cafe": "Goppion Caffe Omonoias",
-          "freddo": 2.3,
-          "slug": "29080-goppion-caffe-omonoias",
-          "provider_id": 29080,
-          "address": "65 Omonoias, 3052 Limassol",
-          "lat": 34.66796,
-          "lng": 33.0137,
-          "url": "https://food.bolt.eu/en/442-limassol/p/29080-goppion-caffe-omonoias",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
           "cafe": "Vendi Papafilippou Ice Cream",
           "freddo": 2.3,
           "slug": "vendi-papafilippou-ice-cream-2000489738",
@@ -7537,51 +7361,6 @@
           ]
         },
         {
-          "cafe": "Boss Coffee Shop",
-          "freddo": 2.4,
-          "slug": "49004-boss-coffee-shop",
-          "provider_id": 49004,
-          "address": "Georgiou Griva Digeni 2, Limassol, Cyprus",
-          "lat": 34.68484,
-          "lng": 33.05278,
-          "url": "https://food.bolt.eu/en/442-limassol/p/49004-boss-coffee-shop",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
-          "cafe": "Caffe Costadoro Limani",
-          "freddo": 2.4,
-          "slug": "59123-caffe-costadoro-limani",
-          "provider_id": 59123,
-          "address": "Old Harbour, Limassol",
-          "lat": 34.66997,
-          "lng": 33.04208,
-          "url": "https://food.bolt.eu/en/442-limassol/p/59123-caffe-costadoro-limani",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
-          "cafe": "The Doctor Espresso",
-          "freddo": 2.4,
-          "slug": "86007-the-doctor-espresso",
-          "provider_id": 86007,
-          "address": "Odos Pafou 191, 4150 Limassol",
-          "lat": 34.67583,
-          "lng": 33.00366,
-          "url": "https://food.bolt.eu/en/442-limassol/p/86007-the-doctor-espresso",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
           "cafe": "Zorbas",
           "freddo": 2.4,
           "slug": "zorbas",
@@ -7636,10 +7415,8 @@
           "url": "https://wolt.com/en/cyp/limassol/restaurant/coffee-taste-polemidia",
           "freddoSource": "wolt",
           "platforms": [
-            "wolt",
-            "bolt"
-          ],
-          "boltUrl": "https://food.bolt.eu/en/442-limassol/p/126000-coffee-taste-polemidia"
+            "wolt"
+          ]
         },
         {
           "cafe": "Costadoro Coffee Linopetras",
@@ -7651,66 +7428,6 @@
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
-          ]
-        },
-        {
-          "cafe": "Caldi Coffee Beans Agias Phylaxeos",
-          "freddo": 2.5,
-          "slug": "172671-caldi-coffee-beans-agias-phylaxeos",
-          "provider_id": 172671,
-          "address": "April 1st 292 3117 Limassol Cyprus",
-          "lat": 34.707412,
-          "lng": 33.025133,
-          "url": "https://food.bolt.eu/en/442-limassol/p/172671-caldi-coffee-beans-agias-phylaxeos",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
-          "cafe": "Coffee Moment Break",
-          "freddo": 2.5,
-          "slug": "34383-coffee-moment-break",
-          "provider_id": 34383,
-          "address": "150A Ayias Phylaxeos, 3087, Limassol, Cyprus",
-          "lat": 34.69338,
-          "lng": 33.0348,
-          "url": "https://food.bolt.eu/en/442-limassol/p/34383-coffee-moment-break",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
-          "cafe": "Coffee Corner Katholikis",
-          "freddo": 2.5,
-          "slug": "108642-coffee-corner-katholikis",
-          "provider_id": 108642,
-          "address": "Dodekanisou 24B  3021 Limassol",
-          "lat": 34.68342,
-          "lng": 33.03506,
-          "url": "https://food.bolt.eu/en/442-limassol/p/108642-coffee-corner-katholikis",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
-          "cafe": "G spot Cafe",
-          "freddo": 2.5,
-          "slug": "183058-g-spot-cafe",
-          "provider_id": 183058,
-          "address": "Agias Filaxeos 34b 3025 Limassol Cyprus",
-          "lat": 34.68033,
-          "lng": 33.04002,
-          "url": "https://food.bolt.eu/en/442-limassol/p/183058-g-spot-cafe",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
           ]
         },
         {
@@ -7829,29 +7546,6 @@
           ]
         },
         {
-          "cafe": "The Little Prince",
-          "freddo": 2.5,
-          "slug": "the-little-prince",
-          "url": "https://www.foody.com.cy/delivery/menu/the-little-prince",
-          "address": null,
-          "lat": 34.686158,
-          "lng": 33.022912,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-23:00",
-            "Monday": "07:00-23:45",
-            "Tuesday": "07:00-23:45",
-            "Wednesday": "07:00-23:45",
-            "Thursday": "07:00-23:45",
-            "Friday": "07:00-23:45",
-            "Saturday": "08:00-24:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Gorilla Coffee House",
           "freddo": 2.5,
           "slug": "gorilla-coffee-house-2000588796",
@@ -7868,6 +7562,29 @@
             "Thursday": "07:00-23:45",
             "Friday": "07:00-23:45",
             "Saturday": "07:45-23:30"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "The Little Prince",
+          "freddo": 2.5,
+          "slug": "the-little-prince",
+          "url": "https://www.foody.com.cy/delivery/menu/the-little-prince",
+          "address": null,
+          "lat": 34.686158,
+          "lng": 33.022912,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:00-23:00",
+            "Monday": "07:00-23:45",
+            "Tuesday": "07:00-23:45",
+            "Wednesday": "07:00-23:45",
+            "Thursday": "07:00-23:45",
+            "Friday": "07:00-23:45",
+            "Saturday": "08:00-24:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -8245,21 +7962,6 @@
           ]
         },
         {
-          "cafe": "COFFEE TO GO by Convenience Store",
-          "freddo": 2.6,
-          "slug": "53843-coffee-to-go-by-convenience-store",
-          "provider_id": 53843,
-          "address": "Anoikodomiseos 65A, 4104 Limassol",
-          "lat": 34.7104,
-          "lng": 33.05892,
-          "url": "https://food.bolt.eu/en/442-limassol/p/53843-coffee-to-go-by-convenience-store",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
           "cafe": "Bru Coffee",
           "freddo": 2.6,
           "slug": "bru-coffee-2000821396",
@@ -8504,36 +8206,6 @@
           ]
         },
         {
-          "cafe": "Como Coffeeshop Makedonias",
-          "freddo": 2.7,
-          "slug": "199067-como-coffeeshop-makedonias",
-          "provider_id": 199067,
-          "address": "Leoforos spyrou Kyprianou 2, 3070, limassol",
-          "lat": 34.689534,
-          "lng": 33.018388,
-          "url": "https://food.bolt.eu/en/442-limassol/p/199067-como-coffeeshop-makedonias",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
-          "cafe": "Coffee Club - Utopia Coffee",
-          "freddo": 2.7,
-          "slug": "442515-coffee-club-utopia-coffee",
-          "provider_id": 442515,
-          "address": "Marinou Geroulanou 74 4153 Limassol Cyprus",
-          "lat": 34.684996,
-          "lng": 33.006301,
-          "url": "https://food.bolt.eu/en/442-limassol/p/442515-coffee-club-utopia-coffee",
-          "source": "bolt",
-          "freddoSource": "bolt",
-          "platforms": [
-            "bolt"
-          ]
-        },
-        {
           "cafe": "Mocha Coffee",
           "freddo": 2.7,
           "slug": "mocha-coffee-2000839718",
@@ -8567,11 +8239,11 @@
           "source": "foody",
           "hours": {
             "Sunday": "closed",
-            "Monday": "07:00-19:00",
-            "Tuesday": "07:00-19:00",
-            "Wednesday": "07:00-19:00",
-            "Thursday": "07:00-19:00",
-            "Friday": "07:00-19:00",
+            "Monday": "07:00-18:30",
+            "Tuesday": "07:00-18:30",
+            "Wednesday": "07:00-18:30",
+            "Thursday": "07:00-18:30",
+            "Friday": "07:00-18:30",
             "Saturday": "07:00-16:00"
           },
           "freddoSource": "foody",
@@ -9897,29 +9569,6 @@
           ]
         },
         {
-          "cafe": "Il Fresco By Day",
-          "freddo": 3,
-          "slug": "il-fresco-by-day-2000537551",
-          "url": "https://www.foody.com.cy/delivery/lemesos/il-fresco-by-day-2000537551",
-          "address": null,
-          "lat": 34.691589,
-          "lng": 33.03536,
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "closed",
-            "Tuesday": "closed",
-            "Wednesday": "closed",
-            "Thursday": "closed",
-            "Friday": "closed",
-            "Saturday": "closed"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "TIN HOUSE",
           "freddo": 3,
           "slug": "tin-house",
@@ -9936,6 +9585,29 @@
             "Thursday": "07:30-18:00",
             "Friday": "07:30-18:00",
             "Saturday": "08:00-18:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Il Fresco By Day",
+          "freddo": 3,
+          "slug": "il-fresco-by-day-2000537551",
+          "url": "https://www.foody.com.cy/delivery/lemesos/il-fresco-by-day-2000537551",
+          "address": null,
+          "lat": 34.691589,
+          "lng": 33.03536,
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "closed",
+            "Tuesday": "closed",
+            "Wednesday": "closed",
+            "Thursday": "closed",
+            "Friday": "closed",
+            "Saturday": "closed"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -10044,13 +9716,13 @@
           "lng": 33.082637,
           "source": "foody",
           "hours": {
-            "Sunday": "07:00-17:00",
-            "Monday": "07:00-17:00",
-            "Tuesday": "07:00-17:00",
-            "Wednesday": "07:00-17:00",
-            "Thursday": "07:00-17:00",
-            "Friday": "07:00-17:00",
-            "Saturday": "07:00-17:00"
+            "Sunday": "closed",
+            "Monday": "07:00-14:00",
+            "Tuesday": "07:00-14:00",
+            "Wednesday": "07:00-14:00",
+            "Thursday": "07:00-14:00",
+            "Friday": "07:00-14:00",
+            "Saturday": "07:00-14:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -10097,29 +9769,6 @@
             "Thursday": "06:30-15:15",
             "Friday": "06:30-15:15",
             "Saturday": "08:00-13:45"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Jam Limassol",
-          "freddo": 3,
-          "slug": "jam-limassol",
-          "url": "https://www.foody.com.cy/delivery/lemesos/jam-limassol",
-          "address": null,
-          "lat": 34.672579,
-          "lng": 33.042948,
-          "source": "foody",
-          "hours": {
-            "Sunday": "10:00-18:00",
-            "Monday": "10:00-15:00",
-            "Tuesday": "10:00-15:00",
-            "Wednesday": "10:00-15:00",
-            "Thursday": "10:00-15:00",
-            "Friday": "10:00-15:00",
-            "Saturday": "10:00-18:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -10614,6 +10263,29 @@
           ]
         },
         {
+          "cafe": "Bro's Cafe - Bar",
+          "freddo": 3.3,
+          "slug": "bros-cafe-bar-2000681080",
+          "url": "https://www.foody.com.cy/delivery/lemesos/bros-cafe-bar-2000681080",
+          "address": null,
+          "lat": 34.681117,
+          "lng": 33.011249,
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "closed",
+            "Tuesday": "closed",
+            "Wednesday": "08:00-21:00",
+            "Thursday": "08:00-21:00",
+            "Friday": "08:00-21:00",
+            "Saturday": "09:00-21:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
           "cafe": "Grab",
           "freddo": 3.3,
           "slug": "grab",
@@ -10752,29 +10424,6 @@
           ]
         },
         {
-          "cafe": "Coffee Lab",
-          "freddo": 3.5,
-          "slug": "coffee-lab",
-          "url": "https://www.foody.com.cy/delivery/menu/coffee-lab",
-          "address": null,
-          "lat": null,
-          "lng": null,
-          "source": "foody",
-          "hours": {
-            "Sunday": "08:00-15:45",
-            "Monday": "08:00-15:45",
-            "Tuesday": "08:00-15:45",
-            "Wednesday": "08:00-15:45",
-            "Thursday": "08:00-15:45",
-            "Friday": "08:00-15:45",
-            "Saturday": "08:00-15:45"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Brunchalo",
           "freddo": 3.5,
           "slug": "brunchalo-2000449873",
@@ -10850,17 +10499,17 @@
           "slug": "grigoris",
           "url": "https://www.foody.com.cy/delivery/menu/grigoris",
           "address": null,
-          "lat": 34.67497,
-          "lng": 33.045883,
+          "lat": null,
+          "lng": null,
           "source": "foody",
           "hours": {
-            "Sunday": "07:00-15:30",
+            "Sunday": "07:00-17:00",
             "Monday": "07:00-17:00",
             "Tuesday": "07:00-17:00",
             "Wednesday": "07:00-17:00",
             "Thursday": "07:00-17:00",
             "Friday": "07:00-17:00",
-            "Saturday": "07:00-15:30"
+            "Saturday": "07:00-17:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -10886,6 +10535,29 @@
             "Saturday": "07:00-21:00"
           },
           "freddoPromo": 3.33,
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Coffee Lab",
+          "freddo": 3.7,
+          "slug": "coffee-lab",
+          "url": "https://www.foody.com.cy/delivery/menu/coffee-lab",
+          "address": null,
+          "lat": 34.667208,
+          "lng": 33.025505,
+          "source": "foody",
+          "hours": {
+            "Sunday": "08:30-13:30",
+            "Monday": "07:00-16:30",
+            "Tuesday": "07:00-16:30",
+            "Wednesday": "07:00-16:30",
+            "Thursday": "07:00-16:30",
+            "Friday": "07:00-16:30",
+            "Saturday": "07:30-14:30"
+          },
           "freddoSource": "foody",
           "platforms": [
             "foody"
@@ -11317,29 +10989,6 @@
           ]
         },
         {
-          "cafe": "Red Panda Specialty Coffee",
-          "freddo": 2.3,
-          "slug": "red-panda-specialty-coffee",
-          "url": "https://www.foody.com.cy/delivery/larnaka/red-panda-specialty-coffee",
-          "address": null,
-          "lat": 34.911344,
-          "lng": 33.617016,
-          "source": "foody",
-          "hours": {
-            "Sunday": "08:00-14:00",
-            "Monday": "07:00-19:30",
-            "Tuesday": "07:00-19:30",
-            "Wednesday": "07:00-19:30",
-            "Thursday": "07:00-19:30",
-            "Friday": "07:00-19:30",
-            "Saturday": "07:00-19:30"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Keepers Coffee",
           "freddo": 2.3,
           "slug": "keepers-coffee",
@@ -11750,29 +11399,6 @@
             "Thursday": "06:00-16:40",
             "Friday": "06:00-16:40",
             "Saturday": "06:00-16:40"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Cafe Noir",
-          "freddo": 2.5,
-          "slug": "cafe-noir-2000483435",
-          "url": "https://www.foody.com.cy/delivery/larnaka/cafe-noir-2000483435",
-          "address": null,
-          "lat": 34.967618,
-          "lng": 33.666417,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-16:00",
-            "Monday": "07:00-20:00",
-            "Tuesday": "07:00-20:00",
-            "Wednesday": "07:00-20:00",
-            "Thursday": "07:00-20:00",
-            "Friday": "07:00-20:00",
-            "Saturday": "07:00-20:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -12214,6 +11840,30 @@
             "Friday": "07:00-14:00",
             "Saturday": "07:00-14:00"
           },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Red Panda Specialty Coffee",
+          "freddo": 2.7,
+          "slug": "red-panda-specialty-coffee",
+          "url": "https://www.foody.com.cy/delivery/larnaka/red-panda-specialty-coffee",
+          "address": null,
+          "lat": 34.911344,
+          "lng": 33.617016,
+          "source": "foody",
+          "hours": {
+            "Sunday": "08:00-14:00",
+            "Monday": "07:00-19:30",
+            "Tuesday": "07:00-19:30",
+            "Wednesday": "07:00-19:30",
+            "Thursday": "07:00-19:30",
+            "Friday": "07:00-19:30",
+            "Saturday": "07:00-19:30"
+          },
+          "freddoPromo": 2.16,
           "freddoSource": "foody",
           "platforms": [
             "foody"
@@ -12750,6 +12400,29 @@
           ]
         },
         {
+          "cafe": "Cafe Noir",
+          "freddo": 2.9,
+          "slug": "cafe-noir-2000483435",
+          "url": "https://www.foody.com.cy/delivery/larnaka/cafe-noir-2000483435",
+          "address": null,
+          "lat": 34.967618,
+          "lng": 33.666417,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:00-16:00",
+            "Monday": "07:00-20:00",
+            "Tuesday": "07:00-20:00",
+            "Wednesday": "07:00-20:00",
+            "Thursday": "07:00-20:00",
+            "Friday": "07:00-20:00",
+            "Saturday": "07:00-20:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
           "cafe": "Mikel Coffee Company",
           "freddo": 2.9,
           "slug": "mikel-coffee-company",
@@ -13256,29 +12929,6 @@
           ]
         },
         {
-          "cafe": "Mingle Cafe",
-          "freddo": 3.5,
-          "slug": "mingle-cafe",
-          "url": "https://www.foody.com.cy/delivery/larnaka/mingle-cafe",
-          "address": null,
-          "lat": 34.91325,
-          "lng": 33.635723,
-          "source": "foody",
-          "hours": {
-            "Sunday": "10:15-17:30",
-            "Monday": "10:15-16:00",
-            "Tuesday": "10:15-16:00",
-            "Wednesday": "10:15-16:00",
-            "Thursday": "10:15-16:00",
-            "Friday": "10:15-16:00",
-            "Saturday": "10:15-17:30"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Grigoris",
           "freddo": 3.6,
           "slug": "grigoris",
@@ -13288,13 +12938,13 @@
           "lng": null,
           "source": "foody",
           "hours": {
-            "Sunday": "07:00-15:30",
+            "Sunday": "07:00-17:00",
             "Monday": "07:00-17:00",
             "Tuesday": "07:00-17:00",
             "Wednesday": "07:00-17:00",
             "Thursday": "07:00-17:00",
             "Friday": "07:00-17:00",
-            "Saturday": "07:00-15:30"
+            "Saturday": "07:00-17:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -13497,18 +13147,6 @@
           ]
         },
         {
-          "cafe": "Ciel Cafe",
-          "freddo": 2.4,
-          "address": "Eleftherias 91, Chloraka ",
-          "lat": 34.79332633,
-          "lng": 32.4151784,
-          "url": "https://wolt.com/en/cyp/paphos/restaurant/ciel-cafe",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
           "cafe": "Zorbas",
           "freddo": 2.4,
           "slug": "zorbas",
@@ -13555,6 +13193,30 @@
           ]
         },
         {
+          "cafe": "Coffee Lab Paphos El. Venizelou",
+          "freddo": 2.5,
+          "address": "Eleftheriou Venizelou 72",
+          "lat": 34.78184066,
+          "lng": 32.43804382,
+          "url": "https://wolt.com/en/cyp/paphos/restaurant/coffee-lab-paphos-eleftheriou-venizelou",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Coffeeholic",
+          "freddo": 2.5,
+          "address": "Michael Savva 40",
+          "lat": 34.7708991,
+          "lng": 32.43997062,
+          "url": "https://wolt.com/en/cyp/paphos/restaurant/coffeeholic",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
           "cafe": "Diexodos Coffee & Snack Boutique",
           "freddo": 2.5,
           "address": "Rigenis 21, Yeroskipou",
@@ -13579,24 +13241,12 @@
           ]
         },
         {
-          "cafe": "Coffee Lab Paphos El. Venizelou",
+          "cafe": "Papantoniou Bakeries Anavargos",
           "freddo": 2.5,
-          "address": "Eleftheriou Venizelou 72",
-          "lat": 34.78184066,
-          "lng": 32.43804382,
-          "url": "https://wolt.com/en/cyp/paphos/restaurant/coffee-lab-paphos-eleftheriou-venizelou",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "The 23 Cafe",
-          "freddo": 2.5,
-          "address": "30, Kinira",
-          "lat": 34.77568484,
-          "lng": 32.43126026,
-          "url": "https://wolt.com/en/cyp/paphos/restaurant/the-23-cafe",
+          "address": "Kosta Monti",
+          "lat": 34.7913877,
+          "lng": 32.4425309,
+          "url": "https://wolt.com/en/cyp/paphos/restaurant/papantoniou-bakeries-anavargos",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -13764,29 +13414,6 @@
           ]
         },
         {
-          "cafe": "The Bean's Garage",
-          "freddo": 2.5,
-          "slug": "beans-garage-2000397409",
-          "url": "https://www.foody.com.cy/delivery/pafos/beans-garage-2000397409",
-          "address": null,
-          "lat": 34.779107,
-          "lng": 32.419776,
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "closed",
-            "Tuesday": "closed",
-            "Wednesday": "closed",
-            "Thursday": "closed",
-            "Friday": "closed",
-            "Saturday": "closed"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Rikano cafe Alexandrou Papagou",
           "freddo": 2.5,
           "slug": "rikano-cafe-alexandrou-papagou-2000381571",
@@ -13797,29 +13424,6 @@
           "source": "foody",
           "hours": {
             "Sunday": "07:00-18:30",
-            "Monday": "07:00-19:30",
-            "Tuesday": "07:00-19:30",
-            "Wednesday": "07:00-19:30",
-            "Thursday": "07:00-19:30",
-            "Friday": "07:00-19:30",
-            "Saturday": "07:00-19:30"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Coffeeholic",
-          "freddo": 2.5,
-          "slug": "coffeeholic",
-          "url": "https://www.foody.com.cy/delivery/pafos/coffeeholic",
-          "address": null,
-          "lat": 34.77093,
-          "lng": 32.44002,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:30-14:00",
             "Monday": "07:00-19:30",
             "Tuesday": "07:00-19:30",
             "Wednesday": "07:00-19:30",
@@ -13919,7 +13523,6 @@
             "Friday": "06:30-20:30",
             "Saturday": "07:00-20:30"
           },
-          "freddoPromo": 2.08,
           "freddoSource": "foody",
           "platforms": [
             "foody"
@@ -13942,29 +13545,6 @@
             "Thursday": "07:00-19:00",
             "Friday": "07:00-19:00",
             "Saturday": "08:00-16:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Arabica Coffee House",
-          "freddo": 2.6,
-          "slug": "arabica-coffee-house",
-          "url": "https://www.foody.com.cy/delivery/menu/arabica-coffee-house",
-          "address": null,
-          "lat": 34.804138,
-          "lng": 32.397886,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:30-13:15",
-            "Monday": "07:00-15:00",
-            "Tuesday": "07:00-15:00",
-            "Wednesday": "07:00-15:00",
-            "Thursday": "07:00-15:00",
-            "Friday": "07:00-15:00",
-            "Saturday": "07:30-15:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -13995,18 +13575,6 @@
           ]
         },
         {
-          "cafe": "Papantoniou Bakeries Eleftheriou Venizelou",
-          "freddo": 2.7,
-          "address": "Ελευθέριου Βενιζέλου 8021, Πάφος, Cyprus",
-          "lat": 34.78284875,
-          "lng": 32.43998751,
-          "url": "https://wolt.com/en/cyp/paphos/restaurant/papantoniou-bakeries-eleftheriou-venizelou",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
           "cafe": "Segafredo Coffee Express",
           "freddo": 2.7,
           "address": "Democracy Ave 44",
@@ -14019,12 +13587,12 @@
           ]
         },
         {
-          "cafe": "Sweet Spot Cafe",
+          "cafe": "Cultivos Coffee Paphos",
           "freddo": 2.7,
-          "address": "Alexandrou Papagou 90",
-          "lat": 34.77772104,
-          "lng": 32.44023563,
-          "url": "https://wolt.com/en/cyp/paphos/restaurant/sweet-spot-cafe",
+          "address": "Neofytou Nikolaidi 29 & Pindou",
+          "lat": 34.77449525,
+          "lng": 32.42829551,
+          "url": "https://wolt.com/en/cyp/paphos/restaurant/cultivos-coffee-paphos",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -14047,6 +13615,29 @@
             "Thursday": "07:00-17:00",
             "Friday": "07:00-17:00",
             "Saturday": "08:00-17:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Bean Bar",
+          "freddo": 2.7,
+          "slug": "bean-bar",
+          "url": "https://www.foody.com.cy/delivery/menu/bean-bar",
+          "address": null,
+          "lat": null,
+          "lng": null,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:30-20:00",
+            "Monday": "07:30-20:00",
+            "Tuesday": "07:30-20:00",
+            "Wednesday": "07:30-20:00",
+            "Thursday": "07:30-20:00",
+            "Friday": "07:30-20:00",
+            "Saturday": "07:30-20:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -14110,12 +13701,12 @@
           "source": "foody",
           "hours": {
             "Sunday": "closed",
-            "Monday": "07:30-18:00",
-            "Tuesday": "07:30-18:00",
-            "Wednesday": "07:30-18:00",
-            "Thursday": "07:30-18:00",
-            "Friday": "07:30-18:00",
-            "Saturday": "08:00-13:00"
+            "Monday": "07:30-18:30",
+            "Tuesday": "07:30-18:30",
+            "Wednesday": "07:30-18:30",
+            "Thursday": "07:30-18:30",
+            "Friday": "07:30-18:30",
+            "Saturday": "07:30-16:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -14169,6 +13760,30 @@
           ]
         },
         {
+          "cafe": "Coffeehouse Paphos",
+          "freddo": 2.8,
+          "address": "29 Neofytou Nikolaide",
+          "lat": 34.77441029,
+          "lng": 32.42819585,
+          "url": "https://wolt.com/en/cyp/paphos/restaurant/coffeehouse-paphos",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Decent Cafe",
+          "freddo": 2.8,
+          "address": " 1 Apriliou 1st Street",
+          "lat": 34.77455871172967,
+          "lng": 32.425519529599825,
+          "url": "https://wolt.com/en/cyp/paphos/restaurant/decent-cafe",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
           "cafe": "El Panda Cafe",
           "freddo": 2.8,
           "slug": "el-panda-cafe-2000769987",
@@ -14185,29 +13800,6 @@
             "Thursday": "07:00-15:30",
             "Friday": "07:00-15:30",
             "Saturday": "07:00-15:30"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Decent Cafe",
-          "freddo": 2.8,
-          "slug": "decent-cafe-2000689213",
-          "url": "https://www.foody.com.cy/delivery/pafos/decent-cafe-2000689213",
-          "address": null,
-          "lat": 34.774428,
-          "lng": 32.425447,
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "06:30-16:00",
-            "Tuesday": "06:30-16:00",
-            "Wednesday": "06:30-16:00",
-            "Thursday": "06:30-16:00",
-            "Friday": "06:30-16:00",
-            "Saturday": "06:30-13:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -14369,29 +13961,6 @@
             "Thursday": "07:30-14:00",
             "Friday": "07:30-14:00",
             "Saturday": "07:30-14:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "COFFEEHOUSE",
-          "freddo": 2.8,
-          "slug": "coffeehouse",
-          "url": "https://www.foody.com.cy/delivery/menu/coffeehouse",
-          "address": null,
-          "lat": null,
-          "lng": null,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:15-18:00",
-            "Monday": "07:15-18:00",
-            "Tuesday": "07:15-18:00",
-            "Wednesday": "07:15-18:00",
-            "Thursday": "07:15-18:00",
-            "Friday": "07:15-18:00",
-            "Saturday": "07:15-18:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -14561,38 +14130,15 @@
           ]
         },
         {
-          "cafe": "Old Town Baristro",
+          "cafe": "Blend",
           "freddo": 3,
-          "address": "Grammou 2",
-          "lat": 34.77464186,
-          "lng": 32.42205237,
-          "url": "https://wolt.com/en/cyp/paphos/restaurant/baristro-espresso-bar",
+          "address": "Akamantidos 24",
+          "lat": 34.78733060310566,
+          "lng": 32.42310745091814,
+          "url": "https://wolt.com/en/cyp/paphos/restaurant/blend-2",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
-          ]
-        },
-        {
-          "cafe": "blend.",
-          "freddo": 3,
-          "slug": "blend-2000811872",
-          "url": "https://www.foody.com.cy/delivery/pafos/blend-2000811872",
-          "address": null,
-          "lat": 34.78745,
-          "lng": 32.423025,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-15:00",
-            "Monday": "07:00-19:30",
-            "Tuesday": "07:00-19:30",
-            "Wednesday": "07:00-19:30",
-            "Thursday": "07:00-19:30",
-            "Friday": "07:00-19:30",
-            "Saturday": "07:00-14:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
           ]
         },
         {
@@ -14950,13 +14496,13 @@
           "lng": 32.411359,
           "source": "foody",
           "hours": {
-            "Sunday": "08:30-20:30",
-            "Monday": "08:30-20:30",
-            "Tuesday": "08:30-20:30",
-            "Wednesday": "08:30-20:30",
-            "Thursday": "08:30-20:30",
-            "Friday": "08:30-20:30",
-            "Saturday": "08:30-20:30"
+            "Sunday": "08:30-20:00",
+            "Monday": "08:30-20:00",
+            "Tuesday": "08:30-20:00",
+            "Wednesday": "08:30-20:00",
+            "Thursday": "08:30-20:00",
+            "Friday": "08:30-20:00",
+            "Saturday": "08:30-20:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -15061,17 +14607,40 @@
           "slug": "grigoris",
           "url": "https://www.foody.com.cy/delivery/menu/grigoris",
           "address": null,
-          "lat": null,
-          "lng": null,
+          "lat": 34.771372,
+          "lng": 32.43021,
           "source": "foody",
           "hours": {
-            "Sunday": "07:00-15:30",
+            "Sunday": "07:00-17:00",
             "Monday": "07:00-17:00",
             "Tuesday": "07:00-17:00",
             "Wednesday": "07:00-17:00",
             "Thursday": "07:00-17:00",
             "Friday": "07:00-17:00",
-            "Saturday": "07:00-15:30"
+            "Saturday": "07:00-17:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Arabica Coffee House",
+          "freddo": 3.6,
+          "slug": "arabica-coffee-house",
+          "url": "https://www.foody.com.cy/delivery/menu/arabica-coffee-house",
+          "address": null,
+          "lat": null,
+          "lng": null,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:00-21:30",
+            "Monday": "07:00-21:30",
+            "Tuesday": "07:00-21:30",
+            "Wednesday": "07:00-21:30",
+            "Thursday": "07:00-21:30",
+            "Friday": "07:00-21:30",
+            "Saturday": "07:00-21:30"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -15146,18 +14715,6 @@
           "freddoSource": "foody",
           "platforms": [
             "foody"
-          ]
-        },
-        {
-          "cafe": "Andreas Snacks",
-          "freddo": 3.8,
-          "address": "Eleutheriou Venizelou 98",
-          "lat": 34.78332749,
-          "lng": 32.44120698,
-          "url": "https://wolt.com/en/cyp/paphos/restaurant/andreas-snacks",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
           ]
         },
         {
@@ -15252,6 +14809,18 @@
           ]
         },
         {
+          "cafe": "Casa Nostra Cafe",
+          "freddo": 2.2,
+          "address": "Griva Digeni 13",
+          "lat": 35.03987885,
+          "lng": 33.98093305,
+          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/casa-nostra-cafe",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
           "cafe": "Toasted",
           "freddo": 2.2,
           "slug": "toasted-2000354635",
@@ -15321,18 +14890,6 @@
           ]
         },
         {
-          "cafe": "Second Cup Paralimni",
-          "freddo": 2.4,
-          "address": "1st Apriliou 170, Paralimni",
-          "lat": 35.03273186,
-          "lng": 33.97951705,
-          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/second-cup-paralimni",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
           "cafe": "One Way Coffee Shop",
           "freddo": 2.4,
           "address": "Plateia Hroon 1G, Swtira ",
@@ -15380,24 +14937,24 @@
           ]
         },
         {
-          "cafe": "Expresso Coffee Stop",
+          "cafe": "Favorito Cafe",
           "freddo": 2.5,
-          "address": "Archiepiskopou Makariou III 6, Paralimni",
-          "lat": 35.03848918,
-          "lng": 33.98283424,
-          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/expresso-coffee-stop",
+          "address": "11 Archiepiskopou Makariou III Deryneia ",
+          "lat": 35.06247554,
+          "lng": 33.96006976,
+          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/favorito-cafe",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
           ]
         },
         {
-          "cafe": "Cups & Mugs",
+          "cafe": "Expresso Coffee Stop",
           "freddo": 2.5,
-          "address": "Dimokratias 33, Sotira",
-          "lat": 35.02790742,
-          "lng": 33.9484718,
-          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/cups-mugs",
+          "address": "Archiepiskopou Makariou III 6, Paralimni",
+          "lat": 35.03848918,
+          "lng": 33.98283424,
+          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/expresso-coffee-stop",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -15416,24 +14973,24 @@
           ]
         },
         {
-          "cafe": "Favorito Cafe",
+          "cafe": "Shop n Save Coffee Spot Protaras",
           "freddo": 2.5,
-          "address": "11 Archiepiskopou Makariou III Deryneia ",
-          "lat": 35.06247554,
-          "lng": 33.96006976,
-          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/favorito-cafe",
+          "address": "Poseidonos 15",
+          "lat": 35.05272145,
+          "lng": 34.01489598,
+          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/shop-n-save-coffee-spot-protaras",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
           ]
         },
         {
-          "cafe": "Grecos Bakery",
+          "cafe": "Delta Cafe",
           "freddo": 2.5,
-          "address": "Cavo Greco Avenue 556",
-          "lat": 34.99599965,
-          "lng": 34.06489775,
-          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/grecos-bakery",
+          "address": "Stadiou",
+          "lat": 35.03230286,
+          "lng": 33.98239136,
+          "url": "https://wolt.com/en/cyp/ayia-napa/restaurant/delta-cafe",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -15468,29 +15025,6 @@
             "Thursday": "08:15-15:00",
             "Friday": "08:15-15:00",
             "Saturday": "08:30-15:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
-          "cafe": "Delta Cafe",
-          "freddo": 2.5,
-          "slug": "delta-cafe-2000321219",
-          "url": "https://www.foody.com.cy/delivery/ammochostos/delta-cafe-2000321219",
-          "address": null,
-          "lat": 35.032301,
-          "lng": 33.982407,
-          "source": "foody",
-          "hours": {
-            "Sunday": "07:00-20:00",
-            "Monday": "07:00-20:00",
-            "Tuesday": "07:00-20:00",
-            "Wednesday": "07:00-20:00",
-            "Thursday": "07:00-20:00",
-            "Friday": "07:00-20:00",
-            "Saturday": "07:00-20:00"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -15901,6 +15435,29 @@
           ]
         },
         {
+          "cafe": "Senso Cafe",
+          "freddo": 2.8,
+          "slug": "senso-cafe",
+          "url": "https://www.foody.com.cy/delivery/paralimni/senso-cafe",
+          "address": null,
+          "lat": 35.03977,
+          "lng": 33.9826,
+          "source": "foody",
+          "hours": {
+            "Sunday": "11:00-20:00",
+            "Monday": "08:00-20:00",
+            "Tuesday": "08:00-20:00",
+            "Wednesday": "08:00-20:00",
+            "Thursday": "08:00-20:00",
+            "Friday": "08:00-20:00",
+            "Saturday": "08:00-20:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
           "cafe": "Safira Coffee",
           "freddo": 2.8,
           "slug": "safira-coffee",
@@ -16029,7 +15586,7 @@
             "Monday": "09:00-20:00",
             "Tuesday": "09:00-20:00",
             "Wednesday": "09:00-20:00",
-            "Thursday": "09:00-22:00",
+            "Thursday": "09:00-20:00",
             "Friday": "09:00-21:30",
             "Saturday": "09:00-21:30"
           },
@@ -16235,29 +15792,6 @@
           ]
         },
         {
-          "cafe": "Senso Cafe",
-          "freddo": 3.3,
-          "slug": "senso-cafe",
-          "url": "https://www.foody.com.cy/delivery/paralimni/senso-cafe",
-          "address": null,
-          "lat": 35.03977,
-          "lng": 33.9826,
-          "source": "foody",
-          "hours": {
-            "Sunday": "11:00-20:00",
-            "Monday": "08:00-20:00",
-            "Tuesday": "08:00-20:00",
-            "Wednesday": "08:00-20:00",
-            "Thursday": "08:00-20:00",
-            "Friday": "08:00-20:00",
-            "Saturday": "08:00-20:00"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "SALTIES CAFE",
           "freddo": 3.4,
           "slug": "salties-cafe-2000607843",
@@ -16305,29 +15839,6 @@
           ]
         },
         {
-          "cafe": "Coffee Lab",
-          "freddo": 3.5,
-          "slug": "coffee-lab",
-          "url": "https://www.foody.com.cy/delivery/menu/coffee-lab",
-          "address": null,
-          "lat": null,
-          "lng": null,
-          "source": "foody",
-          "hours": {
-            "Sunday": "08:00-15:45",
-            "Monday": "08:00-15:45",
-            "Tuesday": "08:00-15:45",
-            "Wednesday": "08:00-15:45",
-            "Thursday": "08:00-15:45",
-            "Friday": "08:00-15:45",
-            "Saturday": "08:00-15:45"
-          },
-          "freddoSource": "foody",
-          "platforms": [
-            "foody"
-          ]
-        },
-        {
           "cafe": "Amarilino Coffee N' More",
           "freddo": 3.7,
           "slug": "amarilino-coffee-n-more",
@@ -16344,6 +15855,29 @@
             "Thursday": "07:30-16:45",
             "Friday": "07:30-16:45",
             "Saturday": "07:30-14:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Coffee Lab",
+          "freddo": 3.7,
+          "slug": "coffee-lab",
+          "url": "https://www.foody.com.cy/delivery/menu/coffee-lab",
+          "address": null,
+          "lat": null,
+          "lng": null,
+          "source": "foody",
+          "hours": {
+            "Sunday": "08:30-13:30",
+            "Monday": "07:00-16:30",
+            "Tuesday": "07:00-16:30",
+            "Wednesday": "07:00-16:30",
+            "Thursday": "07:00-16:30",
+            "Friday": "07:00-16:30",
+            "Saturday": "07:30-14:30"
           },
           "freddoSource": "foody",
           "platforms": [
@@ -16469,8 +16003,8 @@
     }
   ],
   "sources": {
-    "wolt": "2026-12-12T06:55:51.355Z",
-    "bolt": "2026-12-12T07:14:00.410Z",
-    "foody": "2026-12-13T09:54:27.253Z"
+    "wolt": "2026-12-14T04:50:50.859Z",
+    "bolt": "2026-12-14T05:38:23.579Z",
+    "foody": "2026-12-15T06:28:40.122Z"
   }
 }
