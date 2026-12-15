@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-13T08:43:27.399Z",
-  "count": 88,
+  "fetchedAt": "2026-12-15T05:32:30.174Z",
+  "count": 86,
   "sources": [
     {
       "id": "cyta",
@@ -12,6 +12,12 @@
       "id": "cpa",
       "name": "Αρχή Λιμένων Κύπρου",
       "count": 1,
+      "error": null
+    },
+    {
+      "id": "eey",
+      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
+      "count": 0,
       "error": null
     },
     {
@@ -33,16 +39,23 @@
       "error": null
     },
     {
-      "id": "eey",
-      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "psc",
       "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
       "count": 0,
       "error": "ΕΔΥ table parsed as empty — check the selectors"
+    },
+    {
+      "id": "eac",
+      "name": "ΑΗΚ / Electricity Authority of Cyprus",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "competition",
+      "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
+      "blocked": true
     },
     {
       "id": "crta",
@@ -53,11 +66,10 @@
       "carriedForward": true
     },
     {
-      "id": "competition",
-      "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
-      "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
-      "blocked": true
+      "id": "thoc",
+      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
+      "count": 1,
+      "error": null
     },
     {
       "id": "cso",
@@ -66,20 +78,20 @@
       "error": null
     },
     {
-      "id": "eac",
-      "name": "ΑΗΚ / Electricity Authority of Cyprus",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "thoc",
-      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
+      "id": "cysec",
+      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
       "count": 1,
       "error": null
     },
     {
-      "id": "cysec",
-      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
+      "id": "centralbank",
+      "name": "Κεντρική Τράπεζα της Κύπρου",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hfc",
+      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
       "count": 1,
       "error": null
     },
@@ -90,20 +102,8 @@
       "error": null
     },
     {
-      "id": "centralbank",
-      "name": "Κεντρική Τράπεζα της Κύπρου",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "kedipes",
       "name": "ΚΕΔΙΠΕΣ",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "kodap",
-      "name": "ΚΟΔΑΠ",
       "count": 0,
       "error": null
     },
@@ -111,12 +111,6 @@
       "id": "cse",
       "name": "Χρηματιστήριο Αξιών Κύπρου",
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "hfc",
-      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
-      "count": 1,
       "error": null
     },
     {
@@ -133,14 +127,20 @@
       "error": null
     },
     {
-      "id": "nba",
-      "name": "Εθνική Αρχή Στοιχημάτων",
+      "id": "kodap",
+      "name": "ΚΟΔΑΠ",
       "count": 0,
       "error": null
     },
     {
       "id": "cys",
       "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "nba",
+      "name": "Εθνική Αρχή Στοιχημάτων",
       "count": 0,
       "error": null
     },
@@ -177,13 +177,7 @@
     {
       "id": "ucy",
       "name": "Πανεπιστήμιο Κύπρου",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
-      "count": 1,
+      "count": 0,
       "error": null
     },
     {
@@ -193,8 +187,8 @@
       "error": null
     },
     {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
       "count": 0,
       "error": null
     },
@@ -202,6 +196,12 @@
       "id": "cyi",
       "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
       "count": 12,
+      "error": null
+    },
+    {
+      "id": "ucm",
+      "name": "Ένωση Δήμων Κύπρου",
+      "count": 0,
       "error": null
     },
     {
@@ -217,14 +217,8 @@
       "error": null
     },
     {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "ucm",
-      "name": "Ένωση Δήμων Κύπρου",
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
       "count": 0,
       "error": null
     },
@@ -241,9 +235,15 @@
       "error": null
     },
     {
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "dimos-strovolou",
       "name": "Δήμος Στροβόλου",
-      "count": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -345,7 +345,7 @@
     {
       "id": "dimos-larnakas",
       "name": "Δήμος Λάρνακας",
-      "count": 4,
+      "count": 5,
       "error": null
     },
     {
@@ -355,15 +355,15 @@
       "error": null
     },
     {
-      "id": "dimos-ammochostou",
-      "name": "Δήμος Παραλιμνίου-Δερύνειας",
-      "count": 2,
-      "error": null
-    },
-    {
       "id": "dimos-anatolikis-pafou",
       "name": "Δήμος Ανατολικής Πάφου (Γεροσκήπου)",
       "count": 4,
+      "error": null
+    },
+    {
+      "id": "dimos-ammochostou",
+      "name": "Δήμος Παραλιμνίου-Δερύνειας",
+      "count": 2,
       "error": null
     },
     {
@@ -799,6 +799,28 @@
       ],
       "locationFrom": "employer",
       "scale": "D10"
+    },
+    {
+      "id": "d75ffec6dabd",
+      "sourceId": "dimos-larnakas",
+      "employer": "Δήμος Λάρνακας",
+      "sector": "municipality",
+      "district": "larnaca",
+      "title": "Προκήρυξη για 5 Θέσεις Φροντιστή/τριας – Δημοτικό Μέλαθρο Ευανθίας Πιερίδου",
+      "url": "https://www.larnaka.org.cy/prokiryksi-gia-5-theseis-frontisti-trias-dimotiko-melathro-evanthias-pieridou/",
+      "published": "2026-12-14",
+      "deadline": null,
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λάρνακα",
+          "district": "larnaca",
+          "districtName": "Λάρνακα",
+          "lat": 34.9182,
+          "lon": 33.6201
+        }
+      ],
+      "locationFrom": "employer"
     },
     {
       "id": "586f592b8e1d",
@@ -1283,28 +1305,6 @@
         }
       ],
       "locationFrom": "employer"
-    },
-    {
-      "id": "d8cabeee250f",
-      "sourceId": "dimos-strovolou",
-      "employer": "Δήμος Στροβόλου",
-      "sector": "municipality",
-      "district": "nicosia",
-      "title": "Κενές θέσεις Ιδρύματος Πολυδύναμου Δημοτικού Κέντρου Στροβόλου",
-      "url": "https://www.strovolos.org.cy/kenes-theseis-idrymatos-polydynamou-dimotikou-kentrou-strovolou-2/",
-      "published": "2026-07-17",
-      "deadline": null,
-      "reference": null,
-      "locations": [
-        {
-          "name": "Στρόβολος",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1414,
-          "lon": 33.345
-        }
-      ],
-      "locationFrom": "title"
     },
     {
       "id": "74b743d16e2b",
@@ -2241,50 +2241,6 @@
       "title": "Προκήρυξη για κενή θέση Λειτουργού Α και Β – Διεύθυνση Τεχνολογίας και Ανάπτυξης Διαδικασιών",
       "url": "https://hfc.com.cy/2026/10/30/%cf%80%cf%81%ce%bf%ce%ba%ce%ae%cf%81%cf%85%ce%be%ce%b7-%ce%b3%ce%b9%ce%b1-%ce%ba%ce%b5%ce%bd%ce%ae-%ce%b8%ce%ad%cf%83%ce%b7-%ce%bb%ce%b5%ce%b9%cf%84%ce%bf%cf%85%cf%81%ce%b3%ce%bf%cf%8d-%ce%b1-%ce%ba-2/",
       "published": "2026-10-30",
-      "deadline": null,
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "district"
-    },
-    {
-      "id": "80f92dc533b8",
-      "sourceId": "ucy",
-      "employer": "Πανεπιστήμιο Κύπρου",
-      "sector": "university",
-      "district": "nicosia",
-      "title": "Κενές θέσεις Διοικητικού Προσωπικού",
-      "url": "https://www.ucy.ac.cy/hr/category/administrative-staff-vacancies-el/",
-      "published": null,
-      "deadline": null,
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "district"
-    },
-    {
-      "id": "bcc3ad0d3155",
-      "sourceId": "ucy-academic",
-      "employer": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
-      "sector": "university",
-      "district": "nicosia",
-      "title": "Διοικητικό και Ωρομίσθιο Προσωπικό",
-      "url": "https://www.ucy.ac.cy/hr/employment/vacancies/administrative-staff/",
-      "published": null,
       "deadline": null,
       "reference": null,
       "locations": [
