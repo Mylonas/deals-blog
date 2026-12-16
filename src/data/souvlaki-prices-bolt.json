@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:38:17.798Z",
+  "updatedAt": "2026-12-16T14:08:15.568Z",
   "cities": [
     {
       "key": "nicosia",
@@ -139,7 +139,7 @@
             }
           },
           "source": "bolt",
-          "open": false
+          "open": true
         },
         {
           "name": "Souvlaki D",
@@ -678,52 +678,6 @@
           "open": false
         },
         {
-          "name": "Zerah's Grill Romanian Cuisine",
-          "slug": "5782886-zerahs-grill-romanian-cuisine",
-          "provider_id": 5782886,
-          "address": "Philokyprou 12, 1011, Nicosia",
-          "lat": 35.169939,
-          "lng": 33.361624,
-          "url": "https://food.bolt.eu/en/261-nicosia/p/5782886-zerahs-grill-romanian-cuisine",
-          "prices": {
-            "porkchop": 14,
-            "souvlaki": 7.5,
-            "mix": 8.5,
-            "chicken": 7.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop",
-              "cat": "Portions",
-              "desc": "Served with French fries, salad, bread and sauce\nIngredients: sauce\nAllergens: gluten mustard celery",
-              "price": 14
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki In Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Allergens: gluten mustard celery",
-              "price": 7.5,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Mixed Pork Souvlaki In Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Allergens: gluten mustard celery",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki In Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Allergens: gluten mustard celery",
-              "price": 7.5,
-              "tier": "cypriot"
-            }
-          },
-          "source": "bolt",
-          "open": false
-        },
-        {
           "name": "Stelian Souvlakia",
           "slug": "772889-stelian-souvlakia",
           "provider_id": 772889,
@@ -865,7 +819,6 @@
           "lng": 33.34983,
           "url": "https://food.bolt.eu/en/261-nicosia/p/33147-souvlakia-strovolou",
           "prices": {
-            "porkchop": 10,
             "souvlaki": 7.5,
             "souvlakiLarge": 9,
             "chicken": 7.8,
@@ -874,12 +827,6 @@
             "mixLarge": 9
           },
           "items": {
-            "porkchop": {
-              "name": "Pork Chops Portion",
-              "cat": "Portions",
-              "desc": "Pork ribs, fried potatoes, pita, salad (tomato, cucumber, parsley, onion) and lemon. Allergens: gluten",
-              "price": 10
-            },
             "souvlaki": {
               "name": "Pork Souvlaki in Cypriot Pita",
               "cat": "Cypriot Pita",
@@ -925,6 +872,171 @@
           },
           "source": "bolt",
           "open": false
+        },
+        {
+          "name": "Pita Pitta Psitogeusis",
+          "slug": "84829-pita-pitta-psitogeusis",
+          "provider_id": 84829,
+          "address": "28th October 61, 2414 Egkomi",
+          "lat": 35.15707,
+          "lng": 33.31481,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/84829-pita-pitta-psitogeusis",
+          "prices": {
+            "souvlaki": 7.5,
+            "souvlakiLarge": 9,
+            "chicken": 8,
+            "chickenLarge": 9.5,
+            "mix": 8,
+            "mixLarge": 9.5
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Pork from neck. Cypriot pita with pork souvlaki and toppings of your choice",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Pork from neck. Cypriot pita with pork souvlaki and toppings of your choice",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita souvlaki chicken breast with your choice of toppings",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita souvlaki chicken breast with your choice of toppings",
+              "price": 9.5,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Mix Cypriot",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita mix with ingredients of your choice",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Mix Cypriot",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita mix with ingredients of your choice",
+              "price": 9.5,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": false
+        },
+        {
+          "name": "Souvlakia Pinelia",
+          "slug": "201241-souvlakia-pinelia",
+          "provider_id": 201241,
+          "address": "28th October 61, Egkomi Lefkosias 2414, Cyprus",
+          "lat": 35.15697,
+          "lng": 33.31472,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/201241-souvlakia-pinelia",
+          "prices": {
+            "souvlaki": 7.5,
+            "souvlakiLarge": 9,
+            "chicken": 8,
+            "chickenLarge": 9.5,
+            "mix": 8,
+            "mixLarge": 9.5
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Pork from neck. Cypriot pita with pork souvlaki and toppings of your choice",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Pork from neck. Cypriot pita with pork souvlaki and toppings of your choice",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita souvlaki chicken breast with your choice of toppings",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita souvlaki chicken breast with your choice of toppings",
+              "price": 9.5,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Mix Cypriot",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita mix with ingredients of your choice",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Mix Cypriot",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita mix with ingredients of your choice",
+              "price": 9.5,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": false
+        },
+        {
+          "name": "Gyromania",
+          "slug": "12864-gyromania",
+          "provider_id": 12864,
+          "address": "28th October Avenue 11C, 2414 Nicosia",
+          "lat": 35.162487,
+          "lng": 33.317414,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/12864-gyromania",
+          "prices": {
+            "chicken": 8.5,
+            "souvlaki": 7.7,
+            "mix": 7.7
+          },
+          "items": {
+            "chicken": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "Souvlaki",
+              "desc": "Allergens:\nWheat",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki in Cypriot Pita",
+              "cat": "Souvlaki",
+              "desc": "Allergens:\nWheat",
+              "price": 7.7,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Mix Souvlaki in Cypriot Pita",
+              "cat": "Souvlaki",
+              "desc": "Allergens:\nWheat",
+              "price": 7.7,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": true
         },
         {
           "name": "To Meraklitikon | Souvlaki tis Athinon",
@@ -1075,52 +1187,6 @@
           "open": false
         },
         {
-          "name": "To Anamma",
-          "slug": "4882610-to-anamma",
-          "provider_id": 4882610,
-          "address": "Ledra Street 89 , 1011 Nicosia",
-          "lat": 35.17336,
-          "lng": 33.36151,
-          "url": "https://food.bolt.eu/en/261-nicosia/p/4882610-to-anamma",
-          "prices": {
-            "porkchop": 14.8,
-            "souvlaki": 8,
-            "mix": 8,
-            "chicken": 8
-          },
-          "items": {
-            "porkchop": {
-              "name": "Grilled Pork Chop",
-              "cat": "On the Grill",
-              "desc": "With tomato, cucumber, pickles, tzatziki and french fries",
-              "price": 14.8
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki in Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "3 skewers (270g fillet and bacon)",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Mix Pork Souvlaki in Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "2 skewers (180g) + 3 sheftalia (120g)",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki in Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "3 skewers (240g)",
-              "price": 8,
-              "tier": "cypriot"
-            }
-          },
-          "source": "bolt",
-          "open": false
-        },
-        {
           "name": "Fisa & Masa",
           "slug": "36928-fisa-masa",
           "provider_id": 36928,
@@ -1184,6 +1250,52 @@
               "cat": "Cypriot Pita",
               "desc": "Cucumber, tomato, parsley, onion",
               "price": 9,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": true
+        },
+        {
+          "name": "To Anamma",
+          "slug": "4882610-to-anamma",
+          "provider_id": 4882610,
+          "address": "Ledra Street 89 , 1011 Nicosia",
+          "lat": 35.17336,
+          "lng": 33.36151,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/4882610-to-anamma",
+          "prices": {
+            "porkchop": 14.8,
+            "souvlaki": 8,
+            "mix": 8,
+            "chicken": 8
+          },
+          "items": {
+            "porkchop": {
+              "name": "Grilled Pork Chop",
+              "cat": "On the Grill",
+              "desc": "With tomato, cucumber, pickles, tzatziki and french fries",
+              "price": 14.8
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki in Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "3 skewers (270g fillet and bacon)",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Mix Pork Souvlaki in Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "2 skewers (180g) + 3 sheftalia (120g)",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "3 skewers (240g)",
+              "price": 8,
               "tier": "cypriot"
             }
           },
@@ -1308,6 +1420,139 @@
           "open": false
         },
         {
+          "name": "Tis Foukous Tha Ginei",
+          "slug": "262905-tis-foukous-tha-ginei",
+          "provider_id": 262905,
+          "address": "28th of October Street 4, Engomi, 2414 Nicosia",
+          "lat": 35.1651,
+          "lng": 33.3187,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/262905-tis-foukous-tha-ginei",
+          "prices": {
+            "souvlaki": 8,
+            "souvlakiLarge": 9,
+            "mixLarge": 9,
+            "chicken": 8.5,
+            "chickenLarge": 9,
+            "mix": 8
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Pork Souvlaki in Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Pork, souvlaki, and Cypriot pita, all in the same sentence. What are you waiting for? Order it now!",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki in Cypriot Pita Enhanced",
+              "cat": "Cypriot Pita",
+              "desc": "Pork, souvlaki, and Cypriot pita, all in the same sentence. What are you waiting for? Order it now!",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Pork Mix in Cypriot Pita Enhanced",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita with pork souvlaki and sieftalies. 100% Cypriot, 100% yummy.",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Chicken, souvlaki, and Cypriot pita, all in the same sentence. What are you waiting for? Order it now!",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki in Cypriot Pita Enhanced",
+              "cat": "Cypriot Pita",
+              "desc": "Chicken, souvlaki, and Cypriot pita, all in the same sentence. What are you waiting for? Order it now!",
+              "price": 9,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Pork Mix in Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pita with pork souvlaki and sieftalies. 100% Cypriot, 100% yummy. Contains 2 skewers and 2 sieftalies.",
+              "price": 8,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": false
+        },
+        {
+          "name": "Psitopoleio Egnatia",
+          "slug": "140665-psitopoleio-egnatia",
+          "provider_id": 140665,
+          "address": "28 Oktovriou, 11Β, Egkomi  2414 Λευκωσία",
+          "lat": 35.162605,
+          "lng": 33.317447,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/140665-psitopoleio-egnatia",
+          "prices": {
+            "porkchop": 14.5,
+            "souvlaki": 8.2,
+            "souvlakiLarge": 9.5,
+            "mix": 8.2,
+            "mixLarge": 9.5,
+            "chicken": 8.2,
+            "chickenLarge": 9.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop Jumbo Portion",
+              "cat": "Portions",
+              "desc": "Portions are served with fries, salad and Cypriot pita. Allergens:\ngluten",
+              "price": 14.5
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pitas",
+              "desc": "Allergens:\ngluten",
+              "price": 8.2,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pitas",
+              "desc": "Allergens:\ngluten",
+              "price": 9.5,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Souvlaki Mix Cypriot Pita",
+              "cat": "Cypriot Pitas",
+              "desc": "Allergens:\ngluten",
+              "price": 8.2,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Souvlaki Mix Cypriot Pita",
+              "cat": "Cypriot Pitas",
+              "desc": "Allergens:\ngluten",
+              "price": 9.5,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pitas",
+              "desc": "Allergens:\ngluten",
+              "price": 8.2,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pitas",
+              "desc": "Allergens:\ngluten",
+              "price": 9.5,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": false
+        },
+        {
           "name": "Gyro Project",
           "slug": "292797-gyro-project",
           "provider_id": 292797,
@@ -1332,6 +1577,52 @@
               "cat": "Grill Meals",
               "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 9,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": true
+        },
+        {
+          "name": "Mega Gyros Engomi",
+          "slug": "129548-mega-gyros-engomi",
+          "provider_id": 129548,
+          "address": "Ilia Papakiriakou 17 2415 Nicosia Cyprus",
+          "lat": 35.157464,
+          "lng": 33.313529,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/129548-mega-gyros-engomi",
+          "prices": {
+            "porkchop": 13.8,
+            "souvlaki": 8.3,
+            "chicken": 8.6,
+            "mix": 8.6
+          },
+          "items": {
+            "porkchop": {
+              "name": "Grilled Giant Pork Chop Portion",
+              "cat": "Portion",
+              "desc": "Choose your preferences.",
+              "price": 13.8
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "3 Pieces.",
+              "price": 8.3,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "3 Pieces.",
+              "price": 8.6,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Pork Souvlaki & Sheftalia Cypriot Pita",
+              "cat": "Cypriot Pita",
+              "desc": "Cypriot pie with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 8.6,
               "tier": "cypriot"
             }
           },
@@ -1752,10 +2043,17 @@
           "lng": 33.36171,
           "url": "https://food.bolt.eu/en/261-nicosia/p/5332617-tsolias",
           "prices": {
+            "porkchop": 12.5,
             "souvlaki": 10.9,
             "chicken": 11.9
           },
           "items": {
+            "porkchop": {
+              "name": "73. XL Pork Chop",
+              "cat": "Grilled Items",
+              "desc": "",
+              "price": 12.5
+            },
             "souvlaki": {
               "name": "75. Handmade Pork Souvlaki",
               "cat": "Grilled Items",
@@ -1773,6 +2071,28 @@
           },
           "source": "bolt",
           "open": false
+        },
+        {
+          "name": "Alexandra's Cuisine And Coffee",
+          "slug": "60844-alexandras-cuisine-and-coffee",
+          "provider_id": 60844,
+          "address": "Leoforos Dimostheni Severi 22-22e ​Agioi Omologitai, 1080 Lefkosia",
+          "lat": 35.16081,
+          "lng": 33.35309,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/60844-alexandras-cuisine-and-coffee",
+          "prices": {
+            "porkchop": 12.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "Charcoal Grill",
+              "desc": "Served with salad and chips",
+              "price": 12.5
+            }
+          },
+          "source": "bolt",
+          "open": true
         },
         {
           "name": "Karvounostimies",
@@ -1945,28 +2265,6 @@
               "cat": "Portions",
               "desc": "Allergens: gluten, sesame, lactose",
               "price": 14.5
-            }
-          },
-          "source": "bolt",
-          "open": false
-        },
-        {
-          "name": "Alexandra's Cuisine And Coffee",
-          "slug": "60844-alexandras-cuisine-and-coffee",
-          "provider_id": 60844,
-          "address": "Leoforos Dimostheni Severi 22-22e ​Agioi Omologitai, 1080 Lefkosia",
-          "lat": 35.16081,
-          "lng": 33.35309,
-          "url": "https://food.bolt.eu/en/261-nicosia/p/60844-alexandras-cuisine-and-coffee",
-          "prices": {
-            "porkchop": 12.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop",
-              "cat": "Charcoal Grill",
-              "desc": "Served with salad and chips",
-              "price": 12.5
             }
           },
           "source": "bolt",
@@ -2150,6 +2448,50 @@
           },
           "source": "bolt",
           "open": false
+        },
+        {
+          "name": "Gia Souvlaki Opos Palia",
+          "slug": "31724-gia-souvlaki-opos-palia",
+          "provider_id": 31724,
+          "address": "1 Machera, 2049 Strovolos, Cyprus",
+          "lat": 35.1339,
+          "lng": 33.33022,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/31724-gia-souvlaki-opos-palia",
+          "prices": {
+            "porkchop": 14
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop Portion",
+              "cat": "Portion",
+              "desc": "750 - 850g. Thick-cut bone-in grilled pork chop. Served with fries & salad.",
+              "price": 14
+            }
+          },
+          "source": "bolt",
+          "open": false
+        },
+        {
+          "name": "The Garrison Bar and Grill",
+          "slug": "36221-the-garrison-bar-and-grill",
+          "provider_id": 36221,
+          "address": "16 Porfyriou Dikeou, 2414 Nicosia",
+          "lat": 35.165935,
+          "lng": 33.31766,
+          "url": "https://food.bolt.eu/en/261-nicosia/p/36221-the-garrison-bar-and-grill",
+          "prices": {
+            "porkchop": 18
+          },
+          "items": {
+            "porkchop": {
+              "name": "ARTHUR SHELBY PORK CHOP",
+              "cat": "THE MAIN BUSINESS",
+              "desc": "Grilled marinated pork chop, Cyprus fries, pita, & yogurt dip.",
+              "price": 18
+            }
+          },
+          "source": "bolt",
+          "open": false
         }
       ]
     },
@@ -2161,251 +2503,6 @@
         "ru": "Лимасол"
       },
       "venues": [
-        {
-          "name": "Gyrosphera",
-          "slug": "15976-gyrosphera",
-          "provider_id": 15976,
-          "address": "makariou 238,  (kanika enaerios)",
-          "lat": 34.685217,
-          "lng": 33.059501,
-          "url": "https://food.bolt.eu/en/442-limassol/p/15976-gyrosphera",
-          "prices": {
-            "porkchop": 15
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop Portion",
-              "cat": "Grilled Dishes",
-              "desc": "Served with fries, pita, and salad on the side. Salad with tomato, cucumber, onion, cabbage, and lettuce\n\nAllergens\neggs, mustard, celery, m",
-              "price": 15
-            }
-          },
-          "source": "bolt",
-          "open": true
-        },
-        {
-          "name": "Megusta Cafe Restaurant",
-          "slug": "125056-megusta-cafe-restaurant",
-          "provider_id": 125056,
-          "address": "Omonoias 123 3010 Limassol Cyprus",
-          "lat": 34.662665,
-          "lng": 33.017511,
-          "url": "https://food.bolt.eu/en/442-limassol/p/125056-megusta-cafe-restaurant",
-          "prices": {
-            "porkchop": 17.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Grilled Pork Chop",
-              "cat": "On the Grill",
-              "desc": "700g, with lightly spiced wedges or jacket potato, fresh salad and BBQ sauce",
-              "price": 17.5
-            }
-          },
-          "source": "bolt",
-          "open": true
-        },
-        {
-          "name": "Romios Kebab",
-          "slug": "21460-romios-kebab",
-          "provider_id": 21460,
-          "address": "249A Agias Fylaxeos, 3116 Limassol",
-          "lat": 34.7073,
-          "lng": 33.02515,
-          "url": "https://food.bolt.eu/en/442-limassol/p/21460-romios-kebab",
-          "prices": {
-            "porkchop": 16,
-            "souvlaki": 7.95,
-            "souvlakiLarge": 9.9,
-            "mix": 7.95,
-            "mixLarge": 10.2,
-            "chicken": 8,
-            "chickenLarge": 10
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop Portion",
-              "cat": "On The Grill - Portions",
-              "desc": "Served with fries, salad and pita",
-              "price": 16
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "On The Grill - Cypriot Pita",
-              "desc": "Onion, parsley, cabbage, tomato, cucumber",
-              "price": 7.95,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "On The Grill - Cypriot Pita",
-              "desc": "Onion, parsley, cabbage, tomato, cucumber",
-              "price": 9.9,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Mix Souvlaki Cypriot Pita",
-              "cat": "On The Grill - Cypriot Pita",
-              "desc": "Onion, parsley, cabbage, tomato, cucumber",
-              "price": 7.95,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Mix Souvlaki Cypriot Pita",
-              "cat": "On The Grill - Cypriot Pita",
-              "desc": "Onion, parsley, cabbage, tomato, cucumber",
-              "price": 10.2,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "On The Grill - Cypriot Pita",
-              "desc": "Onion, parsley, cabbage, tomato, cucumber",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "On The Grill - Cypriot Pita",
-              "desc": "Onion, parsley, cabbage, tomato, cucumber",
-              "price": 10,
-              "tier": "cypriot"
-            }
-          },
-          "source": "bolt",
-          "open": false
-        },
-        {
-          "name": "Sharomelodies E.N.A.F",
-          "slug": "5512902-sharomelodies-enaf",
-          "provider_id": 5512902,
-          "address": "Mavrokordatou 50 3116 Limassol Cyprus",
-          "lat": 34.71395,
-          "lng": 33.022558,
-          "url": "https://food.bolt.eu/en/442-limassol/p/5512902-sharomelodies-enaf",
-          "prices": {
-            "souvlaki": 8,
-            "souvlakiLarge": 9.5,
-            "mix": 8,
-            "mixLarge": 9.5,
-            "chicken": 8.5,
-            "chickenLarge": 10.5
-          },
-          "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki in Pita",
-              "cat": "Pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 8,
-              "tier": "generic"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki in Pita",
-              "cat": "Pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 9.5,
-              "tier": "generic"
-            },
-            "mix": {
-              "name": "Mix in Pita",
-              "cat": "Pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 8,
-              "tier": "generic"
-            },
-            "mixLarge": {
-              "name": "Mix in Pita",
-              "cat": "Pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 9.5,
-              "tier": "generic"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki in Pita",
-              "cat": "Pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 8.5,
-              "tier": "generic"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki in Pita",
-              "cat": "Pita",
-              "desc": "With tomato, cucumber, onion, cabbage and parsley",
-              "price": 10.5,
-              "tier": "generic"
-            }
-          },
-          "source": "bolt",
-          "open": false
-        },
-        {
-          "name": "To Souvlaki Tis Plateias (θΟΙ ΑΓΙΑΣ ΦΥΛΑΣ)",
-          "slug": "194741-to-souvlaki-tis-plateias-thoi-agias-fylas",
-          "provider_id": 194741,
-          "address": "Mavrokordatou 41, 3115,Agias Fylaxeos,Limassol",
-          "lat": 34.71398,
-          "lng": 33.02217,
-          "url": "https://food.bolt.eu/en/442-limassol/p/194741-to-souvlaki-tis-plateias-thoi-agias-fylas",
-          "prices": {
-            "porkchop": 18,
-            "souvlaki": 8.5,
-            "chicken": 9,
-            "mix": 9
-          },
-          "items": {
-            "porkchop": {
-              "name": "Monster Pork chop 850g +",
-              "cat": "Portions",
-              "desc": "Large charcoal grilled pork chop, served with fries salad and pitta bread.",
-              "price": 18
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki",
-              "cat": "In the Pita",
-              "desc": "The most tender Traditional pork souvlaki served in pafitiki pita.",
-              "price": 8.5,
-              "tier": "generic"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki",
-              "cat": "In the Pita",
-              "desc": "The BEST and juiciest chicken souvlaki in the house.",
-              "price": 9,
-              "tier": "generic"
-            },
-            "mix": {
-              "name": "Mixed Souvlaki",
-              "cat": "In the Pita",
-              "desc": "A combination of various grilled meats wrapped in pita.",
-              "price": 9,
-              "tier": "generic"
-            }
-          },
-          "source": "bolt",
-          "open": false
-        },
-        {
-          "name": "Souvlakia Xasteria",
-          "slug": "186610-souvlakia-xasteria",
-          "provider_id": 186610,
-          "address": "Vasileos Konstantinou 133 3080 Limassol Cyprus",
-          "lat": 34.698435,
-          "lng": 33.02113,
-          "url": "https://food.bolt.eu/en/442-limassol/p/186610-souvlakia-xasteria",
-          "prices": {
-            "porkchop": 17
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop 800 - 900g Portion",
-              "cat": "Portion",
-              "desc": "Served with salad, fried potatoes and pita bread.",
-              "price": 17
-            }
-          },
-          "source": "bolt",
-          "open": false
-        },
         {
           "name": "Souvlakia To Automato",
           "slug": "50425-souvlakia-to-automato",
@@ -2474,7 +2571,7 @@
             }
           },
           "source": "bolt",
-          "open": false
+          "open": true
         },
         {
           "name": "Psistaria Souzi Tros",
@@ -2496,77 +2593,7 @@
             }
           },
           "source": "bolt",
-          "open": false
-        },
-        {
-          "name": "Oreos Trellos",
-          "slug": "10776-oreos-trellos",
-          "provider_id": 10776,
-          "address": "Kallikratous 43 & Frinis 1",
-          "lat": 34.69085,
-          "lng": 33.03053,
-          "url": "https://food.bolt.eu/en/442-limassol/p/10776-oreos-trellos",
-          "prices": {
-            "porkchop": 16.5,
-            "souvlaki": 8,
-            "souvlakiLarge": 10,
-            "mix": 8,
-            "mixLarge": 10,
-            "chicken": 8.5,
-            "chickenLarge": 10.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop Portion",
-              "cat": "Portions - Mixed Grill",
-              "desc": "Served with salad and french fries",
-              "price": 16.5
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Tomato, cucumber, parsley, cabbage",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Tomato, cucumber, parsley, cabbage",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Mix Pork Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Tomato, cucumber, parsley, cabbage",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Mix Pork Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Tomato, cucumber, parsley, cabbage",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Tomato, cucumber, parsley, cabbage",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Tomato, cucumber, parsley, cabbage",
-              "price": 10.5,
-              "tier": "cypriot"
-            }
-          },
-          "source": "bolt",
-          "open": false
+          "open": true
         },
         {
           "name": "Souvlakia Havouzas",
@@ -2636,7 +2663,7 @@
             }
           },
           "source": "bolt",
-          "open": false
+          "open": true
         },
         {
           "name": "Karvounoepiloges",
@@ -2706,29 +2733,7 @@
             }
           },
           "source": "bolt",
-          "open": false
-        },
-        {
-          "name": "H Sterna",
-          "slug": "19847-h-sterna",
-          "provider_id": 19847,
-          "address": "31A Marcou Drakou, 4002 Mesa Geitonia",
-          "lat": 34.70196,
-          "lng": 33.04424,
-          "url": "https://food.bolt.eu/en/442-limassol/p/19847-h-sterna",
-          "prices": {
-            "porkchop": 11
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop",
-              "cat": "Portions",
-              "desc": "Served with salad and pitta",
-              "price": 11
-            }
-          },
-          "source": "bolt",
-          "open": false
+          "open": true
         },
         {
           "name": "Caesar's Souvlaki",
@@ -2750,70 +2755,7 @@
             }
           },
           "source": "bolt",
-          "open": false
-        },
-        {
-          "name": "Demetris Grill",
-          "slug": "21659-demetris-grill",
-          "provider_id": 21659,
-          "address": "69 Archiepiskopou Makariou III, 4003 Mesa Gitonia, Limassol",
-          "lat": 34.69915,
-          "lng": 33.04586,
-          "url": "https://food.bolt.eu/en/442-limassol/p/21659-demetris-grill",
-          "prices": {
-            "mix": 8,
-            "mixLarge": 9.5,
-            "souvlaki": 8,
-            "souvlakiLarge": 9.5,
-            "chicken": 8,
-            "chickenLarge": 9.5
-          },
-          "items": {
-            "mix": {
-              "name": "Mix pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Pork souvlaki and sieftallia",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Mix pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "Pork souvlaki and sieftallia",
-              "price": 9.5,
-              "tier": "cypriot"
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "With parsley, cabbage, tomato and cucumber.",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "With parsley, cabbage, tomato and cucumber.",
-              "price": 9.5,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "With parsley, cabbage, tomato and cucumber.",
-              "price": 8,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "With parsley, cabbage, tomato and cucumber.",
-              "price": 9.5,
-              "tier": "cypriot"
-            }
-          },
-          "source": "bolt",
-          "open": false
+          "open": true
         },
         {
           "name": "Psistaria Strakottos",
@@ -2883,147 +2825,303 @@
             }
           },
           "source": "bolt",
-          "open": false
+          "open": true
         },
         {
-          "name": "Vasos Souvlaki",
-          "slug": "62020-vasos-souvlaki",
-          "provider_id": 62020,
-          "address": "Archiepiskopou Makariou III, 33E, 4003 Mesa Geitonia",
-          "lat": 34.69543,
-          "lng": 33.04536,
-          "url": "https://food.bolt.eu/en/442-limassol/p/62020-vasos-souvlaki",
+          "name": "Psistaria Nostimies",
+          "slug": "92283-psistaria-nostimies",
+          "provider_id": 92283,
+          "address": "Archiepiskopou Makariou III, 4001 Limassol",
+          "lat": 34.69457,
+          "lng": 33.045,
+          "url": "https://food.bolt.eu/en/442-limassol/p/92283-psistaria-nostimies",
           "prices": {
-            "porkchop": 18,
-            "souvlaki": 8.5,
-            "souvlakiLarge": 10,
-            "chicken": 8.5,
-            "chickenLarge": 10,
-            "mix": 8.5,
-            "mixLarge": 10
+            "porkchop": 7.8
           },
           "items": {
             "porkchop": {
-              "name": "Pork Chop Portion",
-              "cat": "Portions",
-              "desc": "Served with salad, pita and french fries\n\nAllergens\ngluten, sulphites",
-              "price": 18
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pitas",
-              "desc": "Pork Souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta \n\nAllergens\ngluten, sulphites",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pitas",
-              "desc": "Pork Souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta \n\nAllergens\ngluten, sulphites",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki Chicken Cypriot Pie",
-              "cat": "Cypriot Pitas",
-              "desc": "Chicken souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta \n\nAllergens\ngluten, sulphites",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Chicken Cypriot Pie",
-              "cat": "Cypriot Pitas",
-              "desc": "Chicken souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta \n\nAllergens\ngluten, sulphites",
-              "price": 10,
-              "tier": "cypriot"
-            },
-            "mix": {
-              "name": "Mix Pork Cypriot Pita",
-              "cat": "Cypriot Pitas",
-              "desc": "Pork Souvlaki with Seftalies, cooked on the grill. Served in Cypriot pitta\n\nAllergens\ngluten, sulphites",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Mix Pork Cypriot Pita",
-              "cat": "Cypriot Pitas",
-              "desc": "Pork Souvlaki with Seftalies, cooked on the grill. Served in Cypriot pitta\n\nAllergens\ngluten, sulphites",
-              "price": 10,
-              "tier": "cypriot"
+              "name": "Pork Chop On The Grill",
+              "cat": "Daily Dishes",
+              "desc": "With side dish",
+              "price": 7.8
             }
           },
           "source": "bolt",
-          "open": false
+          "open": true
         },
         {
-          "name": "Doxa Polemidion (Taste of home)",
-          "slug": "127815-doxa-polemidion-taste-of-home",
-          "provider_id": 127815,
-          "address": "Ezekia Papaioannou 9,4156,Kato Polemidia, Limassol,Cyprus",
-          "lat": 34.69375,
-          "lng": 33.00518,
-          "url": "https://food.bolt.eu/en/442-limassol/p/127815-doxa-polemidion-taste-of-home",
+          "name": "To Tsigkeli",
+          "slug": "117173-to-tsigkeli",
+          "provider_id": 117173,
+          "address": "Stavraetou Machaira 44 4104 Limassol Cyprus",
+          "lat": 34.709245,
+          "lng": 33.050394,
+          "url": "https://food.bolt.eu/en/442-limassol/p/117173-to-tsigkeli",
           "prices": {
-            "porkchop": 16.5,
-            "mix": 8.5,
-            "mixLarge": 10.5,
-            "chicken": 8.6,
-            "chickenLarge": 11.1,
-            "souvlaki": 8,
-            "souvlakiLarge": 10
+            "porkchop": 17
           },
           "items": {
             "porkchop": {
-              "name": "Μπριζόλα Μερίδα",
+              "name": "Pork Chop",
+              "cat": "PORTIONS",
+              "desc": "700 g",
+              "price": 17
+            }
+          },
+          "source": "bolt",
+          "open": true
+        },
+        {
+          "name": "To Ladolemono",
+          "slug": "176153-to-ladolemono",
+          "provider_id": 176153,
+          "address": "Agias Sofias 76, 3065, Limassol Cyprus",
+          "lat": 34.684506,
+          "lng": 33.016924,
+          "url": "https://food.bolt.eu/en/442-limassol/p/176153-to-ladolemono",
+          "prices": {
+            "porkchop": 15
+          },
+          "items": {
+            "porkchop": {
+              "name": "Giant Pork Chop 700gr",
               "cat": "Portions",
-              "desc": "Served with French fries and salad",
-              "price": 16.5
-            },
-            "mix": {
-              "name": "Mix Kotopoulo souvlaki , xoirini Shieftalia Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "kotopoulo sticks Seftalies in Cypriot pie, for those times when you want something simple but completely gourmet.",
-              "price": 8.5,
-              "tier": "cypriot"
-            },
-            "mixLarge": {
-              "name": "Mix Kotopoulo souvlaki , xoirini Shieftalia Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "kotopoulo sticks Seftalies in Cypriot pie, for those times when you want something simple but completely gourmet.",
-              "price": 10.5,
-              "tier": "cypriot"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "With tomato, cucumber, crab, parsley and onion",
-              "price": 8.6,
-              "tier": "cypriot"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "With tomato, cucumber, crab, parsley and onion",
-              "price": 11.1,
-              "tier": "cypriot"
+              "desc": "Served with Salad, French Fries or Jacket and Pitta",
+              "price": 15
+            }
+          },
+          "source": "bolt",
+          "open": true
+        },
+        {
+          "name": "Souvlakia Orfanides",
+          "slug": "10456-souvlakia-orfanides",
+          "provider_id": 10456,
+          "address": "M2QV+8P Limassol, Cyprus",
+          "lat": 34.688312,
+          "lng": 33.044313,
+          "url": "https://food.bolt.eu/en/442-limassol/p/10456-souvlakia-orfanides",
+          "prices": {
+            "porkchop": 12,
+            "souvlaki": 7,
+            "souvlakiLarge": 8,
+            "mix": 7,
+            "mixLarge": 8,
+            "chicken": 7.5,
+            "chickenLarge": 9.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "Cyprus Pittas",
+              "desc": "Served with pitta bread, fries, tomato and cucumber",
+              "price": 12
             },
             "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "And pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "name": "Pork Souvlaki Pitta",
+              "cat": "Cyprus Pittas",
+              "desc": "Pork Souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta",
+              "price": 7,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Pitta",
+              "cat": "Cyprus Pittas",
+              "desc": "Pork Souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta",
               "price": 8,
               "tier": "cypriot"
             },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pita",
-              "desc": "And pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 10,
+            "mix": {
+              "name": "Mix Pork Souvlaki Pitta",
+              "cat": "Cyprus Pittas",
+              "desc": "Pork Souvlaki with Seftalies, cooked on the grill. Served in Cypriot pitta",
+              "price": 7,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Mix Pork Souvlaki Pitta",
+              "cat": "Cyprus Pittas",
+              "desc": "Pork Souvlaki with Seftalies, cooked on the grill. Served in Cypriot pitta",
+              "price": 8,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Pitta",
+              "cat": "Cyprus Pittas",
+              "desc": "Chicken souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Pitta",
+              "cat": "Cyprus Pittas",
+              "desc": "Chicken souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta",
+              "price": 9.5,
               "tier": "cypriot"
             }
           },
           "source": "bolt",
-          "open": false
+          "open": true
+        },
+        {
+          "name": "Gyro Gyro Oloi",
+          "slug": "173679-gyro-gyro-oloi",
+          "provider_id": 173679,
+          "address": "Arch. Makarios III Avenue 187 3030 Limassol Cyprus",
+          "lat": 34.6877,
+          "lng": 33.04779,
+          "url": "https://food.bolt.eu/en/442-limassol/p/173679-gyro-gyro-oloi",
+          "prices": {
+            "porkchop": 13.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork chop Portion",
+              "cat": "Portions",
+              "desc": "With french fries, salad, Greek pita bread, and sauce of your choice",
+              "price": 13.5
+            }
+          },
+          "source": "bolt",
+          "open": true
+        },
+        {
+          "name": "Streat Grill",
+          "slug": "168977-streat-grill",
+          "provider_id": 168977,
+          "address": "Anoikodomiseos 29, Agios Athanasios 4106",
+          "lat": 34.709118,
+          "lng": 33.055392,
+          "url": "https://food.bolt.eu/en/442-limassol/p/168977-streat-grill",
+          "prices": {
+            "porkchop": 14.5,
+            "souvlaki": 7.5,
+            "chicken": 7.9,
+            "mix": 7.9
+          },
+          "items": {
+            "porkchop": {
+              "name": "Streat Pork Chop",
+              "cat": "Portions",
+              "desc": "Served with fries or rice, Salad, Cypriot pitta and tzatziki.",
+              "price": 14.5
+            },
+            "souvlaki": {
+              "name": "Cypriot Pita Pork Souvlaki",
+              "cat": "Cypriot Pita",
+              "desc": "2 pork souvlaki  in Cypriot pitta with the ingredients of your choice",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Cypriot Pita Chicken Souvlaki",
+              "cat": "Cypriot Pita",
+              "desc": "2 chicken souvlaki in Cypriot pitta with the ingredients of of your choice",
+              "price": 7.9,
+              "tier": "cypriot"
+            },
+            "mix": {
+              "name": "Cypriot Pita Mix",
+              "cat": "Cypriot Pita",
+              "desc": "Seftalia with pork or chicken souvlaki in Cypriot pitta with the ingredients of your choice",
+              "price": 7.9,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": true
+        },
+        {
+          "name": "Psistaria Droushiotis",
+          "slug": "55755-psistaria-droushiotis",
+          "provider_id": 55755,
+          "address": "185A, Archibishop Leontiou A’, 3020 Katholiki Lemesos",
+          "lat": 34.68233,
+          "lng": 33.03168,
+          "url": "https://food.bolt.eu/en/442-limassol/p/55755-psistaria-droushiotis",
+          "prices": {
+            "porkchop": 9
+          },
+          "items": {
+            "porkchop": {
+              "name": "Grilled Pork Chop",
+              "cat": "Wednesday Dishes",
+              "desc": "Choose your preferences",
+              "price": 9
+            }
+          },
+          "source": "bolt",
+          "open": true
+        },
+        {
+          "name": "Gyradiko o Gigantas",
+          "slug": "26102-gyradiko-o-gigantas",
+          "provider_id": 26102,
+          "address": "3 Apostolou Varnava, 3065 Limassol",
+          "lat": 34.680221,
+          "lng": 33.025713,
+          "url": "https://food.bolt.eu/en/442-limassol/p/26102-gyradiko-o-gigantas",
+          "prices": {
+            "porkchop": 15,
+            "mix": 7.5,
+            "mixLarge": 8.5,
+            "souvlaki": 7.5,
+            "souvlakiLarge": 8.5,
+            "chicken": 7.5,
+            "chickenLarge": 8.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Giant Pork Chop 700g Portion",
+              "cat": "Grilled Items",
+              "desc": "Served with Greek pita, French fries, and salad. Allergens: sulfites",
+              "price": 15
+            },
+            "mix": {
+              "name": "Cypriot Mixed Pork",
+              "cat": "Cypriot Pita",
+              "desc": "Pork Souvlaki with Seftalies, cooked on the grill. Served in Cypriot pitta.  All Cypriot pittas are served with cabbage, parsley, tomato, cu",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "mixLarge": {
+              "name": "Cypriot Mixed Pork",
+              "cat": "Cypriot Pita",
+              "desc": "Pork Souvlaki with Seftalies, cooked on the grill. Served in Cypriot pitta.  All Cypriot pittas are served with cabbage, parsley, tomato, cu",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "souvlaki": {
+              "name": "Cypriot Pork Souvlaki",
+              "cat": "Cypriot Pita",
+              "desc": "Pork souvlaki in Cypriot pita. All Cypriot pittas are served with cabbage, parsley, tomato, cucumber, and onion. Allergens: sulfites",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "souvlakiLarge": {
+              "name": "Cypriot Pork Souvlaki",
+              "cat": "Cypriot Pita",
+              "desc": "Pork souvlaki in Cypriot pita. All Cypriot pittas are served with cabbage, parsley, tomato, cucumber, and onion. Allergens: sulfites",
+              "price": 8.5,
+              "tier": "cypriot"
+            },
+            "chicken": {
+              "name": "Cypriot Chicken Souvlaki",
+              "cat": "Cypriot Pita",
+              "desc": "Chicken souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta. All Cypriot pittas are served with cabbage, parsley, tomato, cucu",
+              "price": 7.5,
+              "tier": "cypriot"
+            },
+            "chickenLarge": {
+              "name": "Cypriot Chicken Souvlaki",
+              "cat": "Cypriot Pita",
+              "desc": "Chicken souvlaki cooked on a skewer on the grill. Served in Cyrpiot pitta. All Cypriot pittas are served with cabbage, parsley, tomato, cucu",
+              "price": 8.5,
+              "tier": "cypriot"
+            }
+          },
+          "source": "bolt",
+          "open": true
         }
       ]
     }
