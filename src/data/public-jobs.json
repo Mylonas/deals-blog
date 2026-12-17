@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-16T05:32:28.346Z",
-  "count": 86,
+  "fetchedAt": "2026-12-17T05:33:55.635Z",
+  "count": 88,
   "sources": [
     {
       "id": "cyta",
@@ -42,13 +42,37 @@
       "id": "psc",
       "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
       "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: url: expected string, got undefined",
-      "blocked": true
+      "error": "ΕΔΥ table parsed as empty — check the selectors"
     },
     {
       "id": "eac",
       "name": "ΑΗΚ / Electricity Authority of Cyprus",
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "competition",
+      "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
+      "blocked": true
+    },
+    {
+      "id": "thoc",
+      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
+      "count": 1,
+      "error": null
+    },
+    {
+      "id": "cso",
+      "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "cysec",
+      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
+      "count": 1,
       "error": null
     },
     {
@@ -60,39 +84,8 @@
       "carriedForward": true
     },
     {
-      "id": "competition",
-      "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
-      "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
-      "blocked": true
-    },
-    {
-      "id": "cso",
-      "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "thoc",
-      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
-      "count": 1,
-      "error": null
-    },
-    {
-      "id": "cysec",
-      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
-      "count": 1,
-      "error": null
-    },
-    {
       "id": "centralbank",
       "name": "Κεντρική Τράπεζα της Κύπρου",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "kedipes",
-      "name": "ΚΕΔΙΠΕΣ",
       "count": 0,
       "error": null
     },
@@ -103,15 +96,21 @@
       "error": null
     },
     {
-      "id": "hfc",
-      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
-      "count": 1,
+      "id": "kedipes",
+      "name": "ΚΕΔΙΠΕΣ",
+      "count": 0,
       "error": null
     },
     {
       "id": "cse",
       "name": "Χρηματιστήριο Αξιών Κύπρου",
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "hfc",
+      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
+      "count": 1,
       "error": null
     },
     {
@@ -140,12 +139,6 @@
       "error": null
     },
     {
-      "id": "research",
-      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "cys",
       "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
       "count": 0,
@@ -158,15 +151,15 @@
       "error": null
     },
     {
-      "id": "cut",
-      "name": "ΤΕΠΑΚ",
-      "count": 5,
+      "id": "research",
+      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
+      "count": 0,
       "error": null
     },
     {
-      "id": "shso",
-      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "count": 9,
+      "id": "cut",
+      "name": "ΤΕΠΑΚ",
+      "count": 5,
       "error": null
     },
     {
@@ -176,9 +169,15 @@
       "error": null
     },
     {
+      "id": "ucy",
+      "name": "Πανεπιστήμιο Κύπρου",
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "cing",
       "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
-      "count": 2,
+      "count": 3,
       "error": null
     },
     {
@@ -188,8 +187,8 @@
       "error": null
     },
     {
-      "id": "ucy",
-      "name": "Πανεπιστήμιο Κύπρου",
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
       "count": 0,
       "error": null
     },
@@ -200,9 +199,9 @@
       "error": null
     },
     {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
-      "count": 0,
+      "id": "shso",
+      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "count": 9,
       "error": null
     },
     {
@@ -218,8 +217,8 @@
       "error": null
     },
     {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
+      "id": "eoa-larnakas",
+      "name": "ΕΟΑ Λάρνακας",
       "count": 0,
       "error": null
     },
@@ -230,15 +229,15 @@
       "error": null
     },
     {
-      "id": "eoa-larnakas",
-      "name": "ΕΟΑ Λάρνακας",
-      "count": 0,
+      "id": "dimos-lefkosias",
+      "name": "Δήμος Λευκωσίας",
+      "count": 12,
       "error": null
     },
     {
-      "id": "dimos-lefkosias",
-      "name": "Δήμος Λευκωσίας",
-      "count": 11,
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
+      "count": 0,
       "error": null
     },
     {
@@ -248,10 +247,10 @@
       "error": null
     },
     {
-      "id": "dimos-latsion-geriou",
-      "name": "Δήμος Λατσιών-Γερίου",
-      "count": 2,
-      "error": null
+      "id": "cybc",
+      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
+      "count": 0,
+      "error": "HTTP 522"
     },
     {
       "id": "dimos-notias-lefkosias",
@@ -266,21 +265,27 @@
       "error": null
     },
     {
+      "id": "cyens",
+      "name": "CYENS Centre of Excellence",
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "dimos-anatolikis-lemesou",
       "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
       "count": 0,
       "error": null
     },
     {
-      "id": "cybc",
-      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
-      "count": 0,
-      "error": "HTTP 522"
-    },
-    {
       "id": "dimos-polemidion",
       "name": "Δήμος Πολεμιδιών",
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-latsion-geriou",
+      "name": "Δήμος Λατσιών-Γερίου",
+      "count": 2,
       "error": null
     },
     {
@@ -290,14 +295,8 @@
       "error": null
     },
     {
-      "id": "cyens",
-      "name": "CYENS Centre of Excellence",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-dromolaxias-meneou",
-      "name": "Δήμος Δρομολαξιάς-Μενεού",
+      "id": "eoa-pafou",
+      "name": "ΕΟΑ Πάφου",
       "count": 0,
       "error": null
     },
@@ -308,8 +307,8 @@
       "error": null
     },
     {
-      "id": "eoa-pafou",
-      "name": "ΕΟΑ Πάφου",
+      "id": "dimos-dromolaxias-meneou",
+      "name": "Δήμος Δρομολαξιάς-Μενεού",
       "count": 0,
       "error": null
     },
@@ -326,6 +325,12 @@
       "error": null
     },
     {
+      "id": "dimos-larnakas",
+      "name": "Δήμος Λάρνακας",
+      "count": 5,
+      "error": null
+    },
+    {
       "id": "dimos-akama",
       "name": "Δήμος Ακάμα (Πέγεια)",
       "count": 0,
@@ -335,12 +340,6 @@
       "id": "dimos-polis-chrysochous",
       "name": "Δήμος Πόλης Χρυσοχούς",
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-larnakas",
-      "name": "Δήμος Λάρνακας",
-      "count": 5,
       "error": null
     },
     {
@@ -972,13 +971,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "e66b874da64d",
+      "id": "9c2cf0ef3961",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενές θέσεις Βοηθού Γραμματειακού Λειτουργού",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22865/",
+      "title": "κενές θέσεις βοηθού γραμματειακού λειτουργού",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AD%CF%82-%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CE%B2%CE%BF%CE%B7%CE%B8%CE%BF%CF%8D-%CE%B3%CF%81%CE%B1%CE%BC%CE%BC%CE%B1%CF%84%CE%B5%CE%B9%CE%B1%CE%BA%CE%BF%CF%8D-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%BF%CF%8D",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -994,13 +993,13 @@
       "locationFrom": "employer"
     },
     {
-      "id": "134182599b0d",
+      "id": "98654405523a",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενές θέσεις Βοηθών Λειτουργών Πληροφορικής στο Δήμο Λευκωσίας",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22720/",
+      "title": "κενές θέσεις βοηθών λειτουργών πληροφορικής στο δήμο λευκωσίας",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AD%CF%82-%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CE%B2%CE%BF%CE%B7%CE%B8%CF%8E%CE%BD-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CF%8E%CE%BD-%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CE%BA%CE%AE%CF%82-%CF%83%CF%84%CE%BF-%CE%B4%CE%AE%CE%BC%CE%BF-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1%CF%82",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1016,13 +1015,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "d59a6e6e5f3d",
+      "id": "a47e02e4a56b",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενές θέσεις Λειτουργού Δημοτικής Υπηρεσίας",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22867/",
+      "title": "κενές θέσεις λειτουργού δημοτικής υπηρεσίας 1",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AD%CF%82-%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%BF%CF%8D-%CE%B4%CE%B7%CE%BC%CE%BF%CF%84%CE%B9%CE%BA%CE%AE%CF%82-%CF%85%CF%80%CE%B7%CF%81%CE%B5%CF%83%CE%AF%CE%B1%CF%82-1",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1038,13 +1037,13 @@
       "locationFrom": "employer"
     },
     {
-      "id": "d0a552ba01f1",
+      "id": "9517f7c8b9f2",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενές θέσεις Τροχονόμων στο Δήμο Λευκωσίας",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22720-(1)/",
+      "title": "κενές θέσεις τροχονόμων στο δήμο λευκωσίας",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AD%CF%82-%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CF%84%CF%81%CE%BF%CF%87%CE%BF%CE%BD%CF%8C%CE%BC%CF%89%CE%BD-%CF%83%CF%84%CE%BF-%CE%B4%CE%AE%CE%BC%CE%BF-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1%CF%82",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1060,13 +1059,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "5d3e06558a93",
+      "id": "bb44461296d2",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενή θέση για απασχόληση στο «Κ. Π. Κ. Υ. Αγίου Δομετίου και Έγκωμης - Πολυδύναμο Κέντρο»",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22765/",
+      "title": "κενή θέση για απασχόληση στο κ π κ υ αγίου δομετίου και έγκωμης πολυδύναμο κέντρο",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AE-%CE%B8%CE%AD%CF%83%CE%B7-%CE%B3%CE%B9%CE%B1-%CE%B1%CF%80%CE%B1%CF%83%CF%87%CF%8C%CE%BB%CE%B7%CF%83%CE%B7-%CF%83%CF%84%CE%BF-%CE%BA-%CF%80-%CE%BA-%CF%85-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CE%B4%CE%BF%CE%BC%CE%B5%CF%84%CE%AF%CE%BF%CF%85-%CE%BA%CE%B1%CE%B9-%CE%AD%CE%B3%CE%BA%CF%89%CE%BC%CE%B7%CF%82-%CF%80%CE%BF%CE%BB%CF%85%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%BF-%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1089,13 +1088,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "a38a8d5872b1",
+      "id": "53c5e625690e",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενή θέση για απασχόληση στο Πολυδύναμο Δημοτικό Κέντρο Λευκωσίας",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22718/",
+      "title": "κενή θέση για απασχόληση στο πολυδύναμο δημοτικό κέντρο λευκωσίας",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AE-%CE%B8%CE%AD%CF%83%CE%B7-%CE%B3%CE%B9%CE%B1-%CE%B1%CF%80%CE%B1%CF%83%CF%87%CF%8C%CE%BB%CE%B7%CF%83%CE%B7-%CF%83%CF%84%CE%BF-%CF%80%CE%BF%CE%BB%CF%85%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%BF-%CE%B4%CE%B7%CE%BC%CE%BF%CF%84%CE%B9%CE%BA%CF%8C-%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1%CF%82",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1111,13 +1110,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "2e5b2ecc9b64",
+      "id": "e255e189b6cf",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενή θέση Εσωτερικού Ελεγκτή στο Δήμο Λευκωσίας",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22720-(2)/",
+      "title": "κενή θέση εσωτερικού ελεγκτή στο δήμο λευκωσίας",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AE-%CE%B8%CE%AD%CF%83%CE%B7-%CE%B5%CF%83%CF%89%CF%84%CE%B5%CF%81%CE%B9%CE%BA%CE%BF%CF%8D-%CE%B5%CE%BB%CE%B5%CE%B3%CE%BA%CF%84%CE%AE-%CF%83%CF%84%CE%BF-%CE%B4%CE%AE%CE%BC%CE%BF-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1%CF%82",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1133,13 +1132,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "3a11ce974682",
+      "id": "176b4c93dd9a",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενή θέση Λειτουργού Δημοτικής Υπηρεσία στο Δήμο Λευκωσίας",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22706/",
+      "title": "κενή θέση λειτουργού δημοτικής υπηρεσία στο δήμο λευκωσίας",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AE-%CE%B8%CE%AD%CF%83%CE%B7-%CE%BB%CE%B5%CE%B9%CF%84%CE%BF%CF%85%CF%81%CE%B3%CE%BF%CF%8D-%CE%B4%CE%B7%CE%BC%CE%BF%CF%84%CE%B9%CE%BA%CE%AE%CF%82-%CF%85%CF%80%CE%B7%CF%81%CE%B5%CF%83%CE%AF%CE%B1-%CF%83%CF%84%CE%BF-%CE%B4%CE%AE%CE%BC%CE%BF-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1%CF%82",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1155,13 +1154,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "3c321122084f",
+      "id": "57b305845e35",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενή θέση στο «Κέντρο Παροχής Κοινωνικών Υπηρεσιών Αγίου Δομετίου και Έγκωμης - Πολυδύναμο Κέντρο...",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22754/",
+      "title": "κενή θέση στο κέντρο παροχής κοινωνικών υπηρεσιών αγίου δομετίου και έγκωμης πολυδύναμο κέντρο 1",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AE-%CE%B8%CE%AD%CF%83%CE%B7-%CF%83%CF%84%CE%BF-%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF-%CF%80%CE%B1%CF%81%CE%BF%CF%87%CE%AE%CF%82-%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%BA%CF%8E%CE%BD-%CF%85%CF%80%CE%B7%CF%81%CE%B5%CF%83%CE%B9%CF%8E%CE%BD-%CE%B1%CE%B3%CE%AF%CE%BF%CF%85-%CE%B4%CE%BF%CE%BC%CE%B5%CF%84%CE%AF%CE%BF%CF%85-%CE%BA%CE%B1%CE%B9-%CE%AD%CE%B3%CE%BA%CF%89%CE%BC%CE%B7%CF%82-%CF%80%CE%BF%CE%BB%CF%85%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%BF-%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF-1",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1184,13 +1183,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "9be97094a0d2",
+      "id": "f5c08d9d0e2f",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενή θέση Σύμβουλου Απασχόλησης στο Πολυδύναμο Δημοτικό Κέντρο Λευκωσίας",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22914/",
+      "title": "κενή θέση σύμβουλου απασχόλησης στο πολυδύναμο δημοτικό κέντρο λευκωσίας",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AE-%CE%B8%CE%AD%CF%83%CE%B7-%CF%83%CF%8D%CE%BC%CE%B2%CE%BF%CF%85%CE%BB%CE%BF%CF%85-%CE%B1%CF%80%CE%B1%CF%83%CF%87%CF%8C%CE%BB%CE%B7%CF%83%CE%B7%CF%82-%CF%83%CF%84%CE%BF-%CF%80%CE%BF%CE%BB%CF%85%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%BF-%CE%B4%CE%B7%CE%BC%CE%BF%CF%84%CE%B9%CE%BA%CF%8C-%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1%CF%82",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1206,13 +1205,13 @@
       "locationFrom": "title"
     },
     {
-      "id": "d83ee57d3e19",
+      "id": "c9a9611b9a2e",
       "sourceId": "dimos-lefkosias",
       "employer": "Δήμος Λευκωσίας",
       "sector": "municipality",
       "district": "nicosia",
-      "title": "Κενή θέση Φροντιστή/στριας Κτηρίου - Εργάτη/τριας στο Πολυδύναμο Δημοτικό Κέντρο Λευκωσίας",
-      "url": "https://www.nicosia.org.cy/el-GR/news/careers/22752/",
+      "title": "κενή θέση φροντιστήστριας κτηρίου εργάτητριας στο πολυδύναμο δημοτικό κέντρο λευκωσίας",
+      "url": "https://www.nicosia.org.cy/el/careers-details/%CE%BA%CE%B5%CE%BD%CE%AE-%CE%B8%CE%AD%CF%83%CE%B7-%CF%86%CF%81%CE%BF%CE%BD%CF%84%CE%B9%CF%83%CF%84%CE%AE%CF%83%CF%84%CF%81%CE%B9%CE%B1%CF%82-%CE%BA%CF%84%CE%B7%CF%81%CE%AF%CE%BF%CF%85-%CE%B5%CF%81%CE%B3%CE%AC%CF%84%CE%B7%CF%84%CF%81%CE%B9%CE%B1%CF%82-%CF%83%CF%84%CE%BF-%CF%80%CE%BF%CE%BB%CF%85%CE%B4%CF%8D%CE%BD%CE%B1%CE%BC%CE%BF-%CE%B4%CE%B7%CE%BC%CE%BF%CF%84%CE%B9%CE%BA%CF%8C-%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF-%CE%BB%CE%B5%CF%85%CE%BA%CF%89%CF%83%CE%AF%CE%B1%CF%82",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1226,6 +1225,28 @@
         }
       ],
       "locationFrom": "title"
+    },
+    {
+      "id": "8777a46bc052",
+      "sourceId": "dimos-lefkosias",
+      "employer": "Δήμος Λευκωσίας",
+      "sector": "municipality",
+      "district": "nicosia",
+      "title": "Προκηρύξεις & Προσφορές",
+      "url": "https://www.nicosia.org.cy/el/tenders-offers",
+      "published": null,
+      "deadline": null,
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λευκωσία",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1856,
+          "lon": 33.3823
+        }
+      ],
+      "locationFrom": "employer"
     },
     {
       "id": "a20101aa47af",
@@ -1899,13 +1920,13 @@
       "locationFrom": "district"
     },
     {
-      "id": "03e6b37648f5",
+      "id": "0f52c29a08bd",
       "sourceId": "cing",
       "employer": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "sector": "research",
       "district": "nicosia",
       "title": "VACANCY FOR CLINICAL GENETICIST",
-      "url": "https://www.cing.ac.cy/en/vacancies#collapse2",
+      "url": "https://www.cing.ac.cy/en/vacancies#collapse3",
       "published": null,
       "deadline": null,
       "reference": null,
@@ -1927,8 +1948,31 @@
       "employer": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "sector": "research",
       "district": "nicosia",
-      "title": "VACANCY FOR SENIOR CLINICAL GENETICIST / DEPARTMENT HEAD",
+      "title": "VACANCY FOR EXECUTIVE SECRETARY",
       "url": "https://www.cing.ac.cy/en/vacancies#collapse1",
+      "published": null,
+      "deadline": null,
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λευκωσία",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1856,
+          "lon": 33.3823
+        }
+      ],
+      "locationFrom": "district",
+      "scale": "A4–A7"
+    },
+    {
+      "id": "03e6b37648f5",
+      "sourceId": "cing",
+      "employer": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
+      "sector": "research",
+      "district": "nicosia",
+      "title": "VACANCY FOR SENIOR CLINICAL GENETICIST / DEPARTMENT HEAD",
+      "url": "https://www.cing.ac.cy/en/vacancies#collapse2",
       "published": null,
       "deadline": null,
       "reference": null,
