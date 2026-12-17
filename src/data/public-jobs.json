@@ -1,11 +1,18 @@
 {
-  "fetchedAt": "2026-12-17T05:35:24.457Z",
+  "fetchedAt": "2026-12-17T11:03:30.736Z",
   "count": 34,
   "notStatedCount": 2,
   "sources": [
     {
       "id": "eey",
       "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "psc",
+      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
       "found": 0,
       "count": 0,
       "error": null
@@ -18,22 +25,8 @@
       "error": null
     },
     {
-      "id": "defa",
-      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
-      "found": 1,
-      "count": 1,
-      "error": null
-    },
-    {
       "id": "law-office",
       "name": "Νομική Υπηρεσία της Δημοκρατίας",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "psc",
-      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
       "found": 0,
       "count": 0,
       "error": null
@@ -50,6 +43,13 @@
       "name": "Αρχή Λιμένων Κύπρου",
       "found": 2,
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "defa",
+      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
+      "found": 1,
+      "count": 1,
       "error": null
     },
     {
@@ -99,14 +99,6 @@
       "via": "cna→browser"
     },
     {
-      "id": "crta",
-      "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
-      "found": 0,
-      "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\n",
-      "blocked": true
-    },
-    {
       "id": "cyada",
       "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
       "found": 0,
@@ -121,15 +113,16 @@
       "error": null
     },
     {
-      "id": "cybc",
-      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
+      "id": "crta",
+      "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
       "found": 0,
       "count": 0,
-      "error": null
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\n",
+      "blocked": true
     },
     {
-      "id": "centralbank",
-      "name": "Κεντρική Τράπεζα της Κύπρου",
+      "id": "cybc",
+      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
       "found": 0,
       "count": 0,
       "error": null
@@ -142,17 +135,17 @@
       "error": null
     },
     {
-      "id": "onek",
-      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "found": 16,
+      "id": "centralbank",
+      "name": "Κεντρική Τράπεζα της Κύπρου",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "shso",
-      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "found": 76,
-      "count": 7,
+      "id": "onek",
+      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
+      "found": 16,
+      "count": 0,
       "error": null
     },
     {
@@ -163,9 +156,9 @@
       "error": null
     },
     {
-      "id": "cse",
-      "name": "Χρηματιστήριο Αξιών Κύπρου",
-      "found": 0,
+      "id": "kedipes",
+      "name": "ΚΕΔΙΠΕΣ",
+      "found": 1,
       "count": 0,
       "error": null
     },
@@ -173,20 +166,6 @@
       "id": "kodap",
       "name": "ΚΟΔΑΠ",
       "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "cys",
-      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "nba",
-      "name": "Εθνική Αρχή Στοιχημάτων",
-      "found": 13,
       "count": 0,
       "error": null
     },
@@ -199,6 +178,34 @@
       "via": "site→browser"
     },
     {
+      "id": "cse",
+      "name": "Χρηματιστήριο Αξιών Κύπρου",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "shso",
+      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "found": 76,
+      "count": 7,
+      "error": null
+    },
+    {
+      "id": "nba",
+      "name": "Εθνική Αρχή Στοιχημάτων",
+      "found": 13,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "cys",
+      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "research",
       "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
       "found": 5,
@@ -209,13 +216,6 @@
       "id": "ekk",
       "name": "Ένωση Κοινοτήτων Κύπρου",
       "found": 3,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "govcy",
-      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
-      "found": 1,
       "count": 0,
       "error": null
     },
@@ -234,17 +234,17 @@
       "error": null
     },
     {
-      "id": "cing",
-      "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
-      "found": 4,
-      "count": 3,
-      "error": null
-    },
-    {
       "id": "cut",
       "name": "ΤΕΠΑΚ",
       "found": 28,
       "count": 10,
+      "error": null
+    },
+    {
+      "id": "cing",
+      "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
+      "found": 4,
+      "count": 3,
       "error": null
     },
     {
@@ -255,8 +255,8 @@
       "error": null
     },
     {
-      "id": "ucy",
-      "name": "Πανεπιστήμιο Κύπρου",
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
       "found": 0,
       "count": 0,
       "error": null
@@ -269,16 +269,9 @@
       "error": null
     },
     {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
+      "id": "ucy",
+      "name": "Πανεπιστήμιο Κύπρου",
       "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "kedipes",
-      "name": "ΚΕΔΙΠΕΣ",
-      "found": 1,
       "count": 0,
       "error": null
     },
@@ -292,10 +285,9 @@
     {
       "id": "eoa-lefkosias",
       "name": "ΕΟΑ Λευκωσίας",
-      "found": 0,
+      "found": 43,
       "count": 2,
-      "error": null,
-      "carriedForward": true
+      "error": null
     },
     {
       "id": "cmmi",
@@ -315,6 +307,13 @@
       "id": "dimos-lefkosias",
       "name": "Δήμος Λευκωσίας",
       "found": 17,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "govcy",
+      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
+      "found": 1,
       "count": 0,
       "error": null
     },
@@ -355,8 +354,8 @@
       "error": null
     },
     {
-      "id": "cyens",
-      "name": "CYENS Centre of Excellence",
+      "id": "eoa-pafou",
+      "name": "ΕΟΑ Πάφου",
       "found": 0,
       "count": 0,
       "error": null
@@ -369,12 +368,11 @@
       "error": null
     },
     {
-      "id": "hio",
-      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
+      "id": "cyens",
+      "name": "CYENS Centre of Excellence",
       "found": 0,
       "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
-      "blocked": true
+      "error": null
     },
     {
       "id": "dimos-larnakas",
@@ -398,18 +396,19 @@
       "error": null
     },
     {
-      "id": "eoa-pafou",
-      "name": "ΕΟΑ Πάφου",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "eoa-ammochostou",
       "name": "ΕΟΑ Αμμοχώστου",
       "found": 0,
       "count": 0,
       "error": null
+    },
+    {
+      "id": "hio",
+      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
+      "found": 0,
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
+      "blocked": true
     },
     {
       "id": "dimos-dromolaxias-meneou",
@@ -422,6 +421,13 @@
       "id": "dimos-akama",
       "name": "Δήμος Ακάμα (Πέγεια)",
       "found": 22,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-lakatamias",
+      "name": "Δήμος Λακατάμειας",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -441,13 +447,6 @@
       "carriedForward": true
     },
     {
-      "id": "dimos-ammochostou",
-      "name": "Δήμος Παραλιμνίου-Δερύνειας",
-      "found": 30,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-athienou",
       "name": "Δήμος Αθηένου",
       "found": 27,
@@ -455,9 +454,9 @@
       "error": null
     },
     {
-      "id": "dimos-lakatamias",
-      "name": "Δήμος Λακατάμειας",
-      "found": 0,
+      "id": "dimos-ammochostou",
+      "name": "Δήμος Παραλιμνίου-Δερύνειας",
+      "found": 30,
       "count": 0,
       "error": null
     },
@@ -613,8 +612,7 @@
       "deadlineFrom": "pdf",
       "scale": "A13",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf",
-      "carriedForward": true
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf"
     },
     {
       "id": "f24ac60a3eaa",
@@ -641,8 +639,7 @@
       "deadlineFrom": "pdf",
       "scale": "A9–A12",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf",
-      "carriedForward": true
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf"
     },
     {
       "id": "a376137b2805",
