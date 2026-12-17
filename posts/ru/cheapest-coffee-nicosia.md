@@ -10,7 +10,7 @@ pinned: true
 Мы отслеживаем цены на Фреддо Эспрессо в кафе по всему Кипру — Никосия, Лимасол, Ларнака, Пафос и район Айя-Напы — и показываем самые дешёвые места в каждом городе. Цены берутся из Wolt, Bolt Food и Foody — для каждого кафе показана самая дешёвая платформа — и обновляются каждые 2 дня.
 
 <!-- COFFEE_PRICES_START -->
-*Цены последний раз проверены: 17 дек. 2026 г., 20:48 (EET). Обновляется каждые 2 дня через Wolt, Bolt Food и Foody.*
+*Цены последний раз проверены: 17 дек. 2026 г., 22:40 (EET). Обновляется каждые 2 дня через Wolt, Bolt Food и Foody.*
 
 ## Фреддо Эспрессо — Самые дешёвые по городам
 
@@ -724,7 +724,7 @@ pinned: true
 
 ## Самые Популярные Напитки по Кафе (Никосия)
 
-*Популярные напитки — последнее обновление: 17 дек. 2026 г., 20:48.*
+*Популярные напитки — последнее обновление: 10 дек. 2026 г., 06:58.*
 
 ### Coffeeway
 
@@ -770,7 +770,7 @@ pinned: true
 |------|-------|--------|
 | Coffee Beans 1kg | €32.00 | Wolt |
 | Mikel Aldo Capsules 10pcs | €4.80 | Wolt |
-| Mikel Livia Capsules 10pcs | €4.80 | Wolt |
+| Mikel Capsules Decaf 10pcs | €4.90 | Wolt |
 | Mikel Roasted Decaf Coffee (250 g) | €11.00 | Wolt |
 | High Roast Coffee Beans (200 g) | €9.50 | Wolt |
 | Freddo Espresso Classic Regular | €2.90 | Wolt |
@@ -803,7 +803,7 @@ pinned: true
 | Freddo Espresso | €2.95 | Wolt |
 | Freddo Cappuccino | €3.15 | Wolt |
 | Iced Latte | €3.35 | Wolt |
-| Iced Signature Latte | €3.60 | Wolt |
+| Iced Signature Latte | €3.35 | Wolt |
 | Iced Americano | €2.50 | Wolt |
 
 ### Costa Coffee
@@ -863,7 +863,7 @@ pinned: true
 |------|-------|--------|
 | Freddo Espresso | €2.80 | Wolt |
 | Freddo Cappuccino | €3.30 | Wolt |
-| Iced Latte | €3.03 | Wolt |
+| Iced Latte | €3.30 | Wolt |
 | Iced Latte Macchiato | €3.30 | Wolt |
 | Iced Americano | €2.80 | Wolt |
 
@@ -911,11 +911,11 @@ pinned: true
 
 | Напиток | Цена | Источник |
 |------|-------|--------|
-| Espresso Single | €2.00 | Wolt |
-| Espresso Double | €2.50 | Wolt |
+| Espresso Single | €1.80 | Wolt |
+| Espresso Double | €2.30 | Wolt |
 | Cyprus Coffee Single | €1.90 | Wolt |
 | Cyprus Coffee Double | €2.30 | Wolt |
-| Americano | €3.10 | Wolt |
+| Americano | €2.80 | Wolt |
 | Freddo Espresso | €3.40 | Wolt |
 
 ### Arabica Coffee House
