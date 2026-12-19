@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T05:38:03.087Z",
+  "fetchedAt": "2026-12-19T10:13:21.316Z",
   "count": 36,
   "notStatedCount": 3,
   "sources": [
@@ -8,6 +8,13 @@
       "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
       "found": 12,
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "psc",
+      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "found": 8,
+      "count": 8,
       "error": null
     },
     {
@@ -25,16 +32,16 @@
       "error": null
     },
     {
-      "id": "eey",
-      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
+      "id": "cpa",
+      "name": "Αρχή Λιμένων Κύπρου",
       "found": 0,
       "count": 0,
       "error": null,
       "via": "site→browser"
     },
     {
-      "id": "cpa",
-      "name": "Αρχή Λιμένων Κύπρου",
+      "id": "eey",
+      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
       "found": 0,
       "count": 0,
       "error": null,
@@ -72,14 +79,6 @@
       "via": "site→browser"
     },
     {
-      "id": "cna",
-      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
-      "found": 6,
-      "count": 0,
-      "error": null,
-      "via": "cna→browser"
-    },
-    {
       "id": "crta",
       "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
       "found": 0,
@@ -110,18 +109,24 @@
       "error": null
     },
     {
-      "id": "psc",
-      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
-      "found": 0,
-      "count": 8,
-      "error": "fetch failed; browser fallback: page.goto: url: expected string, got undefined",
-      "blocked": true,
-      "carriedForward": true
+      "id": "cna",
+      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
+      "found": 6,
+      "count": 0,
+      "error": null,
+      "via": "cna→browser"
     },
     {
       "id": "cysec",
       "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
       "found": 3,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "cybc",
+      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -134,13 +139,6 @@
       "blocked": true
     },
     {
-      "id": "cybc",
-      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "centralbank",
       "name": "Κεντρική Τράπεζα της Κύπρου",
       "found": 0,
@@ -150,17 +148,11 @@
     {
       "id": "hfc",
       "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
-      "found": 4,
+      "found": 0,
       "count": 0,
       "notStated": 1,
-      "error": null
-    },
-    {
-      "id": "onek",
-      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "found": 16,
-      "count": 0,
-      "error": null
+      "error": null,
+      "carriedForward": true
     },
     {
       "id": "kedipes",
@@ -177,8 +169,22 @@
       "error": null
     },
     {
+      "id": "onek",
+      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
+      "found": 16,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "kodap",
       "name": "ΚΟΔΑΠ",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "cys",
+      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
       "found": 0,
       "count": 0,
       "error": null
@@ -187,13 +193,6 @@
       "id": "nba",
       "name": "Εθνική Αρχή Στοιχημάτων",
       "found": 13,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "cys",
-      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
-      "found": 0,
       "count": 0,
       "error": null
     },
@@ -220,17 +219,24 @@
       "error": null
     },
     {
-      "id": "ucm",
-      "name": "Ένωση Δήμων Κύπρου",
-      "found": 14,
+      "id": "ucy",
+      "name": "Πανεπιστήμιο Κύπρου",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "cut",
-      "name": "ΤΕΠΑΚ",
-      "found": 28,
-      "count": 8,
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "ucm",
+      "name": "Ένωση Δήμων Κύπρου",
+      "found": 14,
+      "count": 0,
       "error": null
     },
     {
@@ -248,20 +254,6 @@
       "error": null
     },
     {
-      "id": "ucy",
-      "name": "Πανεπιστήμιο Κύπρου",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "cyi",
       "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
       "found": 33,
@@ -269,10 +261,31 @@
       "error": null
     },
     {
+      "id": "law-office",
+      "name": "Νομική Υπηρεσία της Δημοκρατίας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "cyens",
       "name": "CYENS Centre of Excellence",
       "found": 0,
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "cut",
+      "name": "ΤΕΠΑΚ",
+      "found": 28,
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "eoa-lemesou",
+      "name": "ΕΟΑ Λεμεσού",
+      "found": 11,
+      "count": 1,
       "error": null
     },
     {
@@ -284,20 +297,6 @@
       "carriedForward": true
     },
     {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eoa-lemesou",
-      "name": "ΕΟΑ Λεμεσού",
-      "found": 11,
-      "count": 1,
-      "error": null
-    },
-    {
       "id": "eoa-pafou",
       "name": "ΕΟΑ Πάφου",
       "found": 0,
@@ -307,6 +306,13 @@
     {
       "id": "eoa-ammochostou",
       "name": "ΕΟΑ Αμμοχώστου",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
       "found": 0,
       "count": 0,
       "error": null
@@ -334,14 +340,6 @@
       "error": null
     },
     {
-      "id": "dimos-strovolou",
-      "name": "Δήμος Στροβόλου",
-      "found": 31,
-      "count": 0,
-      "notStated": 1,
-      "error": null
-    },
-    {
       "id": "dimos-notias-lefkosias",
       "name": "Δήμος Νότιας Λευκωσίας-Ιδαλίου",
       "found": 0,
@@ -359,9 +357,9 @@
       "carriedForward": true
     },
     {
-      "id": "dimos-latsion-geriou",
-      "name": "Δήμος Λατσιών-Γερίου",
-      "found": 13,
+      "id": "dimos-anatolikis-lemesou",
+      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -374,10 +372,11 @@
       "via": "site→browser"
     },
     {
-      "id": "dimos-anatolikis-lemesou",
-      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
-      "found": 0,
+      "id": "dimos-strovolou",
+      "name": "Δήμος Στροβόλου",
+      "found": 31,
       "count": 0,
+      "notStated": 1,
       "error": null
     },
     {
@@ -402,13 +401,6 @@
       "error": null
     },
     {
-      "id": "dimos-dromolaxias-meneou",
-      "name": "Δήμος Δρομολαξιάς-Μενεού",
-      "found": 13,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-lefkaron",
       "name": "Δήμος Λευκάρων",
       "found": 0,
@@ -417,12 +409,11 @@
       "via": "site→browser"
     },
     {
-      "id": "hio",
-      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
-      "found": 0,
+      "id": "dimos-latsion-geriou",
+      "name": "Δήμος Λατσιών-Γερίου",
+      "found": 13,
       "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
-      "blocked": true
+      "error": null
     },
     {
       "id": "dimos-pafou",
@@ -432,9 +423,16 @@
       "error": null
     },
     {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
-      "found": 0,
+      "id": "dimos-dromolaxias-meneou",
+      "name": "Δήμος Δρομολαξιάς-Μενεού",
+      "found": 13,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-akama",
+      "name": "Δήμος Ακάμα (Πέγεια)",
+      "found": 22,
       "count": 0,
       "error": null
     },
@@ -447,26 +445,12 @@
       "via": "site→browser"
     },
     {
-      "id": "dimos-akama",
-      "name": "Δήμος Ακάμα (Πέγεια)",
-      "found": 22,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-agias-napas",
       "name": "Δήμος Αγίας Νάπας",
       "found": 0,
       "count": 1,
       "error": null,
       "carriedForward": true
-    },
-    {
-      "id": "dimos-ammochostou",
-      "name": "Δήμος Παραλιμνίου-Δερύνειας",
-      "found": 30,
-      "count": 0,
-      "error": null
     },
     {
       "id": "dimos-athienou",
@@ -476,12 +460,11 @@
       "error": null
     },
     {
-      "id": "law-office",
-      "name": "Νομική Υπηρεσία της Δημοκρατίας",
-      "found": 0,
+      "id": "dimos-ammochostou",
+      "name": "Δήμος Παραλιμνίου-Δερύνειας",
+      "found": 30,
       "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.law.gov.cy/law/law.nsf/vacantpositions-en/vacantpositions-en?OpenDocument\", waiting until \"commit\"\n",
-      "blocked": true
+      "error": null
     },
     {
       "id": "dimos-anatolikis-pafou",
@@ -490,6 +473,21 @@
       "count": 0,
       "notStated": 1,
       "error": null
+    },
+    {
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hio",
+      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
+      "found": 0,
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
+      "blocked": true
     },
     {
       "id": "govcy",
@@ -673,8 +671,7 @@
       "reference": "Ε.Ε. 5919 / γνωστοποίηση 2178",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "A13",
-      "carriedForward": true
+      "scale": "A13"
     },
     {
       "id": "45cfb9c475d2",
@@ -688,8 +685,7 @@
       "deadline": "2027-01-08",
       "reference": "Ε.Ε. 5919 / γνωστοποίηση 2174",
       "locations": [],
-      "locationFrom": "pancyprus",
-      "carriedForward": true
+      "locationFrom": "pancyprus"
     },
     {
       "id": "95009f451f12",
@@ -704,8 +700,7 @@
       "reference": "Ε.Ε. 5919 / γνωστοποίηση 2176",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "A13",
-      "carriedForward": true
+      "scale": "A13"
     },
     {
       "id": "61bca8bbe210",
@@ -720,8 +715,7 @@
       "reference": "Ε.Ε. 5919 / γνωστοποίηση 2175",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "A2–A5",
-      "carriedForward": true
+      "scale": "A2–A5"
     },
     {
       "id": "c5ca3cf14fcb",
@@ -736,8 +730,7 @@
       "reference": "Ε.Ε. 5919 / γνωστοποίηση 2179",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "A15",
-      "carriedForward": true
+      "scale": "A15"
     },
     {
       "id": "5e8119d6fb58",
@@ -752,8 +745,7 @@
       "reference": "Ε.Ε. 5919 / γνωστοποίηση 2173",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "€7,436/μ",
-      "carriedForward": true
+      "scale": "€7,436/μ"
     },
     {
       "id": "552c636bdd0a",
@@ -768,8 +760,7 @@
       "reference": "Ε.Ε. 5919 / γνωστοποίηση 2172",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "A8–A11",
-      "carriedForward": true
+      "scale": "A8–A11"
     },
     {
       "id": "f094fad5bcc0",
@@ -784,8 +775,7 @@
       "reference": "Ε.Ε. 5919 / γνωστοποίηση 2177",
       "locations": [],
       "locationFrom": "pancyprus",
-      "scale": "A11",
-      "carriedForward": true
+      "scale": "A11"
     },
     {
       "id": "a376137b2805",
@@ -1506,7 +1496,8 @@
           "lon": 33.3823
         }
       ],
-      "locationFrom": "district"
+      "locationFrom": "district",
+      "carriedForward": true
     }
   ]
 }
