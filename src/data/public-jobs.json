@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-18T05:32:25.894Z",
-  "count": 88,
+  "fetchedAt": "2026-12-19T05:32:29.546Z",
+  "count": 95,
   "sources": [
     {
       "id": "cyta",
@@ -11,8 +11,8 @@
     {
       "id": "psc",
       "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
-      "count": 0,
-      "error": "ΕΔΥ table parsed as empty — check the selectors"
+      "count": 8,
+      "error": null
     },
     {
       "id": "cpa",
@@ -27,14 +27,14 @@
       "error": null
     },
     {
-      "id": "hio",
-      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
+      "id": "cera",
+      "name": "ΡΑΕΚ (Ρυθμιστική Αρχή Ενέργειας)",
       "count": 0,
       "error": null
     },
     {
-      "id": "cera",
-      "name": "ΡΑΕΚ (Ρυθμιστική Αρχή Ενέργειας)",
+      "id": "hio",
+      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
       "count": 0,
       "error": null
     },
@@ -45,21 +45,15 @@
       "error": null
     },
     {
-      "id": "cyada",
-      "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "eac",
       "name": "ΑΗΚ / Electricity Authority of Cyprus",
       "count": 0,
       "error": null
     },
     {
-      "id": "thoc",
-      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
-      "count": 1,
+      "id": "cyada",
+      "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
+      "count": 0,
       "error": null
     },
     {
@@ -70,15 +64,15 @@
       "blocked": true
     },
     {
-      "id": "cysec",
-      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
-      "count": 1,
-      "error": null
-    },
-    {
       "id": "cso",
       "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "cysec",
+      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
+      "count": 1,
       "error": null
     },
     {
@@ -96,20 +90,28 @@
       "carriedForward": true
     },
     {
+      "id": "thoc",
+      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
+      "count": 1,
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.thoc.org.cy/el/about/cooperation/applications\nCall log:\n  - navigating to \"https://www.thoc.org.cy/el/about/cooperation/applications\", waiting until \"domcontentloaded\"\n",
+      "blocked": true,
+      "carriedForward": true
+    },
+    {
       "id": "hfc",
       "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
       "count": 2,
       "error": null
     },
     {
-      "id": "kedipes",
-      "name": "ΚΕΔΙΠΕΣ",
+      "id": "cse",
+      "name": "Χρηματιστήριο Αξιών Κύπρου",
       "count": 0,
       "error": null
     },
     {
-      "id": "cse",
-      "name": "Χρηματιστήριο Αξιών Κύπρου",
+      "id": "kedipes",
+      "name": "ΚΕΔΙΠΕΣ",
       "count": 0,
       "error": null
     },
@@ -121,26 +123,26 @@
       "via": "site→browser"
     },
     {
-      "id": "kodap",
-      "name": "ΚΟΔΑΠ",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "onek",
       "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
       "count": 0,
       "error": null
     },
     {
-      "id": "nba",
-      "name": "Εθνική Αρχή Στοιχημάτων",
+      "id": "kodap",
+      "name": "ΚΟΔΑΠ",
       "count": 0,
       "error": null
     },
     {
       "id": "cys",
       "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "nba",
+      "name": "Εθνική Αρχή Στοιχημάτων",
       "count": 0,
       "error": null
     },
@@ -169,51 +171,15 @@
       "error": null
     },
     {
-      "id": "cing",
-      "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
-      "count": 3,
-      "error": null
-    },
-    {
-      "id": "ucm",
-      "name": "Ένωση Δήμων Κύπρου",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "ucy",
       "name": "Πανεπιστήμιο Κύπρου",
       "count": 0,
       "error": null
     },
     {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "cyi",
-      "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
-      "count": 12,
-      "error": null
-    },
-    {
-      "id": "eoa-lefkosias",
-      "name": "ΕΟΑ Λευκωσίας",
-      "count": 2,
-      "error": null
-    },
-    {
-      "id": "eoa-lemesou",
-      "name": "ΕΟΑ Λεμεσού",
-      "count": 8,
-      "error": null
-    },
-    {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
-      "count": 0,
+      "id": "cing",
+      "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
+      "count": 3,
       "error": null
     },
     {
@@ -223,14 +189,44 @@
       "error": null
     },
     {
-      "id": "eoa-larnakas",
-      "name": "ΕΟΑ Λάρνακας",
+      "id": "cyi",
+      "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
+      "count": 11,
+      "error": null
+    },
+    {
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
       "count": 0,
       "error": null
     },
     {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
+      "id": "ucm",
+      "name": "Ένωση Δήμων Κύπρου",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "eoa-lemesou",
+      "name": "ΕΟΑ Λεμεσού",
+      "count": 8,
+      "error": null
+    },
+    {
+      "id": "eoa-lefkosias",
+      "name": "ΕΟΑ Λευκωσίας",
+      "count": 2,
+      "error": null
+    },
+    {
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "eoa-larnakas",
+      "name": "ΕΟΑ Λάρνακας",
       "count": 0,
       "error": null
     },
@@ -238,6 +234,12 @@
       "id": "dimos-lefkosias",
       "name": "Δήμος Λευκωσίας",
       "count": 12,
+      "error": null
+    },
+    {
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "count": 0,
       "error": null
     },
     {
@@ -265,16 +267,16 @@
       "error": null
     },
     {
-      "id": "cybc",
-      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
-      "count": 0,
-      "error": "HTTP 522"
-    },
-    {
       "id": "dimos-anatolikis-lemesou",
       "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
       "count": 0,
       "error": null
+    },
+    {
+      "id": "cybc",
+      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
+      "count": 0,
+      "error": "HTTP 522"
     },
     {
       "id": "dimos-polemidion",
@@ -289,14 +291,14 @@
       "error": null
     },
     {
-      "id": "cyens",
-      "name": "CYENS Centre of Excellence",
+      "id": "dimos-dromolaxias-meneou",
+      "name": "Δήμος Δρομολαξιάς-Μενεού",
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-dromolaxias-meneou",
-      "name": "Δήμος Δρομολαξιάς-Μενεού",
+      "id": "cyens",
+      "name": "CYENS Centre of Excellence",
       "count": 0,
       "error": null
     },
@@ -331,12 +333,6 @@
       "error": null
     },
     {
-      "id": "dimos-akama",
-      "name": "Δήμος Ακάμα (Πέγεια)",
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-polis-chrysochous",
       "name": "Δήμος Πόλης Χρυσοχούς",
       "count": 0,
@@ -345,6 +341,12 @@
     {
       "id": "dimos-agias-napas",
       "name": "Δήμος Αγίας Νάπας",
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-akama",
+      "name": "Δήμος Ακάμα (Πέγεια)",
       "count": 0,
       "error": null
     },
@@ -1583,6 +1585,126 @@
       "scale": "A9–A12"
     },
     {
+      "id": "db5aaa5272c5",
+      "sourceId": "psc",
+      "employer": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "title": "ΑΝΩΤΕΡΟΣ ΑΡΧΙΦΟΡΟΘΕΤΗΣ, ΤΜΗΜΑ ΦΟΡΟΛΟΓΙΑΣ",
+      "url": "https://www.psc.gov.cy/psc/psc.nsf/All/0A3A81EF5ECCFD2CC2258ED1002CA3A1/$file/%CE%91%CE%9D%CE%A9%CE%A4%CE%95%CE%A1%CE%9F%CE%A3%20%CE%91%CE%A1%CE%A7%CE%99%CE%A6%CE%9F%CE%A1%CE%9F%CE%98%CE%95%CE%A4%CE%97%CE%A3,%20%CE%A4%CE%9C%CE%97%CE%9C%CE%91%20%CE%A6%CE%9F%CE%A1%CE%9F%CE%9B%CE%9F%CE%93%CE%99%CE%91%CE%A3.pdf?OpenElement",
+      "published": "2026-12-18",
+      "deadline": "2027-01-08",
+      "reference": "Ε.Ε. 5919 / γνωστοποίηση 2178",
+      "locations": [],
+      "locationFrom": "pancyprus",
+      "scale": "A13"
+    },
+    {
+      "id": "45cfb9c475d2",
+      "sourceId": "psc",
+      "employer": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "title": "ΑΝΩΤΕΡΟΣ ΚΤΗΝΙΑΤΡΙΚΟΣ ΛΕΙΤΟΥΡΓΟΣ, ΚΤΗΝΙΑΤΡΙΚΕΣ ΥΠΗΡΕΣΙΕΣ",
+      "url": "https://www.psc.gov.cy/psc/psc.nsf/All/C7E733E6957B9BB2C2258ED1002BD779/$file/%CE%91%CE%9D%CE%A9%CE%A4%CE%95%CE%A1%CE%9F%CE%A3%20%CE%9A%CE%A4%CE%97%CE%9D%CE%99%CE%91%CE%A4%CE%A1%CE%99%CE%9A%CE%9F%CE%A3%20%CE%9B%CE%95%CE%99%CE%A4%CE%9F%CE%A5%CE%A1%CE%93%CE%9F%CE%A3,%20%CE%9A%CE%A4%CE%97%CE%9D%CE%99%CE%91%CE%A4%CE%A1%CE%99%CE%9A%CE%95%CE%A3%20%CE%A5%CE%A0%CE%97%CE%A1%CE%95%CE%A3%CE%99%CE%95%CE%A3.pdf?OpenElement",
+      "published": "2026-12-18",
+      "deadline": "2027-01-08",
+      "reference": "Ε.Ε. 5919 / γνωστοποίηση 2174",
+      "locations": [],
+      "locationFrom": "pancyprus",
+      "scale": "A13"
+    },
+    {
+      "id": "95009f451f12",
+      "sourceId": "psc",
+      "employer": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "title": "ΑΝΩΤΕΡΟΣ ΛΕΙΤΟΥΡΓΟΣ ΕΦΟΡΟΥ ΕΤΑΙΡΕΙΩΝ ΚΑΙ ΔΙΑΝΟΗΤΙΚΗΣ ΙΔΙΟΚΤΗΣΙΑΣ, ΤΜΗΜΑ ΕΦΟΡΟΥ ΕΤΑΙΡΕΙΩΝ ΚΑΙ ΔΙΑΝΟΗΤΙΚΗΣ ΙΔΙΟΚΤΗΣΙΑΣ",
+      "url": "https://www.psc.gov.cy/psc/psc.nsf/All/66F7B046F06AED1EC2258ED1002C3832/$file/%CE%91%CE%9D%CE%A9%CE%A4.%20%CE%9B%CE%95%CE%99%CE%A4.%20%CE%95%CE%A6%CE%9F%CE%A1%CE%9F%CE%A5%20%CE%95%CE%A4%CE%91%CE%99%CE%A1%CE%95%CE%99%CE%A9%CE%9D%20%CE%9A%CE%91%CE%99%20%CE%94%CE%99%CE%91%CE%9D%CE%9F%CE%97%CE%A4%CE%99%CE%9A%CE%97%CE%A3%20%CE%99%CE%94%CE%99%CE%9F%CE%9A%CE%A4%CE%97%CE%A3%CE%99%CE%91%CE%A3.pdf?OpenElement",
+      "published": "2026-12-18",
+      "deadline": "2027-01-08",
+      "reference": "Ε.Ε. 5919 / γνωστοποίηση 2176",
+      "locations": [],
+      "locationFrom": "pancyprus",
+      "scale": "A13"
+    },
+    {
+      "id": "61bca8bbe210",
+      "sourceId": "psc",
+      "employer": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "title": "ΔΕΣΜΟΦΥΛΑΚΑΣ, ΦΥΛΑΚΕΣ",
+      "url": "https://www.psc.gov.cy/psc/psc.nsf/All/BB0D5094D1AE96C9C2258ED1002C14AF/$file/%CE%94%CE%95%CE%A3%CE%9C%CE%9F%CE%A6%CE%A5%CE%9B%CE%91%CE%9A%CE%91%CE%A3,%20%CE%A6%CE%A5%CE%9B%CE%91%CE%9A%CE%95%CE%A3.pdf?OpenElement",
+      "published": "2026-12-18",
+      "deadline": "2027-01-29",
+      "reference": "Ε.Ε. 5919 / γνωστοποίηση 2175",
+      "locations": [],
+      "locationFrom": "pancyprus",
+      "scale": "A2–A5"
+    },
+    {
+      "id": "c5ca3cf14fcb",
+      "sourceId": "psc",
+      "employer": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "title": "ΔΙΕΥΘΥΝΤΗΣ ΤΕΧΝΙΚΩΝ ΥΠΗΡΕΣΙΩΝ, ΤΕΧΝΙΚΕΣ ΥΠΗΡΕΣΙΕΣ, ΥΠΟΥΡΓΕΙΟ ΠΑΙΔΕΙΑΣ, ΑΘΛΗΤΙΣΜΟΥ ΚΑΙ ΝΕΟΛΑΙΑΣ",
+      "url": "https://www.psc.gov.cy/psc/psc.nsf/All/B1A1DF924071E181C2258ED1002CBF97/$file/%CE%94%CE%99%CE%95%CE%A5%CE%98%CE%A5%CE%9D%CE%A4%CE%97%CE%A3%20%CE%A4%CE%95%CE%A7%CE%9D%CE%99%CE%9A%CE%A9%CE%9D%20%CE%A5%CE%A0%CE%97%CE%A1%CE%95%CE%A3%CE%99%CE%A9%CE%9D,%20%CE%A4%CE%95%CE%A7%CE%9D%CE%99%CE%9A%CE%95%CE%A3%20%CE%A5%CE%A0%CE%97%CE%A1%CE%95%CE%A3%CE%99%CE%95%CE%A3.pdf?OpenElement",
+      "published": "2026-12-18",
+      "deadline": "2027-01-08",
+      "reference": "Ε.Ε. 5919 / γνωστοποίηση 2179",
+      "locations": [],
+      "locationFrom": "pancyprus",
+      "scale": "A15"
+    },
+    {
+      "id": "5e8119d6fb58",
+      "sourceId": "psc",
+      "employer": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "title": "ΕΙΣΑΓΓΕΛΕΑΣ ΤΗΣ ΔΗΜΟΚΡΑΤΙΑΣ, ΝΟΜΙΚΗ ΥΠΗΡΕΣΙΑ",
+      "url": "https://www.psc.gov.cy/psc/psc.nsf/All/5A2799168A77C833C2258ED1002BB2E0/$file/%CE%95%CE%99%CE%A3%CE%91%CE%93%CE%93%CE%95%CE%9B%CE%95%CE%91%CE%A3%20%CE%A4%CE%97%CE%A3%20%CE%94%CE%97%CE%9C%CE%9F%CE%9A%CE%A1%CE%91%CE%A4%CE%99%CE%91%CE%A3,%20%CE%9D%CE%9F%CE%9C%CE%99%CE%9A%CE%97%20%CE%A5%CE%A0%CE%97%CE%A1%CE%95%CE%A3%CE%99%CE%91.pdf?OpenElement",
+      "published": "2026-12-18",
+      "deadline": "2027-01-08",
+      "reference": "Ε.Ε. 5919 / γνωστοποίηση 2173",
+      "locations": [],
+      "locationFrom": "pancyprus",
+      "scale": "€7,436/μ"
+    },
+    {
+      "id": "552c636bdd0a",
+      "sourceId": "psc",
+      "employer": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "title": "ΛΕΙΤΟΥΡΓΟΣ ΕΠΙΚΟΙΝΩΝΙΑΣ, ΒΟΥΛΗ ΤΩΝ ΑΝΤΙΠΡΟΣΩΠΩΝ",
+      "url": "https://www.psc.gov.cy/psc/psc.nsf/All/235108512169EFDCC2258ED1002B5CC4/$file/%CE%9B%CE%95%CE%99%CE%A4%CE%9F%CE%A5%CE%A1%CE%93%CE%9F%CE%A3%20%CE%95%CE%A0%CE%99%CE%9A%CE%9F%CE%99%CE%9D%CE%A9%CE%9D%CE%99%CE%91%CE%A3,%20%CE%92%CE%9F%CE%A5%CE%9B%CE%97%20%CE%A4%CE%A9%CE%9D%20%CE%91%CE%9D%CE%A4%CE%99%CE%A0%CE%A1%CE%9F%CE%A3%CE%A9%CE%A0%CE%A9%CE%9D.pdf?OpenElement",
+      "published": "2026-12-18",
+      "deadline": "2027-01-08",
+      "reference": "Ε.Ε. 5919 / γνωστοποίηση 2172",
+      "locations": [],
+      "locationFrom": "pancyprus",
+      "scale": "A8–A11"
+    },
+    {
+      "id": "f094fad5bcc0",
+      "sourceId": "psc",
+      "employer": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "title": "ΛΕΙΤΟΥΡΓΟΣ ΕΣΩΤΕΡΙΚΩΝ Α΄, ΥΠΟΥΡΓΕΙΟ ΕΣΩΤΕΡΙΚΩΝ",
+      "url": "https://www.psc.gov.cy/psc/psc.nsf/All/999C99693A34225EC2258ED1002C87C3/$file/%CE%9B%CE%95%CE%99%CE%A4%CE%9F%CE%A5%CE%A1%CE%93%CE%9F%CE%A3%20%CE%95%CE%A3%CE%A9%CE%A4%CE%95%CE%A1%CE%99%CE%9A%CE%A9%CE%9D%20%CE%91',%20%CE%A5%CE%A0%CE%9F%CE%A5%CE%A1%CE%93%CE%95%CE%99%CE%9F%20%CE%95%CE%A3%CE%A9%CE%A4%CE%95%CE%A1%CE%99%CE%9A%CE%A9%CE%9D.pdf?OpenElement",
+      "published": "2026-12-18",
+      "deadline": "2027-01-08",
+      "reference": "Ε.Ε. 5919 / γνωστοποίηση 2177",
+      "locations": [],
+      "locationFrom": "pancyprus",
+      "scale": "A11"
+    },
+    {
       "id": "e2062a269e1e",
       "sourceId": "cysec",
       "employer": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
@@ -1625,7 +1747,8 @@
         }
       ],
       "locationFrom": "district",
-      "scale": "A15–A16"
+      "scale": "A15–A16",
+      "carriedForward": true
     },
     {
       "id": "a376137b2805",
@@ -1831,29 +1954,6 @@
       "scale": "€2,899/μ"
     },
     {
-      "id": "1718524a7093",
-      "sourceId": "cyi",
-      "employer": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
-      "sector": "research",
-      "district": "nicosia",
-      "title": "Research Technical Scientist - Agroecology and Intangible Cultural Heritage (ref. no. EEWRC_RTS_26_04)",
-      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0438",
-      "published": null,
-      "deadline": "2026-12-18",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "district",
-      "scale": "€2,335/μ"
-    },
-    {
       "id": "636cdc3c69af",
       "sourceId": "cyi",
       "employer": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
@@ -1991,6 +2091,36 @@
           "districtName": "Λεμεσός",
           "lat": 34.9236,
           "lon": 32.8619
+        }
+      ],
+      "locationFrom": "title",
+      "scale": "€4,438/μ"
+    },
+    {
+      "id": "727ca93069fb",
+      "sourceId": "shso",
+      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "sector": "semi-government",
+      "district": "pancyprus",
+      "title": "Δεκέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΔΥΟ (2) ΚΕΝΩΝ ΘΕΣΕΩΝ ΙΑΤΡΙΚΩΝ ΛΕΙΤΟΥΡΓΩΝ (8/1/2027) Αναρτήθηκε 18/12/26 Λεμεσός, Λευκωσία Γενικό Νοσοκομείο Λεμεσού, Νοσοκομείο Αρχιεπίσκοπος Μακάριος ΙΙΙ Πλήρης Απασχόλησης",
+      "url": "https://www.shso.org.cy/job-position/prokiryxi-dyo-2-kenon-theseon-iatrikon-leitourgon-8-1-2027/",
+      "published": null,
+      "deadline": "2027-01-08",
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λευκωσία",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1856,
+          "lon": 33.3823
+        },
+        {
+          "name": "Λεμεσός",
+          "district": "limassol",
+          "districtName": "Λεμεσός",
+          "lat": 34.7071,
+          "lon": 33.0226
         }
       ],
       "locationFrom": "title",
@@ -2216,29 +2346,6 @@
       "locations": [],
       "locationFrom": "pancyprus",
       "scale": "E2–E3"
-    },
-    {
-      "id": "af1a3a7298fa",
-      "sourceId": "shso",
-      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "sector": "semi-government",
-      "district": "pancyprus",
-      "title": "Νοέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΜΙΑΣ (1) ΚΕΝΗΣ ΘΕΣΗΣ ΙΑΤΡΙΚΟΥ ΛΕΙΤΟΥΡΓΟΥ (18-12-2026) Αναρτήθηκε 27/11/26 Πάφος Γενικό Νοσοκομείο Πάφου Πλήρης Απασχόλησης",
-      "url": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-iatrikou-leitourgou-18-12-2026/",
-      "published": null,
-      "deadline": "2026-12-18",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Πάφος",
-          "district": "paphos",
-          "districtName": "Πάφος",
-          "lat": 34.7754,
-          "lon": 32.4245
-        }
-      ],
-      "locationFrom": "title",
-      "scale": "€4,438/μ"
     },
     {
       "id": "7abaf2154868",
