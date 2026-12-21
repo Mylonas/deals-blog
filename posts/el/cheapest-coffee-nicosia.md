@@ -10,7 +10,7 @@ pinned: true
 Παρακολουθούμε τις τιμές Freddo Espresso σε καφετέριες σε όλη την Κύπρο — Λευκωσία, Λεμεσό, Λάρνακα, Πάφο και την περιοχή Αγίας Νάπας — και δείχνουμε τα φθηνότερα μέρη σε κάθε πόλη. Οι τιμές προέρχονται από Wolt, Bolt Food και Foody — για κάθε καφετέρια εμφανίζεται η φθηνότερη πλατφόρμα — και ενημερώνονται κάθε 2 ημέρες.
 
 <!-- COFFEE_PRICES_START -->
-*Τελευταία ενημέρωση: 21 Δεκ 2026, 10:37 μ.μ. (ΕΕΤ). Ενημέρωση κάθε 2 ημέρες μέσω Wolt, Bolt Food και Foody.*
+*Τελευταία ενημέρωση: 21 Δεκ 2026, 11:56 μ.μ. (ΕΕΤ). Ενημέρωση κάθε 2 ημέρες μέσω Wolt, Bolt Food και Foody.*
 
 ## Freddo Espresso — Φθηνότερα ανά Πόλη
 
@@ -742,7 +742,7 @@ pinned: true
 
 ## Πιο Δημοφιλή Ποτά ανά Καφετέρια (Λευκωσία)
 
-*Δημοφιλή ποτά — τελευταία συλλογή: 10 Δεκ 2026, 06:58 π.μ..*
+*Δημοφιλή ποτά — τελευταία συλλογή: 21 Δεκ 2026, 11:56 μ.μ..*
 
 ### Coffeeway
 
@@ -787,10 +787,10 @@ pinned: true
 | Ποτό | Τιμή | Πηγή |
 |------|-------|--------|
 | Coffee Beans 1kg | €32.00 | Wolt |
-| Mikel Aldo Capsules 10pcs | €4.80 | Wolt |
-| Mikel Capsules Decaf 10pcs | €4.90 | Wolt |
 | Mikel Roasted Decaf Coffee (250 g) | €11.00 | Wolt |
 | High Roast Coffee Beans (200 g) | €9.50 | Wolt |
+| High Roast Ground (200 g) | €9.50 | Wolt |
+| Water 0.50 l | €0.80 | Wolt |
 | Freddo Espresso Classic Regular | €2.90 | Wolt |
 
 ### Caffe Nero
@@ -802,17 +802,6 @@ pinned: true
 | Iced Latte | €4.30 | Wolt |
 | Iced Americano | €3.85 | Wolt |
 | Iced Flat White | €4.05 | Wolt |
-
-### Gloria Jean's
-
-| Ποτό | Τιμή | Πηγή |
-|------|-------|--------|
-| Iced Mango Matcha | €5.10 | Wolt |
-| Iced Matcha Latte | €4.90 | Wolt |
-| Raspberry Rumble | €4.90 | Wolt |
-| Sublime Lime | €4.90 | Wolt |
-| Strawberry Sensation | €4.90 | Wolt |
-| Freddo Espresso | €3.80 | Wolt |
 
 ### Second Cup
 
@@ -881,7 +870,7 @@ pinned: true
 |------|-------|--------|
 | Freddo Espresso | €2.80 | Wolt |
 | Freddo Cappuccino | €3.30 | Wolt |
-| Iced Latte | €3.30 | Wolt |
+| Iced Latte | €3.03 | Wolt |
 | Iced Latte Macchiato | €3.30 | Wolt |
 | Iced Americano | €2.80 | Wolt |
 
