@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-21T05:34:02.976Z",
-  "count": 37,
+  "fetchedAt": "2026-12-21T11:57:35.436Z",
+  "count": 39,
   "notStatedCount": 3,
   "sources": [
     {
@@ -18,10 +18,10 @@
       "error": null
     },
     {
-      "id": "defa",
-      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
-      "found": 1,
-      "count": 1,
+      "id": "psc",
+      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "found": 8,
+      "count": 8,
       "error": null
     },
     {
@@ -39,6 +39,13 @@
       "error": null
     },
     {
+      "id": "defa",
+      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
+      "found": 1,
+      "count": 1,
+      "error": null
+    },
+    {
       "id": "eac",
       "name": "ΑΗΚ / Electricity Authority of Cyprus",
       "found": 0,
@@ -46,12 +53,12 @@
       "error": null
     },
     {
-      "id": "cna",
-      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
-      "found": 6,
+      "id": "law-office",
+      "name": "Νομική Υπηρεσία της Δημοκρατίας",
+      "found": 0,
       "count": 0,
-      "error": null,
-      "via": "cna→browser"
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_EMPTY_RESPONSE at https://www.law.gov.cy/law/law.nsf/vacantpositions-en/vacantpositions-en?OpenDocument\nCall log:\n  - navigating to \"https://www.law.gov.cy/law/law.nsf/vacantpositions-en/vacantpositions-en?OpenDocument\", waiting until \"domcontentloaded\"\n",
+      "blocked": true
     },
     {
       "id": "cera",
@@ -70,19 +77,19 @@
       "via": "site→browser"
     },
     {
-      "id": "psc",
-      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
-      "found": 8,
-      "count": 8,
-      "error": null
-    },
-    {
       "id": "competition",
       "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
       "found": 0,
       "count": 0,
       "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
       "blocked": true
+    },
+    {
+      "id": "cso",
+      "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
+      "found": 0,
+      "count": 0,
+      "error": null
     },
     {
       "id": "crta",
@@ -93,9 +100,17 @@
       "blocked": true
     },
     {
-      "id": "cso",
-      "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
-      "found": 0,
+      "id": "cna",
+      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
+      "found": 6,
+      "count": 0,
+      "error": null,
+      "via": "cna→browser"
+    },
+    {
+      "id": "thoc",
+      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
+      "found": 8,
       "count": 0,
       "error": null
     },
@@ -107,29 +122,8 @@
       "error": null
     },
     {
-      "id": "thoc",
-      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
-      "found": 8,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "shso",
-      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "found": 76,
-      "count": 7,
-      "error": null
-    },
-    {
       "id": "cybc",
       "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "centralbank",
-      "name": "Κεντρική Τράπεζα της Κύπρου",
       "found": 0,
       "count": 0,
       "error": null
@@ -142,11 +136,17 @@
       "error": null
     },
     {
-      "id": "hfc",
-      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
-      "found": 30,
+      "id": "centralbank",
+      "name": "Κεντρική Τράπεζα της Κύπρου",
+      "found": 0,
       "count": 0,
-      "notStated": 1,
+      "error": null
+    },
+    {
+      "id": "onek",
+      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
+      "found": 16,
+      "count": 0,
       "error": null
     },
     {
@@ -164,16 +164,17 @@
       "error": null
     },
     {
-      "id": "kodap",
-      "name": "ΚΟΔΑΠ",
-      "found": 0,
+      "id": "hfc",
+      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
+      "found": 30,
       "count": 0,
+      "notStated": 1,
       "error": null
     },
     {
-      "id": "onek",
-      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "found": 16,
+      "id": "kodap",
+      "name": "ΚΟΔΑΠ",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -184,13 +185,6 @@
       "count": 0,
       "error": null,
       "via": "site→browser"
-    },
-    {
-      "id": "govcy",
-      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
-      "found": 1,
-      "count": 0,
-      "error": null
     },
     {
       "id": "cys",
@@ -221,6 +215,13 @@
       "error": null
     },
     {
+      "id": "shso",
+      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "found": 76,
+      "count": 7,
+      "error": null
+    },
+    {
       "id": "cut",
       "name": "ΤΕΠΑΚ",
       "found": 28,
@@ -244,8 +245,8 @@
     {
       "id": "cyi",
       "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
-      "found": 33,
-      "count": 7,
+      "found": 35,
+      "count": 9,
       "error": null
     },
     {
@@ -263,9 +264,9 @@
       "error": null
     },
     {
-      "id": "law-office",
-      "name": "Νομική Υπηρεσία της Δημοκρατίας",
-      "found": 0,
+      "id": "govcy",
+      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
+      "found": 1,
       "count": 0,
       "error": null
     },
@@ -274,6 +275,13 @@
       "name": "ERATOSTHENES Centre of Excellence",
       "found": 0,
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "eoa-lemesou",
+      "name": "ΕΟΑ Λεμεσού",
+      "found": 11,
+      "count": 1,
       "error": null
     },
     {
@@ -286,22 +294,14 @@
     {
       "id": "eoa-lefkosias",
       "name": "ΕΟΑ Λευκωσίας",
-      "found": 0,
+      "found": 43,
       "count": 2,
-      "error": null,
-      "carriedForward": true
+      "error": null
     },
     {
       "id": "cmmi",
       "name": "Cyprus Marine and Maritime Institute",
       "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eoa-larnakas",
-      "name": "ΕΟΑ Λάρνακας",
-      "found": 46,
       "count": 0,
       "error": null
     },
@@ -313,10 +313,10 @@
       "error": null
     },
     {
-      "id": "eoa-lemesou",
-      "name": "ΕΟΑ Λεμεσού",
-      "found": 11,
-      "count": 1,
+      "id": "eoa-larnakas",
+      "name": "ΕΟΑ Λάρνακας",
+      "found": 46,
+      "count": 0,
       "error": null
     },
     {
@@ -328,9 +328,9 @@
       "error": null
     },
     {
-      "id": "cyens",
-      "name": "CYENS Centre of Excellence",
-      "found": 0,
+      "id": "dimos-latsion-geriou",
+      "name": "Δήμος Λατσιών-Γερίου",
+      "found": 13,
       "count": 0,
       "error": null
     },
@@ -356,15 +356,29 @@
       "error": null
     },
     {
-      "id": "dimos-latsion-geriou",
-      "name": "Δήμος Λατσιών-Γερίου",
-      "found": 13,
+      "id": "dimos-polemidion",
+      "name": "Δήμος Πολεμιδιών",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-polemidion",
-      "name": "Δήμος Πολεμιδιών",
+      "id": "cyens",
+      "name": "CYENS Centre of Excellence",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "eoa-pafou",
+      "name": "ΕΟΑ Πάφου",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-larnakas",
+      "name": "Δήμος Λάρνακας",
       "found": 0,
       "count": 0,
       "error": null
@@ -377,30 +391,8 @@
       "error": null
     },
     {
-      "id": "dimos-larnakas",
-      "name": "Δήμος Λάρνακας",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "hio",
-      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
-      "found": 0,
-      "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
-      "blocked": true
-    },
-    {
       "id": "dimos-lefkaron",
       "name": "Δήμος Λευκάρων",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eoa-pafou",
-      "name": "ΕΟΑ Πάφου",
       "found": 0,
       "count": 0,
       "error": null
@@ -420,28 +412,6 @@
       "error": null
     },
     {
-      "id": "dimos-akama",
-      "name": "Δήμος Ακάμα (Πέγεια)",
-      "found": 22,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-polis-chrysochous",
-      "name": "Δήμος Πόλης Χρυσοχούς",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-agias-napas",
-      "name": "Δήμος Αγίας Νάπας",
-      "found": 0,
-      "count": 1,
-      "error": null,
-      "carriedForward": true
-    },
-    {
       "id": "dimos-lakatamias",
       "name": "Δήμος Λακατάμειας",
       "found": 0,
@@ -454,6 +424,36 @@
       "found": 27,
       "count": 0,
       "error": null
+    },
+    {
+      "id": "dimos-polis-chrysochous",
+      "name": "Δήμος Πόλης Χρυσοχούς",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-akama",
+      "name": "Δήμος Ακάμα (Πέγεια)",
+      "found": 22,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "hio",
+      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
+      "found": 0,
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
+      "blocked": true
+    },
+    {
+      "id": "dimos-agias-napas",
+      "name": "Δήμος Αγίας Νάπας",
+      "found": 0,
+      "count": 1,
+      "error": null,
+      "carriedForward": true
     },
     {
       "id": "dimos-ammochostou",
@@ -614,8 +614,7 @@
       "deadlineFrom": "pdf",
       "scale": "A13",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf",
-      "carriedForward": true
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf"
     },
     {
       "id": "f24ac60a3eaa",
@@ -642,8 +641,7 @@
       "deadlineFrom": "pdf",
       "scale": "A9–A12",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf",
-      "carriedForward": true
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf"
     },
     {
       "id": "db5aaa5272c5",
@@ -890,6 +888,52 @@
       "deadlineFrom": "listing",
       "reviewed": "open",
       "evidenceUrl": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0442"
+    },
+    {
+      "id": "4890145b0cb8",
+      "sourceId": "cyi",
+      "employer": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
+      "sector": "research",
+      "district": "nicosia",
+      "title": "PROTEAS Research Technical Assistant on Membrane Development and Desalination (ref. no. CYI_RTA_26_27)",
+      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0444",
+      "published": null,
+      "deadline": "2027-01-06",
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λευκωσία",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1856,
+          "lon": 33.3823
+        }
+      ],
+      "locationFrom": "district",
+      "scale": "€1,914/μ"
+    },
+    {
+      "id": "a97d954abdac",
+      "sourceId": "cyi",
+      "employer": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
+      "sector": "research",
+      "district": "nicosia",
+      "title": "PROTEAS Senior Research Technical Scientist or Research Facility Coordinator (ref. no. CYI_SRTS_26_30)",
+      "url": "https://onlinerecruitment.exelsyslive.com/?c=6E7274A2-8EBA-4BEA-905B-06F790EEB566&v=2026%2F0445",
+      "published": null,
+      "deadline": "2027-01-17",
+      "reference": null,
+      "locations": [
+        {
+          "name": "Λευκωσία",
+          "district": "nicosia",
+          "districtName": "Λευκωσία",
+          "lat": 35.1856,
+          "lon": 33.3823
+        }
+      ],
+      "locationFrom": "district",
+      "scale": "€2,899/μ"
     },
     {
       "id": "636cdc3c69af",
