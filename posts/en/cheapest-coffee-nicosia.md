@@ -10,7 +10,7 @@ pinned: true
 We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Limassol, Larnaca, Paphos and the Ayia Napa area — and show the cheapest places in each city. Prices come from Wolt, Bolt Food and Foody listings — each café shows its cheapest platform — and are updated every 2 days.
 
 <!-- COFFEE_PRICES_START -->
-*Prices last checked: 22 Dec 2026, 06:48 (EET). Updated every 2 days via Wolt, Bolt Food and Foody.*
+*Prices last checked: 22 Dec 2026, 15:09 (EET). Updated every 2 days via Wolt, Bolt Food and Foody.*
 
 ## Freddo Espresso — Cheapest by City
 
@@ -18,19 +18,16 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 
 | Café | Price | Via Delivery App |
 |------|-------|--------|
-| **[Mini Cafe Mini Donuts](https://www.foody.com.cy/delivery/leykosia/mini-cafe-mini-donuts)** | €1.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/mini-cafe-mini-donuts) |
+| **[Mini Cafe Mini Donuts](https://food.bolt.eu/en/261-nicosia/p/75978-mini-cafe-mini-donuts)** | €1.80 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/75978-mini-cafe-mini-donuts) |
 | **[Pi Baked & Brew](https://www.foody.com.cy/delivery/leykosia/pi-baked-kai-brew-2000684747)** | €1.90 | [Foody](https://www.foody.com.cy/delivery/leykosia/pi-baked-kai-brew-2000684747) |
 | **[Presse Cafe](https://food.bolt.eu/en/261-nicosia/p/13284-presse-cafe)** | €2.00 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/13284-presse-cafe) |
 | **[The View Cafe](https://www.foody.com.cy/delivery/leykosia/the-view-cafe)** | €2.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/the-view-cafe) |
 | **[Bak@licom](https://www.foody.com.cy/delivery/leykosia/baklicom)** | €2.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/baklicom) |
 | **[Donde All Day](https://www.foody.com.cy/delivery/leykosia/donde-all-day-3407)** | €2.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/donde-all-day-3407) |
-| **[Bake On Wood](https://wolt.com/en/cyp/nicosia/restaurant/bake-on-wood)** | €2.20 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/bake-on-wood) |
-| **[Old Town Yiannis Canteen](https://wolt.com/en/cyp/nicosia/restaurant/old-town-yiannis-canteen)** | €2.20 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/old-town-yiannis-canteen) |
-| **[The Other Way Espresso Bar](https://wolt.com/en/cyp/nicosia/restaurant/coffee-way1)** | €2.20 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/coffee-way1) · [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/50421-the-other-way) |
+| **[My Cookie Dough Mall of Cyprus](https://wolt.com/en/cyp/nicosia/restaurant/my-cookie-dough-mall-of-cyprus)** | €2.10 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/my-cookie-dough-mall-of-cyprus) |
 | **[Red Coffee Seed](https://food.bolt.eu/en/261-nicosia/p/60411-red-coffee-seed)** | €2.20 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/60411-red-coffee-seed) |
 | **[Balto Coffee Store Xalepianes](https://www.foody.com.cy/delivery/leykosia/balto-coffee-store-xalepianes-2000550618)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/leykosia/balto-coffee-store-xalepianes-2000550618) |
 | **[STEF'S Coffee Corner](https://www.foody.com.cy/delivery/leykosia/stefs-coffee-corner-2000513063)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/leykosia/stefs-coffee-corner-2000513063) |
-| **[Espresso 9 Kaimakli](https://www.foody.com.cy/delivery/leykosia/espresso-9-kaimakli-2000335085)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/leykosia/espresso-9-kaimakli-2000335085) |
 | **[Orso Bruno Coffee Corner](https://www.foody.com.cy/delivery/leykosia/orso-bruno-coffee-corner-2000292172)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/leykosia/orso-bruno-coffee-corner-2000292172) |
 | **[Viva Coffee Kiosk](https://www.foody.com.cy/delivery/leykosia/viva-coffee-kiosk)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/leykosia/viva-coffee-kiosk) |
 | **[Red Cliff](https://www.foody.com.cy/delivery/leykosia/red-cliff)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/leykosia/red-cliff) |
@@ -39,8 +36,8 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Cafe Marcelletti](https://www.foody.com.cy/delivery/menu/cafe-marcelleti)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/menu/cafe-marcelleti) |
 | **[Segafredo](https://www.foody.com.cy/delivery/menu/segafredo)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/menu/segafredo) |
 | **[Bakalicom](https://wolt.com/en/cyp/nicosia/restaurant/bakalicom)** | €2.30 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/bakalicom) |
-| **[Caffe Milano Agios Dometios](https://wolt.com/en/cyp/nicosia/restaurant/caffe-milano-agios-dometios)** | €2.30 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/caffe-milano-agios-dometios) · [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/85447-caffe-milano-agios-dometios) |
 | **[Gusto Cafe](https://food.bolt.eu/en/261-nicosia/p/143523-gusto-cafe)** | €2.30 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/143523-gusto-cafe) |
+| **[Caffe Milano Agios Dometios](https://food.bolt.eu/en/261-nicosia/p/85447-caffe-milano-agios-dometios)** | €2.30 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/85447-caffe-milano-agios-dometios) |
 | **[Espresso Nine Makariou](https://www.foody.com.cy/delivery/leykosia/espresso-nine-makariou-2000835924)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/leykosia/espresso-nine-makariou-2000835924) |
 | **[Assos tou Kafe](https://www.foody.com.cy/delivery/leykosia/assos-tou-kafe-2000525050)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/leykosia/assos-tou-kafe-2000525050) |
 | **[Reverso Café](https://www.foody.com.cy/delivery/leykosia/reverso-cafe-2000276564)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/leykosia/reverso-cafe-2000276564) |
@@ -48,7 +45,7 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Mr Loukoumas](https://www.foody.com.cy/delivery/menu/mr-loukoumas)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/menu/mr-loukoumas) |
 | **[Goppion Caffè](https://www.foody.com.cy/delivery/leykosia/goppion-caff-3406)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/leykosia/goppion-caff-3406) |
 | **[Espresso 9 by Cuik'R](https://www.foody.com.cy/delivery/leykosia/espresso-9-by-cuikr)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/leykosia/espresso-9-by-cuikr) |
-| **[CafeNeo](https://wolt.com/en/cyp/nicosia/restaurant/cafeneo)** | €2.40 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/cafeneo) |
+| **[CafeNeo](https://food.bolt.eu/en/261-nicosia/p/135682-cafeneo)** | €2.40 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/135682-cafeneo) |
 | **[Easy Coffee 4u](https://www.foody.com.cy/delivery/menu/easy-coffee-4u)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/menu/easy-coffee-4u) |
 | **[Zorbas](https://www.foody.com.cy/delivery/menu/zorbas)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/menu/zorbas) |
 | **[Coffee Berry](https://www.foody.com.cy/delivery/menu/coffee-berry)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-berry) |
@@ -57,21 +54,18 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[O Katiforos](https://www.foody.com.cy/delivery/leykosia/o-katiforos)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/leykosia/o-katiforos) |
 | **[Artigiano](https://www.foody.com.cy/delivery/leykosia/artigiano)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/leykosia/artigiano) |
 | **[The OtherWay Makariou](https://www.foody.com.cy/delivery/leykosia/the-other-way-makarioy)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/leykosia/the-other-way-makarioy) |
-| **[Loukou Bakery, Confectionary & More](https://wolt.com/en/cyp/nicosia/restaurant/loukou-bakery)** | €2.50 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/loukou-bakery) |
-| **[Utopia Espresso Bar at Piccadilly](https://wolt.com/en/cyp/nicosia/restaurant/utopia-espresso-bar-at-piccadilly)** | €2.50 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/utopia-espresso-bar-at-piccadilly) |
-| **[Baristro All Day Bar](https://wolt.com/en/cyp/nicosia/restaurant/baristro-all-day-bar)** | €2.50 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/baristro-all-day-bar) |
-| **[Just Be](https://wolt.com/en/cyp/nicosia/restaurant/just-be)** | €2.50 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/just-be) |
-| **[Cavello Cafe](https://wolt.com/en/cyp/nicosia/restaurant/cavello-cafe)** | €2.50 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/cavello-cafe) · [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/862588-cavello-coffee-bagels) |
+| **[Cavello Cafe](https://wolt.com/en/cyp/nicosia/restaurant/cavello-cafe)** | €2.50 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/cavello-cafe) |
+| **[Diodia Cafe](https://wolt.com/en/cyp/nicosia/restaurant/diodia-cafe)** | €2.50 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/diodia-cafe) |
 | **[Coffee Cow Strovolos](https://wolt.com/en/cyp/nicosia/restaurant/coffee-cow-strovolos)** | €2.50 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/coffee-cow-strovolos) · [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/15307-coffee-cow-strovolos) |
+| **[Wise Coffee - Crepes and More](https://food.bolt.eu/en/261-nicosia/p/191417-wise-coffee-crepes-and-more)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/191417-wise-coffee-crepes-and-more) |
 | **[Street Coffee](https://food.bolt.eu/en/261-nicosia/p/75062-street-coffee)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/75062-street-coffee) |
 | **[Two Chimp Coffee & Cake](https://food.bolt.eu/en/261-nicosia/p/45411-two-chimp-coffee-cake)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/45411-two-chimp-coffee-cake) |
-| **[Wise Coffee - Crepes and More](https://food.bolt.eu/en/261-nicosia/p/191417-wise-coffee-crepes-and-more)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/191417-wise-coffee-crepes-and-more) |
-| **[1957 Sports Bar & Cafe](https://food.bolt.eu/en/261-nicosia/p/42234-1957-sports-bar-cafe)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/42234-1957-sports-bar-cafe) |
+| **[Akora All Day Cafe & Lounge](https://food.bolt.eu/en/261-nicosia/p/124245-akora-all-day-cafe-lounge)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/261-nicosia/p/124245-akora-all-day-cafe-lounge) |
 | **[To Methysmeno Kaimaki](https://www.foody.com.cy/delivery/leykosia/to-methysmeno-kaimaki-2000835697)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/to-methysmeno-kaimaki-2000835697) |
 | **[Harvest Coffee](https://www.foody.com.cy/delivery/leykosia/harvest-coffee-2000829012)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/harvest-coffee-2000829012) |
 | **[The Daily Artisan Coffee](https://www.foody.com.cy/delivery/leykosia/the-daily-artisan-coffee-2000826809)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/the-daily-artisan-coffee-2000826809) |
-| **[Coffee Grand](https://www.foody.com.cy/delivery/leykosia/coffee-grand-2000793080)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-grand-2000793080) |
 | **[Bagel n Bowl](https://www.foody.com.cy/delivery/leykosia/bagel-n-bowl-2000791528)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/bagel-n-bowl-2000791528) |
+| **[Coffee Grand](https://www.foody.com.cy/delivery/leykosia/coffee-grand-2000793080)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-grand-2000793080) |
 | **[Espresso 9 Skouri](https://www.foody.com.cy/delivery/leykosia/espresso-9-skouri-2000782496)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/espresso-9-skouri-2000782496) |
 | **[Holy Bean](https://www.foody.com.cy/delivery/leykosia/holy-bean-2000778237)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/holy-bean-2000778237) |
 | **[24 Hours Kiosk Coffee Shop](https://www.foody.com.cy/delivery/leykosia/24-hours-kiosk-coffee-shop-2000777570)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/24-hours-kiosk-coffee-shop-2000777570) |
@@ -127,10 +121,10 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Coffee Tree Cup](https://www.foody.com.cy/delivery/leykosia/coffee-tree-cup)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-tree-cup) |
 | **[Caffe River](https://www.foody.com.cy/delivery/leykosia/caffe-river)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/caffe-river) |
 | **[Coffee Break Bougatsa & Kafes Athalassas](https://www.foody.com.cy/delivery/leykosia/coffee-break-bougatsa-kafes-athalassas)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-break-bougatsa-kafes-athalassas) |
-| **[Diodia Cafe](https://www.foody.com.cy/delivery/leykosia/diodia-cafe)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/diodia-cafe) |
 | **[Level Coffee Bar](https://www.foody.com.cy/delivery/leykosia/level-coffee-bar)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/leykosia/level-coffee-bar) |
 | **[Brew Story](https://www.foody.com.cy/delivery/menu/brew-story)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/menu/brew-story) |
 | **[Coffeeway](https://www.foody.com.cy/delivery/menu/coffeeway)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/menu/coffeeway) |
+| **[To Biscotto](https://wolt.com/en/cyp/nicosia/restaurant/to-biscotto)** | €2.60 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/to-biscotto) |
 | **[BreweLoo Coffee Bar](https://www.foody.com.cy/delivery/leykosia/breweloo-coffee-bar-2000814752)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/leykosia/breweloo-coffee-bar-2000814752) |
 | **[IL TOTO](https://www.foody.com.cy/delivery/menu/il-toto)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/menu/il-toto) |
 | **[Cultivos Coffee](https://www.foody.com.cy/delivery/leykosia/cultivos-coffee-2000740730)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/leykosia/cultivos-coffee-2000740730) |
@@ -142,6 +136,8 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Coffee Therapy (Old City)](https://www.foody.com.cy/delivery/leykosia/coffee-therapy-old-city-2000388585)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-therapy-old-city-2000388585) |
 | **[Arabica Coffee House](https://www.foody.com.cy/delivery/menu/arabica-coffee-house)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/menu/arabica-coffee-house) |
 | **[Lost in Caffeine](https://www.foody.com.cy/delivery/leykosia/lost-in-caffeine)** | €2.65 | [Foody](https://www.foody.com.cy/delivery/leykosia/lost-in-caffeine) |
+| **[Palmyra Cafe](https://wolt.com/en/cyp/nicosia/restaurant/palmyra-cafe-b3e5a5)** | €2.70 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/palmyra-cafe-b3e5a5) |
+| **[Tablo Board Game Cafe](https://wolt.com/en/cyp/nicosia/restaurant/tablo-board-game-cafe)** | €2.70 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/tablo-board-game-cafe) |
 | **[The Sweet Bean](https://www.foody.com.cy/delivery/leykosia/the-sweet-bean-2000840251)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/the-sweet-bean-2000840251) |
 | **[Daily Shot Cafe](https://www.foody.com.cy/delivery/leykosia/daily-shot-cafe-2000835105)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/daily-shot-cafe-2000835105) |
 | **[Espresso Nine Pera Chorio Nisou](https://www.foody.com.cy/delivery/leykosia/espresso-nine-pera-chorio-nisou-2000830891)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/espresso-nine-pera-chorio-nisou-2000830891) |
@@ -151,7 +147,6 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Coffee & Bites](https://www.foody.com.cy/delivery/leykosia/coffee-kai-bites-2000814832)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-kai-bites-2000814832) |
 | **[Daily Dose Cafe](https://www.foody.com.cy/delivery/leykosia/daily-dose-cafe-2000807349)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/daily-dose-cafe-2000807349) |
 | **[The Manifest Truck](https://www.foody.com.cy/delivery/leykosia/the-manifest-truck-2000799071)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/the-manifest-truck-2000799071) |
-| **[Palmyra Cafe](https://www.foody.com.cy/delivery/leykosia/palmyra-cafe-2000788565)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/palmyra-cafe-2000788565) |
 | **[CAF](https://www.foody.com.cy/delivery/menu/caf)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/menu/caf) |
 | **[Cunia Coffee Shop](https://www.foody.com.cy/delivery/menu/cunia-coffee-shop)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/menu/cunia-coffee-shop) |
 | **[Block Berries](https://www.foody.com.cy/delivery/leykosia/block-berries-2000738422)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/block-berries-2000738422) |
@@ -160,14 +155,12 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Red Sheep Coffee Co. Lakatamia](https://www.foody.com.cy/delivery/leykosia/red-sheep-coffee-co-lakatamia-2000721278)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/red-sheep-coffee-co-lakatamia-2000721278) |
 | **[nonna Rosa Breakfast and Coffee](https://www.foody.com.cy/delivery/leykosia/nonna-rosa-breakfast-and-coffee-2000691642)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/nonna-rosa-breakfast-and-coffee-2000691642) |
 | **[Kavana 144](https://www.foody.com.cy/delivery/leykosia/kavana-144-2000666531)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/kavana-144-2000666531) |
-| **[Tablo Board Game Cafe](https://www.foody.com.cy/delivery/leykosia/tablo-board-game-cafe-2000616465)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/tablo-board-game-cafe-2000616465) |
 | **[Cargo Coffee & Bake](https://www.foody.com.cy/delivery/menu/cargo-coffee-and-bake)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/menu/cargo-coffee-and-bake) |
 | **[Coffee Addicted](https://www.foody.com.cy/delivery/leykosia/coffee-addicted-2000576598)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-addicted-2000576598) |
 | **[Fast Utopia](https://www.foody.com.cy/delivery/leykosia/Fast-Utopia-2000567607)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/Fast-Utopia-2000567607) |
 | **[Red Sheep Coffee Co. Engomi](https://www.foody.com.cy/delivery/leykosia/red-sheep-coffee-co-engomi-2000553317)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/red-sheep-coffee-co-engomi-2000553317) |
 | **[Coffee Hub](https://www.foody.com.cy/delivery/leykosia/coffee-hub-2000528941)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-hub-2000528941) |
 | **[FLOW.HAUS CAFE](https://www.foody.com.cy/delivery/leykosia/flow-haus-cafe-2000516355)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/flow-haus-cafe-2000516355) |
-| **[Red Sheep Coffee Co.](https://www.foody.com.cy/delivery/menu/red-sheep-coffee)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/menu/red-sheep-coffee) |
 | **[Kafes Pantou](https://www.foody.com.cy/delivery/leykosia/kafes-pantou-2000460851)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/kafes-pantou-2000460851) |
 | **[Coffee Flavors Snack Bar](https://www.foody.com.cy/delivery/leykosia/coffee-flavors-snack-bar-2000447549)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-flavors-snack-bar-2000447549) |
 | **[Minuto Espresso Bar](https://www.foody.com.cy/delivery/leykosia/minuto-espresso-bar-2000408076)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/minuto-espresso-bar-2000408076) |
@@ -184,11 +177,14 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Factory Coffee House](https://www.foody.com.cy/delivery/leykosia/factory-coffee-house)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/factory-coffee-house) |
 | **[The Workshop](https://www.foody.com.cy/delivery/menu/the-workshop)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/menu/the-workshop) |
 | **[Coffee Cow Dali](https://www.foody.com.cy/delivery/leykosia/coffee-cow-dali)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-cow-dali) |
+| **[Le Gout Kaimakli](https://wolt.com/en/cyp/nicosia/restaurant/le-gout-kaimakli)** | €2.80 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/le-gout-kaimakli) |
+| **[Coffee Island Pallouriotissa](https://wolt.com/en/cyp/nicosia/restaurant/coffee-island-pallouriotissa)** | €2.80 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/coffee-island-pallouriotissa) |
+| **[Bubble Tale Ledras](https://wolt.com/en/cyp/nicosia/restaurant/bubble-tale-ledras)** | €2.80 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/bubble-tale-ledras) |
+| **[Cafe Route 66 Aglantzia](https://wolt.com/en/cyp/nicosia/restaurant/cafe-route-66-aglantzia)** | €2.80 | [Wolt](https://wolt.com/en/cyp/nicosia/restaurant/cafe-route-66-aglantzia) |
 | **[Zaki Coffee Shop](https://www.foody.com.cy/delivery/leykosia/zaki-coffee-shop-2000835939)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/zaki-coffee-shop-2000835939) |
 | **[Nebia Espresso Boutique](https://www.foody.com.cy/delivery/menu/nebia-espresso-boutique)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/nebia-espresso-boutique) |
 | **[Gravity Coffee](https://www.foody.com.cy/delivery/leykosia/gravity-coffee-2000812930)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/gravity-coffee-2000812930) |
 | **[Coffee Corner Leoforos](https://www.foody.com.cy/delivery/leykosia/coffee-corner-leoforos-2000808158)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-corner-leoforos-2000808158) |
-| **[Le Goût](https://www.foody.com.cy/delivery/menu/le-gout)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/le-gout) |
 | **[KAWA Bull's-i Coffee Deftera](https://www.foody.com.cy/delivery/leykosia/kawa-bulls-i-coffee-deftera-2000766537)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/kawa-bulls-i-coffee-deftera-2000766537) |
 | **[ATE](https://www.foody.com.cy/delivery/leykosia/ate-2000748088)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/ate-2000748088) |
 | **[Kawacom's Ipanema Espresso](https://www.foody.com.cy/delivery/menu/kawacom-ipanema-espresso)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/kawacom-ipanema-espresso) |
@@ -205,13 +201,11 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Coffee Planet](https://www.foody.com.cy/delivery/leykosia/coffee-planet-2000647598)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-planet-2000647598) |
 | **[Nook](https://www.foody.com.cy/delivery/leykosia/nook-2000612219)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/nook-2000612219) |
 | **[Topoui](https://www.foody.com.cy/delivery/leykosia/topoyi-2000564863)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/topoyi-2000564863) |
-| **[Cafe Route 66](https://www.foody.com.cy/delivery/menu/cafe-route-66)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/cafe-route-66) |
 | **[COFFEEHOUSE](https://www.foody.com.cy/delivery/menu/coffeehouse)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/coffeehouse) |
 | **[Kawacom's Viomixaniki Idaliou](https://www.foody.com.cy/delivery/leykosia/kawacoms-viomixaniki-idaliou-2000493597)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/kawacoms-viomixaniki-idaliou-2000493597) |
 | **[My Mood](https://www.foody.com.cy/delivery/leykosia/my-mood-2000473151)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/my-mood-2000473151) |
 | **[Stand Coffee](https://www.foody.com.cy/delivery/leykosia/stand-coffee-2000418363)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/stand-coffee-2000418363) |
 | **[Goppion Cafe](https://www.foody.com.cy/delivery/leykosia/goppion-cafe)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/goppion-cafe) |
-| **[Coffee Island](https://www.foody.com.cy/delivery/menu/coffee-island)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-island) |
 | **[Juiceholic](https://www.foody.com.cy/delivery/leykosia/juiceholic-2000390299)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/juiceholic-2000390299) |
 | **[Madama Residence](https://www.foody.com.cy/delivery/leykosia/madama-residence-2000312820)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/madama-residence-2000312820) |
 | **[Coffee Planet Deftera](https://www.foody.com.cy/delivery/leykosia/coffee-planet-deftera-2000311438)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/leykosia/coffee-planet-deftera-2000311438) |
@@ -236,7 +230,6 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Soul Coffee Shop](https://www.foody.com.cy/delivery/menu/soul-coffee-shop)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/menu/soul-coffee-shop) |
 | **[Nuda Coffee & More](https://www.foody.com.cy/delivery/leykosia/nuda-coffee-kai-more-2000736849)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/leykosia/nuda-coffee-kai-more-2000736849) |
 | **[Ultimate Boost](https://www.foody.com.cy/delivery/leykosia/ultimate-boost-2000708871)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/leykosia/ultimate-boost-2000708871) |
-| **[Back to Base](https://www.foody.com.cy/delivery/leykosia/back-to-base-2000692881)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/leykosia/back-to-base-2000692881) |
 | **[Koulourades Nicosia Central](https://www.foody.com.cy/delivery/leykosia/koulourades-nicosia-central-2000682355)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/leykosia/koulourades-nicosia-central-2000682355) |
 | **[Cozy Coffee](https://www.foody.com.cy/delivery/leykosia/cozy-coffee-2000662152)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/leykosia/cozy-coffee-2000662152) |
 | **[Cranky microroastery](https://www.foody.com.cy/delivery/leykosia/cranky-microroastery-2000662144)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/leykosia/cranky-microroastery-2000662144) |
@@ -252,9 +245,9 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Black Drop](https://www.foody.com.cy/delivery/leykosia/black-drop)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/leykosia/black-drop) |
 | **[Jolly Coffee Spot](https://www.foody.com.cy/delivery/leykosia/jolly-coffee-spot-2000812983)** | €2.95 | [Foody](https://www.foody.com.cy/delivery/leykosia/jolly-coffee-spot-2000812983) |
 | **[Second Cup](https://www.foody.com.cy/delivery/menu/second-cup)** | €2.95 | [Foody](https://www.foody.com.cy/delivery/menu/second-cup) |
-| **[My Cookie Dough](https://www.foody.com.cy/delivery/menu/my-cookie-dough)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/menu/my-cookie-dough) |
 | **[La Croissanterie](https://www.foody.com.cy/delivery/menu/la-croissanterie)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/menu/la-croissanterie) |
 | **[True Heart Cafe](https://www.foody.com.cy/delivery/leykosia/true-heart-cafe-2000813215)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/true-heart-cafe-2000813215) |
+| **[Back to Base](https://www.foody.com.cy/delivery/leykosia/back-to-base-2000692881)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/back-to-base-2000692881) |
 | **[Prima Volta](https://www.foody.com.cy/delivery/leykosia/prima-volta-2000604869)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/prima-volta-2000604869) |
 | **[Tria Fanaria Lemonaris](https://www.foody.com.cy/delivery/leykosia/tria-fanaria-lemonaris-2000544334)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/tria-fanaria-lemonaris-2000544334) |
 | **[Cafe Sketo](https://www.foody.com.cy/delivery/leykosia/cafe-sketo-2000536548)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/cafe-sketo-2000536548) |
@@ -273,7 +266,6 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Recanto By Second Cup](https://www.foody.com.cy/delivery/leykosia/recanto-by-second-cup)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/recanto-by-second-cup) |
 | **[Bleachers Coffee](https://www.foody.com.cy/delivery/leykosia/bleachers-coffee-2000732037)** | €3.10 | [Foody](https://www.foody.com.cy/delivery/leykosia/bleachers-coffee-2000732037) |
 | **[Seto Specialty Coffee](https://www.foody.com.cy/delivery/leykosia/seto-specialty-coffee-2000213575)** | €3.10 | [Foody](https://www.foody.com.cy/delivery/leykosia/seto-specialty-coffee-2000213575) |
-| **[BLACK BRICK](https://www.foody.com.cy/delivery/leykosia/black-brick)** | €3.10 | [Foody](https://www.foody.com.cy/delivery/leykosia/black-brick) |
 | **[Vienna Bakeries](https://www.foody.com.cy/delivery/menu/vienna-bakeries)** | €3.10 | [Foody](https://www.foody.com.cy/delivery/menu/vienna-bakeries) |
 | **[Grind Caffe](https://www.foody.com.cy/delivery/menu/grind-caffe)** | €3.10 | [Foody](https://www.foody.com.cy/delivery/menu/grind-caffe) |
 | **[Amore](https://www.foody.com.cy/delivery/leykosia/amore-2000687463)** | €3.20 | [Foody](https://www.foody.com.cy/delivery/leykosia/amore-2000687463) |
@@ -295,22 +287,22 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Keto Bakery](https://www.foody.com.cy/delivery/menu/keto-bakery)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/menu/keto-bakery) |
 | **[Grigoris](https://www.foody.com.cy/delivery/menu/grigoris)** | €3.60 | [Foody](https://www.foody.com.cy/delivery/menu/grigoris) |
 | **[Co Embassy](https://www.foody.com.cy/delivery/leykosia/co-embassy-2000684657)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/leykosia/co-embassy-2000684657) |
+| **[Coffeebrands](https://www.foody.com.cy/delivery/menu/coffeebrands)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/coffeebrands) |
 | **[Costa Coffee](https://www.foody.com.cy/delivery/menu/costa-coffee)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/costa-coffee) |
 | **[Gloria Jean's Coffees](https://www.foody.com.cy/delivery/menu/gloria-jeans-coffees)** | €3.80 | [Foody](https://www.foody.com.cy/delivery/menu/gloria-jeans-coffees) |
 | **[Starbucks](https://www.foody.com.cy/delivery/menu/starbucks)** | €3.95 | [Foody](https://www.foody.com.cy/delivery/menu/starbucks) |
 | **[Starbucks Foody Test](https://www.foody.com.cy/delivery/leykosia/starbucks-foody-test-2000720946)** | €3.95 | [Foody](https://www.foody.com.cy/delivery/leykosia/starbucks-foody-test-2000720946) |
 | **[Caffe Nero](https://www.foody.com.cy/delivery/menu/caffe-nero)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/menu/caffe-nero) |
 | **[Hibi Marketto](https://www.foody.com.cy/delivery/leykosia/hibi-marketto-2000700336)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/leykosia/hibi-marketto-2000700336) |
-| **[Coffeebrands](https://www.foody.com.cy/delivery/menu/coffeebrands)** | €4.20 | [Foody](https://www.foody.com.cy/delivery/menu/coffeebrands) |
 
-**Cheapest**: **[Mini Cafe Mini Donuts](https://www.foody.com.cy/delivery/leykosia/mini-cafe-mini-donuts)** — €1.80
+**Cheapest**: **[Mini Cafe Mini Donuts](https://food.bolt.eu/en/261-nicosia/p/75978-mini-cafe-mini-donuts)** — €1.80
 
 ### Limassol
 
 | Café | Price | Via Delivery App |
 |------|-------|--------|
 | **[ShishaPuff Café-Bar](https://www.foody.com.cy/delivery/lemesos/shishapuff-cafe-bar-2000321717)** | €2.00 | [Foody](https://www.foody.com.cy/delivery/lemesos/shishapuff-cafe-bar-2000321717) |
-| **[LOVE COFFEE](https://www.foody.com.cy/delivery/lemesos/love-coffee-2000395173)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/lemesos/love-coffee-2000395173) |
+| **[Love Coffee](https://wolt.com/en/cyp/limassol/restaurant/love-coffee)** | €2.20 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/love-coffee) · [Bolt Food](https://food.bolt.eu/en/442-limassol/p/81877-love-coffee) |
 | **[Coffeetime](https://www.foody.com.cy/delivery/lemesos/coffeetime)** | €2.20 | [Foody](https://www.foody.com.cy/delivery/lemesos/coffeetime) |
 | **[Vendi Papafilippou Ice Cream](https://www.foody.com.cy/delivery/lemesos/vendi-papafilippou-ice-cream-2000489738)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/vendi-papafilippou-ice-cream-2000489738) |
 | **[LUICCINO COFFEEHOUSE](https://www.foody.com.cy/delivery/lemesos/luiccino-coffeehouse-2000451198)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/luiccino-coffeehouse-2000451198) |
@@ -318,24 +310,23 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Vittorio](https://www.foody.com.cy/delivery/lemesos/vittorio)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/vittorio) |
 | **[Goppion Caffè - Omonoias](https://www.foody.com.cy/delivery/lemesos/goppion-caff-omonoias)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/goppion-caff-omonoias) |
 | **[Macinato Cafe](https://www.foody.com.cy/delivery/lemesos/macinato-cafe)** | €2.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/macinato-cafe) |
-| **[Cafeneio](https://wolt.com/en/cyp/limassol/restaurant/cafe-neio)** | €2.40 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/cafe-neio) |
 | **[The Doctor Espresso](https://www.foody.com.cy/delivery/lemesos/the-doctor-espresso)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/lemesos/the-doctor-espresso) |
-| **[D.C.K Coffee & More](https://www.foody.com.cy/delivery/lemesos/d-c-k-coffee-kai-more-2000299520)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/lemesos/d-c-k-coffee-kai-more-2000299520) |
 | **[Zorbas](https://www.foody.com.cy/delivery/menu/zorbas)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/menu/zorbas) |
 | **[Loco Espresso Bar](https://www.foody.com.cy/delivery/lemesos/loco-espresso-bar)** | €2.40 | [Foody](https://www.foody.com.cy/delivery/lemesos/loco-espresso-bar) |
-| **[The Cake Room](https://wolt.com/en/cyp/limassol/restaurant/the-cake-room)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/the-cake-room) |
-| **[First Coffee](https://wolt.com/en/cyp/limassol/restaurant/first-coffee)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/first-coffee) |
-| **[Coffee Taste Polemidia](https://wolt.com/en/cyp/limassol/restaurant/coffee-taste-polemidia)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/coffee-taste-polemidia) |
-| **[Cafe 4 You](https://wolt.com/en/cyp/limassol/restaurant/cafe-4-you)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/cafe-4-you) |
-| **[Gspot](https://wolt.com/en/cyp/limassol/restaurant/gspot)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/gspot) |
-| **[Coffee Moment Break](https://wolt.com/en/cyp/limassol/restaurant/coffee-moment-break)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/coffee-moment-break) |
-| **[Costadoro Coffee Linopetras](https://wolt.com/en/cyp/limassol/restaurant/ministop-linopetras)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/ministop-linopetras) |
+| **[Costadoro Coffee Linopetras](https://wolt.com/en/cyp/limassol/restaurant/ministop-linopetras)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/ministop-linopetras) · [Bolt Food](https://food.bolt.eu/en/442-limassol/p/59119-caffe-costadoro-linopetra) |
+| **[Coffee Moment Break](https://wolt.com/en/cyp/limassol/restaurant/coffee-moment-break)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/coffee-moment-break) · [Bolt Food](https://food.bolt.eu/en/442-limassol/p/34377-moment-break-kiosk) |
+| **[Caldi Coffee Zakaki](https://wolt.com/en/cyp/limassol/restaurant/caldi-zakaki)** | €2.50 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/caldi-zakaki) |
+| **[Gorilla Coffee House](https://food.bolt.eu/en/442-limassol/p/103714-gorilla-coffee-house)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/442-limassol/p/103714-gorilla-coffee-house) |
+| **[Tomazou Kiosk and Espresso Bar](https://food.bolt.eu/en/442-limassol/p/40275-tomazou-kiosk-and-espresso-bar)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/442-limassol/p/40275-tomazou-kiosk-and-espresso-bar) |
+| **[Caldi Coffee Beans Agias Phylaxeos](https://food.bolt.eu/en/442-limassol/p/172671-caldi-coffee-beans-agias-phylaxeos)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/442-limassol/p/172671-caldi-coffee-beans-agias-phylaxeos) |
+| **[Ativo Coffee & Healthy Spot](https://food.bolt.eu/en/442-limassol/p/16771-ativo-coffee-healthy-spot)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/442-limassol/p/16771-ativo-coffee-healthy-spot) |
+| **[Coffee Guru](https://food.bolt.eu/en/442-limassol/p/14866-coffee-guru)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/442-limassol/p/14866-coffee-guru) |
+| **[ANS Coffee](https://food.bolt.eu/en/442-limassol/p/88315-ans-coffee)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/442-limassol/p/88315-ans-coffee) |
+| **[Coffee Corner Katholikis](https://food.bolt.eu/en/442-limassol/p/108642-coffee-corner-katholikis)** | €2.50 | [Bolt Food](https://food.bolt.eu/en/442-limassol/p/108642-coffee-corner-katholikis) |
 | **[French Toast Factory](https://www.foody.com.cy/delivery/menu/french-toast-factory)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/menu/french-toast-factory) |
 | **[KISS COFFEE BEAN - ESPRESSO NINE](https://www.foody.com.cy/delivery/lemesos/kiss-coffee-bean-espresso-nine-2000715726)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/kiss-coffee-bean-espresso-nine-2000715726) |
 | **[M.S.Chrysanthou Cafe](https://www.foody.com.cy/delivery/lemesos/m-s-chrysanthou-cafe-2000647547)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/m-s-chrysanthou-cafe-2000647547) |
 | **[Habibi Coffee](https://www.foody.com.cy/delivery/lemesos/habibi-coffee-2000640496)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/habibi-coffee-2000640496) |
-| **[The Little Prince](https://www.foody.com.cy/delivery/menu/the-little-prince)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/menu/the-little-prince) |
-| **[Gorilla Coffee House](https://www.foody.com.cy/delivery/lemesos/gorilla-coffee-house-2000588796)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/gorilla-coffee-house-2000588796) |
 | **[PORTIOLI COFFEE HOUSE (mms](https://www.foody.com.cy/delivery/menu/portioli-coffee-house-mms)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/menu/portioli-coffee-house-mms) |
 | **[JEEPSTER Coffee & Snacks](https://www.foody.com.cy/delivery/lemesos/jeepster-coffee-kai-snacks-2000447886)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/jeepster-coffee-kai-snacks-2000447886) |
 | **[The Brew Coffee Co.](https://www.foody.com.cy/delivery/lemesos/the-brew-coffee-co-2000440537)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/the-brew-coffee-co-2000440537) |
@@ -347,10 +338,7 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Espresso 9 Pareklissia](https://www.foody.com.cy/delivery/lemesos/espresso-9)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/espresso-9) |
 | **[Gold Box Espresso Bar](https://www.foody.com.cy/delivery/lemesos/gold-box-espresso-bar)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/gold-box-espresso-bar) |
 | **[Corner Coffee Care](https://www.foody.com.cy/delivery/lemesos/corner-coffee-care)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/corner-coffee-care) |
-| **[Coffee Guru](https://www.foody.com.cy/delivery/lemesos/coffee-guru)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/coffee-guru) |
-| **[Ativo Coffee & Healthy Spot](https://www.foody.com.cy/delivery/menu/ativo-coffee-and-healthy-spot)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/menu/ativo-coffee-and-healthy-spot) |
 | **[The Coffice Hour](https://www.foody.com.cy/delivery/lemesos/the-coffice-hour)** | €2.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/the-coffice-hour) |
-| **[IL TOTO Limassol - Komvos Ag Nikolaou](https://wolt.com/en/cyp/limassol/restaurant/il-toto-limassol)** | €2.60 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/il-toto-limassol) |
 | **[Bru Coffee](https://www.foody.com.cy/delivery/lemesos/bru-coffee-2000821396)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/lemesos/bru-coffee-2000821396) |
 | **[Smartstop Cafe](https://www.foody.com.cy/delivery/lemesos/smartstop-cafe-2000745490)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/lemesos/smartstop-cafe-2000745490) |
 | **[Coffee Shop Vittorio](https://www.foody.com.cy/delivery/lemesos/coffee-shop-vittorio-2000687701)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/lemesos/coffee-shop-vittorio-2000687701) |
@@ -358,9 +346,7 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Gymania Cafe](https://www.foody.com.cy/delivery/lemesos/gymania-cafe-2000542534)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/lemesos/gymania-cafe-2000542534) |
 | **[Coffee to Go by Convenience Store](https://www.foody.com.cy/delivery/lemesos/coffee-to-go-by-convenience-store)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/lemesos/coffee-to-go-by-convenience-store) |
 | **[Caravan](https://www.foody.com.cy/delivery/lemesos/caravan)** | €2.60 | [Foody](https://www.foody.com.cy/delivery/lemesos/caravan) |
-| **[Sunfresh Bakery Agias Zonis](https://wolt.com/en/cyp/limassol/restaurant/sunfresh-bakery-agias-zonis)** | €2.65 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/sunfresh-bakery-agias-zonis) |
-| **[Caldi Coffee Beans Agias Phylaxeos](https://wolt.com/en/cyp/limassol/restaurant/caldi-cafe-agias-phylaxeos)** | €2.70 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/caldi-cafe-agias-phylaxeos) |
-| **[Koulouromageia Mesa Geitonia](https://wolt.com/en/cyp/limassol/restaurant/koulouromageia-mesa-geitonia)** | €2.70 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/koulouromageia-mesa-geitonia) |
+| **[Espresso Nine Ayia Fyla](https://food.bolt.eu/en/442-limassol/p/74722-espresso-nine-ayia-fyla)** | €2.70 | [Bolt Food](https://food.bolt.eu/en/442-limassol/p/74722-espresso-nine-ayia-fyla) |
 | **[Mocha Coffee](https://www.foody.com.cy/delivery/lemesos/mocha-coffee-2000839718)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/lemesos/mocha-coffee-2000839718) |
 | **[MOHA COFFEE SHOP](https://www.foody.com.cy/delivery/lemesos/moha-coffee-shop-2000837194)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/lemesos/moha-coffee-shop-2000837194) |
 | **[Best of The Best Coffee](https://www.foody.com.cy/delivery/lemesos/best-of-the-best-coffee-2000828363)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/lemesos/best-of-the-best-coffee-2000828363) |
@@ -383,23 +369,25 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Cups n' Bites](https://www.foody.com.cy/delivery/lemesos/cups-n-bites)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/lemesos/cups-n-bites) |
 | **[Johnny's Coffee Break](https://www.foody.com.cy/delivery/lemesos/johnnys-coffee-break)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/lemesos/johnnys-coffee-break) |
 | **[Hellenic Bakery & Coffee](https://www.foody.com.cy/delivery/lemesos/ellinikos-foyrnos-just-baked)** | €2.70 | [Foody](https://www.foody.com.cy/delivery/lemesos/ellinikos-foyrnos-just-baked) |
+| **[Second Cup Makariou](https://wolt.com/en/cyp/limassol/restaurant/second-cup-makariou)** | €2.75 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/second-cup-makariou) |
 | **[LAVA CAFE](https://www.foody.com.cy/delivery/lemesos/lava-cafe-2000662996)** | €2.75 | [Foody](https://www.foody.com.cy/delivery/lemesos/lava-cafe-2000662996) |
 | **[Simply Fresh](https://www.foody.com.cy/delivery/lemesos/simply-fresh)** | €2.75 | [Foody](https://www.foody.com.cy/delivery/lemesos/simply-fresh) |
 | **[Ermis](https://www.foody.com.cy/delivery/menu/ermis)** | €2.76 | [Foody](https://www.foody.com.cy/delivery/menu/ermis) |
+| **[Clock Café Agias Fylas](https://wolt.com/en/cyp/limassol/restaurant/clock-cafe-agias-fylas)** | €2.80 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/clock-cafe-agias-fylas) |
+| **[Drelio Coffee & More](https://wolt.com/en/cyp/limassol/restaurant/drelio-coffee-more)** | €2.80 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/drelio-coffee-more) |
+| **[Wow Appetit Agia Fyla](https://wolt.com/en/cyp/limassol/restaurant/wow-appetit-agia-fyla)** | €2.80 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/wow-appetit-agia-fyla) |
+| **[Caffe Polo Venezia](https://wolt.com/en/cyp/limassol/restaurant/caffe-polo-venezia)** | €2.80 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/caffe-polo-venezia) |
+| **[Dietsync Healthy Project Agios Athanasios](https://wolt.com/en/cyp/limassol/restaurant/dietsync-healthy-project-agios-athanasios)** | €2.80 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/dietsync-healthy-project-agios-athanasios) |
+| **[The Little Prince Coffee Shop](https://wolt.com/en/cyp/limassol/restaurant/the-little-prince-coffee-shop)** | €2.80 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/the-little-prince-coffee-shop) |
+| **[Skate Island Cafe](https://wolt.com/en/cyp/limassol/restaurant/skate-island-cafe)** | €2.80 | [Wolt](https://wolt.com/en/cyp/limassol/restaurant/skate-island-cafe) |
 | **[Don's Society Cafe](https://www.foody.com.cy/delivery/lemesos/dons-society-cafe-2000835965)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/dons-society-cafe-2000835965) |
-| **[Cafe Polo Venezia](https://www.foody.com.cy/delivery/lemesos/cafe-polo-venezia-2000801588)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/cafe-polo-venezia-2000801588) |
-| **[Drelio Coffee & More](https://www.foody.com.cy/delivery/lemesos/drelio-coffee-kai-more-2000782503)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/drelio-coffee-kai-more-2000782503) |
-| **[Dietsync Healthy Project](https://www.foody.com.cy/delivery/menu/dietsync-healthy-project)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/dietsync-healthy-project) |
 | **[Kawacom's Ipanema Espresso](https://www.foody.com.cy/delivery/menu/kawacom-ipanema-espresso)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/kawacom-ipanema-espresso) |
 | **[LunaEats](https://www.foody.com.cy/delivery/lemesos/lunaeats-2000733807)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/lunaeats-2000733807) |
-| **[Clock Cafe](https://www.foody.com.cy/delivery/menu/clock-cafe)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/clock-cafe) |
 | **[KawaMaka](https://www.foody.com.cy/delivery/lemesos/kawamaka-2000711546)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/kawamaka-2000711546) |
-| **[WOW APPETIT](https://www.foody.com.cy/delivery/menu/wow-appetit)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/wow-appetit) |
 | **[WOW APPETIT CAFFE - Petrou Kai Pavlou](https://www.foody.com.cy/delivery/lemesos/wow-appetit-caffe-petrou-kai-pavlou-2000663303)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/wow-appetit-caffe-petrou-kai-pavlou-2000663303) |
 | **[PLAM Coffee and More](https://www.foody.com.cy/delivery/lemesos/plam-coffee-and-more-2000645565)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/plam-coffee-and-more-2000645565) |
 | **[Koush Koush Coffee & Snacks](https://www.foody.com.cy/delivery/lemesos/koush-koush-coffee-kai-snacks-2000616508)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/koush-koush-coffee-kai-snacks-2000616508) |
 | **[BREW & BLOOM CAFE](https://www.foody.com.cy/delivery/lemesos/brew-kai-bloom-cafe-2000598138)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/brew-kai-bloom-cafe-2000598138) |
-| **[Coffee Island](https://www.foody.com.cy/delivery/menu/coffee-island)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-island) |
 | **[Sandwich by Kaimaki Kafeneio](https://www.foody.com.cy/delivery/lemesos/kaimaki-kafeneio-2000564888)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/kaimaki-kafeneio-2000564888) |
 | **[Bark & Brew Espresso Bar](https://www.foody.com.cy/delivery/lemesos/bark-kai-brew-espresso-bar-2000504839)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/bark-kai-brew-espresso-bar-2000504839) |
 | **[Pablo Coffee House](https://www.foody.com.cy/delivery/lemesos/pablo-coffee-house-2000426213)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/pablo-coffee-house-2000426213) |
@@ -418,7 +406,6 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Kaffeine](https://www.foody.com.cy/delivery/menu/kaffeine)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/menu/kaffeine) |
 | **[Pelerin Coffee](https://www.foody.com.cy/delivery/lemesos/pelerin-coffee-2000457888)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/lemesos/pelerin-coffee-2000457888) |
 | **[Loca Cafe & Brunch](https://www.foody.com.cy/delivery/menu/loca-cafe-brunch)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/menu/loca-cafe-brunch) |
-| **[Second Cup](https://www.foody.com.cy/delivery/menu/second-cup)** | €2.95 | [Foody](https://www.foody.com.cy/delivery/menu/second-cup) |
 | **[Ta glyka tis Xynis](https://www.foody.com.cy/delivery/lemesos/ta-glyka-tis-xynis-2000829135)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/lemesos/ta-glyka-tis-xynis-2000829135) |
 | **[La Croissanterie](https://www.foody.com.cy/delivery/menu/la-croissanterie)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/menu/la-croissanterie) |
 | **[Bean There Specialty Coffee](https://www.foody.com.cy/delivery/lemesos/bean-there-speciality-coffee-2000809344)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/lemesos/bean-there-speciality-coffee-2000809344) |
@@ -457,18 +444,20 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Napoli Coffee Bar](https://www.foody.com.cy/delivery/lemesos/napoli-coffee-bar-2000772893)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/napoli-coffee-bar-2000772893) |
 | **[Bronx Coffee Co.](https://www.foody.com.cy/delivery/lemesos/bronx-coffee-co-2000745546)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/bronx-coffee-co-2000745546) |
 | **[AM:PM Coffee & Lounge Bar](https://www.foody.com.cy/delivery/lemesos/am-pm-coffee-kai-lounge-bar-2000684636)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/am-pm-coffee-kai-lounge-bar-2000684636) |
+| **[Bro's Cafe - Bar](https://www.foody.com.cy/delivery/lemesos/bros-cafe-bar-2000681080)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/bros-cafe-bar-2000681080) |
 | **[Grab](https://www.foody.com.cy/delivery/menu/grab)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/menu/grab) |
 | **[Tasters](https://www.foody.com.cy/delivery/lemesos/tasters)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/tasters) |
 | **[PEPCOFF](https://www.foody.com.cy/delivery/lemesos/coffee-capital)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/lemesos/coffee-capital) |
 | **[Marco Moretti](https://www.foody.com.cy/delivery/menu/marco-moretti)** | €3.40 | [Foody](https://www.foody.com.cy/delivery/menu/marco-moretti) |
 | **[Steam & Brew Coffee Corner](https://www.foody.com.cy/delivery/lemesos/steam-kai-brew-coffee-corner-2000806750)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/steam-kai-brew-coffee-corner-2000806750) |
 | **[Keto Bakery](https://www.foody.com.cy/delivery/menu/keto-bakery)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/menu/keto-bakery) |
-| **[Coffee Lab](https://www.foody.com.cy/delivery/menu/coffee-lab)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-lab) |
 | **[Brunchalo](https://www.foody.com.cy/delivery/lemesos/brunchalo-2000449873)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/brunchalo-2000449873) |
 | **[Alice Coffee & Desserts](https://www.foody.com.cy/delivery/lemesos/alice-coffee-kai-desserts-2000322633)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/alice-coffee-kai-desserts-2000322633) |
 | **[Cafe Terra](https://www.foody.com.cy/delivery/lemesos/cafe-terra-2000276984)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/cafe-terra-2000276984) |
 | **[Grigoris](https://www.foody.com.cy/delivery/menu/grigoris)** | €3.60 | [Foody](https://www.foody.com.cy/delivery/menu/grigoris) |
+| **[Coffeebrands](https://www.foody.com.cy/delivery/menu/coffeebrands)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/coffeebrands) |
 | **[Costa Coffee](https://www.foody.com.cy/delivery/menu/costa-coffee)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/costa-coffee) |
+| **[Coffee Lab](https://www.foody.com.cy/delivery/menu/coffee-lab)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-lab) |
 | **[Food Factory](https://www.foody.com.cy/delivery/lemesos/food-factory)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/lemesos/food-factory) |
 | **[Alegria Espresso & Snack Bar](https://www.foody.com.cy/delivery/lemesos/alegria-espresso-snack-bar)** | €3.80 | [Foody](https://www.foody.com.cy/delivery/lemesos/alegria-espresso-snack-bar) |
 | **[Gloria Jean's Coffees](https://www.foody.com.cy/delivery/menu/gloria-jeans-coffees)** | €3.80 | [Foody](https://www.foody.com.cy/delivery/menu/gloria-jeans-coffees) |
@@ -479,7 +468,6 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Ergon Deli Apollon](https://www.foody.com.cy/delivery/lemesos/ergon-deli-apollon)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/lemesos/ergon-deli-apollon) |
 | **[Caffe Nero](https://www.foody.com.cy/delivery/menu/caffe-nero)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/menu/caffe-nero) |
 | **[Seven Cup Coffee House](https://www.foody.com.cy/delivery/lemesos/seven-cup-coffee-house)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/lemesos/seven-cup-coffee-house) |
-| **[Coffeebrands](https://www.foody.com.cy/delivery/menu/coffeebrands)** | €4.20 | [Foody](https://www.foody.com.cy/delivery/menu/coffeebrands) |
 | **[Café Calma Limassol](https://www.foody.com.cy/delivery/lemesos/caf-calma-limassol)** | €4.20 | [Foody](https://www.foody.com.cy/delivery/lemesos/caf-calma-limassol) |
 | **[MilkBar](https://www.foody.com.cy/delivery/lemesos/milkbar)** | €4.50 | [Foody](https://www.foody.com.cy/delivery/lemesos/milkbar) |
 
@@ -581,14 +569,14 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Albatros Cafe](https://www.foody.com.cy/delivery/larnaka/albatros-cafe-2000789036)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/larnaka/albatros-cafe-2000789036) |
 | **[To Aithrion](https://www.foody.com.cy/delivery/menu/to-aithrion)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/menu/to-aithrion) |
 | **[The Milkshake Man CY](https://www.foody.com.cy/delivery/larnaka/the-milkshake-man-cy-2000325192)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/larnaka/the-milkshake-man-cy-2000325192) |
-| **[Coffee Lab](https://www.foody.com.cy/delivery/menu/coffee-lab)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-lab) |
 | **[Grigoris](https://www.foody.com.cy/delivery/menu/grigoris)** | €3.60 | [Foody](https://www.foody.com.cy/delivery/menu/grigoris) |
 | **[Costa Coffee Metropolis Mall](https://www.foody.com.cy/delivery/larnaka/costa-coffee-metropolis-mall)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/larnaka/costa-coffee-metropolis-mall) |
+| **[Coffee Lab](https://www.foody.com.cy/delivery/menu/coffee-lab)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-lab) |
+| **[Coffeebrands](https://www.foody.com.cy/delivery/menu/coffeebrands)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/coffeebrands) |
 | **[Gloria Jean's Coffees](https://www.foody.com.cy/delivery/menu/gloria-jeans-coffees)** | €3.80 | [Foody](https://www.foody.com.cy/delivery/menu/gloria-jeans-coffees) |
 | **[Starbucks](https://www.foody.com.cy/delivery/menu/starbucks)** | €3.95 | [Foody](https://www.foody.com.cy/delivery/menu/starbucks) |
 | **[Caffe Nero](https://www.foody.com.cy/delivery/menu/caffe-nero)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/menu/caffe-nero) |
 | **[Biora Organic Café](https://www.foody.com.cy/delivery/larnaka/biora-organic-cafe-2000840016)** | €4.20 | [Foody](https://www.foody.com.cy/delivery/larnaka/biora-organic-cafe-2000840016) |
-| **[Coffeebrands](https://www.foody.com.cy/delivery/menu/coffeebrands)** | €4.20 | [Foody](https://www.foody.com.cy/delivery/menu/coffeebrands) |
 
 **Cheapest**: **[Agios Dimitrios Coffee Shop](https://www.foody.com.cy/delivery/larnaka/agios-dimitrios-coffee-shop-2000709150)** — €2.00
 
@@ -637,7 +625,6 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[El Panda Cafe](https://www.foody.com.cy/delivery/pafos/el-panda-cafe-2000769987)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/pafos/el-panda-cafe-2000769987) |
 | **[Decent Cafe](https://www.foody.com.cy/delivery/pafos/decent-cafe-2000689213)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/pafos/decent-cafe-2000689213) |
 | **[Zio Coffee And More](https://www.foody.com.cy/delivery/pafos/zio-coffee-and-more-2000684427)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/pafos/zio-coffee-and-more-2000684427) |
-| **[KAMÁRA NØØK](https://www.foody.com.cy/delivery/pafos/kamara-nook-2000650355)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/pafos/kamara-nook-2000650355) |
 | **[The Pancake Lab](https://www.foody.com.cy/delivery/pafos/the-pancake-lab-2000647771)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/pafos/the-pancake-lab-2000647771) |
 | **[OKNO Cafe](https://www.foody.com.cy/delivery/pafos/okno-cafe-2000511231)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/pafos/okno-cafe-2000511231) |
 | **[Cafe Me](https://www.foody.com.cy/delivery/menu/cafe-me)** | €2.80 | [Foody](https://www.foody.com.cy/delivery/menu/cafe-me) |
@@ -650,8 +637,8 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[ELEPHANT](https://www.foody.com.cy/delivery/pafos/elephant-2000562619)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/pafos/elephant-2000562619) |
 | **[Mikel Coffee Company](https://www.foody.com.cy/delivery/menu/mikel-coffee-company)** | €2.90 | [Foody](https://www.foody.com.cy/delivery/menu/mikel-coffee-company) |
 | **[Second Cup](https://www.foody.com.cy/delivery/menu/second-cup)** | €2.95 | [Foody](https://www.foody.com.cy/delivery/menu/second-cup) |
-| **[blend.](https://www.foody.com.cy/delivery/pafos/blend-2000811872)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/pafos/blend-2000811872) |
 | **[done. speciality coffee](https://www.foody.com.cy/delivery/pafos/done-speciality-coffee-2000810107)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/pafos/done-speciality-coffee-2000810107) |
+| **[blend.](https://www.foody.com.cy/delivery/pafos/blend-2000811872)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/pafos/blend-2000811872) |
 | **[Localito Specialty Coffee](https://www.foody.com.cy/delivery/menu/localito-specialty-coffee)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/menu/localito-specialty-coffee) |
 | **[Nama Specialty](https://www.foody.com.cy/delivery/pafos/nama-specialty-2000743367)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/pafos/nama-specialty-2000743367) |
 | **[CAFÉ AMBROSIA](https://www.foody.com.cy/delivery/pafos/cafe-ambrosia-2000704488)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/pafos/cafe-ambrosia-2000704488) |
@@ -664,6 +651,7 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[VK Cafe Paphos](https://www.foody.com.cy/delivery/pafos/vk-cafe-paphos)** | €3.00 | [Foody](https://www.foody.com.cy/delivery/pafos/vk-cafe-paphos) |
 | **[Porto Bello Espresso Bar](https://www.foody.com.cy/delivery/pafos/porto-bello-espresso-bar-2000738469)** | €3.20 | [Foody](https://www.foody.com.cy/delivery/pafos/porto-bello-espresso-bar-2000738469) |
 | **[A Modo Mio Caffè Gourmet](https://www.foody.com.cy/delivery/pafos/a-modo-mio-caffe-gourmet-2000734173)** | €3.20 | [Foody](https://www.foody.com.cy/delivery/pafos/a-modo-mio-caffe-gourmet-2000734173) |
+| **[KAMÁRA NØØK](https://www.foody.com.cy/delivery/pafos/kamara-nook-2000650355)** | €3.20 | [Foody](https://www.foody.com.cy/delivery/pafos/kamara-nook-2000650355) |
 | **[La Colazione Bakehouse](https://www.foody.com.cy/delivery/pafos/la-colazione-bakehouse-2000513591)** | €3.20 | [Foody](https://www.foody.com.cy/delivery/pafos/la-colazione-bakehouse-2000513591) |
 | **[RPM Specialty Coffee](https://www.foody.com.cy/delivery/pafos/rpm-specialty-coffee-2000800805)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/pafos/rpm-specialty-coffee-2000800805) |
 | **[A Kxoffee Project X foodhaus](https://www.foody.com.cy/delivery/menu/a-kxoffee-project-x-foodhaus)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/menu/a-kxoffee-project-x-foodhaus) |
@@ -673,12 +661,12 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Stephanie Rose Cafe Confectionery](https://www.foody.com.cy/delivery/pafos/stephanie-rose-cafe-confectionery-2000526806)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/pafos/stephanie-rose-cafe-confectionery-2000526806) |
 | **[Bon Vivant Brunch & Cakes](https://www.foody.com.cy/delivery/pafos/bon-vivant-brunch-kai-cakes-2000394295)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/pafos/bon-vivant-brunch-kai-cakes-2000394295) |
 | **[Grigoris](https://www.foody.com.cy/delivery/menu/grigoris)** | €3.60 | [Foody](https://www.foody.com.cy/delivery/menu/grigoris) |
+| **[Coffeebrands](https://www.foody.com.cy/delivery/menu/coffeebrands)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/coffeebrands) |
 | **[Costa Coffee Kings Avenue Mall](https://www.foody.com.cy/delivery/pafos/costa-coffee-kings-avenue-mall-2000564892)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/pafos/costa-coffee-kings-avenue-mall-2000564892) |
 | **[Deloubak Bar n' Bites](https://www.foody.com.cy/delivery/pafos/deloubak-bar-n-bites)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/pafos/deloubak-bar-n-bites) |
 | **[Starbucks](https://www.foody.com.cy/delivery/menu/starbucks)** | €3.95 | [Foody](https://www.foody.com.cy/delivery/menu/starbucks) |
 | **[ANERADA Cafe-Bar](https://www.foody.com.cy/delivery/pafos/anerada-cafe-bar-2000786382)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/pafos/anerada-cafe-bar-2000786382) |
 | **[Caffe Nero](https://www.foody.com.cy/delivery/menu/caffe-nero)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/menu/caffe-nero) |
-| **[Coffeebrands](https://www.foody.com.cy/delivery/menu/coffeebrands)** | €4.20 | [Foody](https://www.foody.com.cy/delivery/menu/coffeebrands) |
 
 **Cheapest**: **[Colombianos Coffee](https://www.foody.com.cy/delivery/pafos/colombianos-coffee-2000707387)** — €2.00
 
@@ -739,9 +727,9 @@ We track Freddo Espresso prices at cafés across all of Cyprus — Nicosia, Lima
 | **[Epodi](https://www.foody.com.cy/delivery/ammochostos/epodi-2000573782)** | €3.30 | [Foody](https://www.foody.com.cy/delivery/ammochostos/epodi-2000573782) |
 | **[SALTIES CAFE](https://www.foody.com.cy/delivery/ammochostos/salties-cafe-2000607843)** | €3.40 | [Foody](https://www.foody.com.cy/delivery/ammochostos/salties-cafe-2000607843) |
 | **[Mezzo Coffee](https://www.foody.com.cy/delivery/paralimni/mezzo-coffee)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/paralimni/mezzo-coffee) |
-| **[Coffee Lab](https://www.foody.com.cy/delivery/menu/coffee-lab)** | €3.50 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-lab) |
 | **[Costa Coffee](https://www.foody.com.cy/delivery/menu/costa-coffee)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/costa-coffee) |
 | **[Amarilino Coffee N' More](https://www.foody.com.cy/delivery/paralimni/amarilino-coffee-n-more)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/paralimni/amarilino-coffee-n-more) |
+| **[Coffee Lab](https://www.foody.com.cy/delivery/menu/coffee-lab)** | €3.70 | [Foody](https://www.foody.com.cy/delivery/menu/coffee-lab) |
 | **[Gloria Jean's Coffees](https://www.foody.com.cy/delivery/menu/gloria-jeans-coffees)** | €3.80 | [Foody](https://www.foody.com.cy/delivery/menu/gloria-jeans-coffees) |
 | **[Starbucks](https://www.foody.com.cy/delivery/menu/starbucks)** | €3.95 | [Foody](https://www.foody.com.cy/delivery/menu/starbucks) |
 | **[Caffe Nero](https://www.foody.com.cy/delivery/menu/caffe-nero)** | €4.00 | [Foody](https://www.foody.com.cy/delivery/menu/caffe-nero) |
