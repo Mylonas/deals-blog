@@ -16,7 +16,7 @@ pinned: false
 
 | Προϊόν | Φθηνότερη Τιμή | Μάρκα |
 |---------|---------|--------|
-| Φρέσκο Γάλα 1L | **[€1.56](https://www.e-kalathi.gov.cy/product-information/27)** | Charalambides |
+| Φρέσκο Γάλα 1L | **[€1.37](https://www.e-kalathi.gov.cy/product-information/34)** | Charalambides |
 | Αβγά | **[€3.89](https://www.e-kalathi.gov.cy/product-information/413)** | Nikiforou |
 | Χαλλούμι 200g | **[€1.79](https://www.e-kalathi.gov.cy/product-information/254)** | Charalambides Christis |
 | Σπαγγέτι 500g | **[€0.89](https://www.e-kalathi.gov.cy/product-information/1069)** | Mitsides |
