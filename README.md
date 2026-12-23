@@ -2,7 +2,7 @@
 
 > **Live at [mouxti.com](https://mouxti.com)**
 
-Consumer deals blog for Cyprus — live-tracked prices for fuel, coffee, supermarkets, and more. Trilingual (EN / EL / RU), updated hourly via GitHub Actions.
+Consumer deals blog for Cyprus — live-tracked prices for fuel, coffee, supermarkets, and more. Trilingual (EN / EL / RU), refreshed on a schedule via GitHub Actions (fuel prices are refreshed by hand).
 
 ---
 
@@ -18,13 +18,13 @@ Consumer deals blog for Cyprus — live-tracked prices for fuel, coffee, superma
 | **Trends dashboard** | Internal page at `/trends` — Cyprus news, Wikipedia, YouTube & Reddit trending topics; post ideas via Claude API |
 | **Dark mode** | Sun/moon toggle in header; `localStorage` persistence; respects `prefers-color-scheme`; no flash on load |
 | **Trilingual** | Every post exists in English (`/`), Greek (`/el/`), and Russian (`/ru/`) with full i18n in interactive components |
-| **Hourly cron + watchdog** | GitHub Actions updates all live data every hour; watchdog re-triggers stale workflows and opens Issues on persistent failures |
+| **Scheduled updates + watchdog** | GitHub Actions refreshes live data on per-source schedules (see the workflow table); watchdog re-triggers stale workflows and `stale-alert` opens an Issue on persistent failures |
 
 ---
 
 ## Tech Stack
 
-- **Framework**: [Next.js 15](https://nextjs.org/) — static export (`output: "export"`)
+- **Framework**: [Next.js 16](https://nextjs.org/) — static export (`output: "export"`)
 - **Styling**: [Tailwind CSS](https://tailwindcss.com/) + `@tailwindcss/typography`
 - **Hosting**: [Cloudflare Pages](https://pages.cloudflare.com/)
 - **CI/CD**: GitHub Actions
@@ -42,9 +42,9 @@ deals-blog/
 │   ├── el/          # Greek markdown posts
 │   └── ru/          # Russian markdown posts
 ├── scripts/
-│   ├── update-fuel-prices.mjs          # Scrapes Cyprus gov petroleum portal (hourly)
-│   ├── update-supermarket-prices.mjs   # Fetches e-kalathi.gov.cy prices (hourly)
-│   ├── update-coffee-prices.mjs        # Regenerates coffee post from JSON (hourly)
+│   ├── update-fuel-prices.mjs          # Scrapes Cyprus gov petroleum portal (manual)
+│   ├── update-supermarket-prices.mjs   # Fetches e-kalathi.gov.cy prices (every 6h)
+│   ├── update-coffee-prices.mjs        # Regenerates coffee post from JSON (every 6h)
 │   └── fetch-trending-topics.mjs       # Scrapes Cyprus news RSS feeds (every 3h)
 ├── src/
 │   ├── app/
@@ -69,8 +69,8 @@ deals-blog/
 │   │   ├── FuelChart.tsx               # Price history line chart (Recharts, 7d/30d/90d/1y, i18n)
 │   │   └── SupermarketTable.tsx        # Sortable price table (client component)
 │   ├── data/
-│   │   ├── supermarket-prices.json     # Live supermarket data (updated hourly)
-│   │   ├── fuel-prices.json            # Live fuel station data — top 100 per fuel type (updated hourly)
+│   │   ├── supermarket-prices.json     # Live supermarket data (updated every 6h)
+│   │   ├── fuel-prices.json            # Live fuel station data — top 100 per fuel type (refreshed by hand)
 │   │   ├── fuel-price-history.json     # Rolling 1-year price history — cheapest price per fuel type per change
 │   │   ├── coffee-prices.json          # Manually curated coffee prices
 │   │   └── trending-topics.json        # Latest Cyprus trend data (updated every 3h)
@@ -78,10 +78,10 @@ deals-blog/
 │       └── posts.ts                    # getAllPosts(), getPost() helpers
 └── .github/workflows/
     ├── deploy.yml                      # Build & deploy to Cloudflare Pages on push to master
-    ├── update-fuel-prices.yml          # Cron: every hour
+    ├── update-fuel-prices.yml          # Manual dispatch only
     ├── update-brent.yml                # Cron: daily 06:20 UTC - Brent crude (own file src/data/brent.json, own date on the fuel page)
-    ├── update-supermarket-prices.yml   # Cron: every hour
-    ├── update-coffee-prices.yml        # Cron: every hour
+    ├── update-supermarket-prices.yml   # Cron: every 6 hours
+    ├── update-coffee-prices.yml        # Cron: every 6 hours
     ├── fetch-trending-topics.yml       # Cron: every 3 hours
     └── watchdog.yml                    # Cron: every 2h — re-triggers stale workflows, opens Issues
 ```
@@ -92,9 +92,9 @@ deals-blog/
 
 | Slug | Category | Live? |
 |------|----------|-------|
-| `cheapest-petrol-stations-cyprus` | Fuel | ✅ Hourly (gov portal) |
-| `supermarket-price-watch` | Food & Drink | ✅ Hourly (e-kalathi) |
-| `cheapest-coffee-nicosia` | Food & Drink | ✅ Hourly |
+| `cheapest-petrol-stations-cyprus` | Fuel | ✅ Manual refresh (gov portal) |
+| `supermarket-price-watch` | Food & Drink | ✅ Every 6h (e-kalathi) |
+| `cheapest-coffee-nicosia` | Food & Drink | ✅ Every 6h |
 | `cheapest-cars-cyprus` | Vehicles | ⚠️ Manual (Bazaraki — `npm run cars:local`) |
 | `cheapest-cinema-tickets-cyprus` | Entertainment | — |
 | `cheapest-gym-memberships-nicosia-limassol` | Entertainment | — |
@@ -190,16 +190,18 @@ than fails.
 | Workflow | Trigger | What it does |
 |----------|---------|--------------|
 | `deploy.yml` | Push to `master` | `npm run build` → Cloudflare Pages |
-| `update-fuel-prices.yml` | Every hour | Scrapes gov portal for 95/98/diesel, commits updated posts + JSON |
-| `update-supermarket-prices.yml` | Every hour | Fetches e-kalathi API, commits updated JSON + posts |
-| `update-coffee-prices.yml` | Every hour | Refreshes `updatedAt` timestamp, commits updated posts |
-| `update-coffee-prices-{wolt,bolt,foody}.yml` | Every 2 days, staggered | One workflow per delivery platform, each scraping café Freddo Espresso prices into its own `coffee-prices-<vendor>.json`; the hourly job above merges them. Staggered (Wolt 06:00, Bolt 09:00, Foody separately) with a shared concurrency group so two scans never hit the same vendor at once |
-| `update-souvlaki-prices{,-bolt,-foody}.yml` | Every 2 days, staggered | The same pattern for souvlaki prices, offset half an hour from the coffee scans (Wolt 06:30, Bolt 09:30) |
+| `update-fuel-prices.yml` | Manual dispatch only | The government portal is CAPTCHA-gated; refresh with `npm run fuel:refresh` |
+| `update-supermarket-prices.yml` | Every 6 hours | Fetches e-kalathi API, commits updated JSON + posts |
+| `update-coffee-prices.yml` | Every 6 hours | Refreshes `updatedAt` timestamp, commits updated posts |
+| `update-coffee-prices-{wolt,bolt,foody}.yml` | Every 2 days, staggered | One workflow per delivery platform, each scraping café Freddo Espresso prices into its own `coffee-prices-<vendor>.json`; the 6-hourly job above merges them. Staggered (Bolt 09:00, Foody 12:00, Wolt 14:00 UTC) with a shared concurrency group so two scans never hit the same vendor at once |
+| `update-souvlaki-prices{,-bolt,-foody}.yml` | Every 2 days, staggered | The same pattern for souvlaki prices, offset half an hour from the coffee scans (Bolt 09:30, Foody 11:00, Wolt 16:30 UTC) |
 | `update-bazaraki-cars.yml` | Manual dispatch only | Cannot run on the runners — see Bazaraki access below. Refresh with `npm run cars:local` |
 | `update-price-history-sharded.yml` | Daily 05:30 UTC | 10 parallel shards refresh the e-kalathi price history, then a merge job recomputes deals + all-time lows and commits both. Warns (does not fail) if the cache ends up under 50% fresh. Dispatch takes a **force** input — see below |
 | `update-supermarket-deals.yml` | Manual dispatch only | Same script as the merge job above. Collapsed into it so deals are computed *after* the history they depend on; kept for manual rebuilds |
 | `fetch-trending-topics.yml` | Every 3 hours | Scrapes Cyprus RSS + YouTube + Reddit + Wikipedia, commits JSON |
-| `update-public-jobs.yml` | Daily 05:10 UTC | Scrapes 62 public-sector employers, reads closing dates out of the PDF notices, commits the data + PDF cache and triggers a redeploy |
+| `update-public-jobs.yml` | Paused (manual dispatch) | Scrapes 62 public-sector employers, reads closing dates out of the PDF notices, commits the data + PDF cache and triggers a redeploy |
+| `update-brent.yml` | Daily 06:20 UTC | Refreshes Brent crude (`src/data/brent.json`) |
+| `update-jobs-dev.yml` | Daily 04:20 UTC | Refreshes the jobs dev page |
 | `watchdog.yml` | Every 2 hours | Checks freshness of all 12 monitored data files and silently re-triggers anything stale. Never notifies |
 | `stale-alert.yml` | Daily 08:00 UTC | **The only workflow that emails you.** Opens/updates one GitHub Issue when a data file is more than 7 days old. Silent otherwise |
 
@@ -379,4 +381,4 @@ Shows trending Cyprus news headlines categorised by deal type (fuel, food, trave
 
 ---
 
-*Built with Next.js 15 · Deployed on Cloudflare Pages · Data from Cyprus government sources*
+*Built with Next.js 16 · Deployed on Cloudflare Pages · Data from Cyprus government sources*
