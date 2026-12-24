@@ -5,7 +5,6 @@
 //   npm run jobs -- --json    # same run, JSON diff on stdout
 //   npm run jobs -- --only psc,dimos-lemesou
 
-import { createHash } from 'node:crypto';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,6 +16,7 @@ import { deadlineFromPage } from './lib/page.mjs';
 import { isPastDeadline, nicosiaNow } from './lib/time.mjs';
 import { applyReviews } from './lib/review.mjs';
 import { pickCarried } from './lib/carry.mjs';
+import { jobId } from './lib/section.mjs';
 import { buildOrgs } from './build-orgs.mjs';
 import { addScaleData } from './lib/scale.mjs';
 import * as psc from './adapters/psc.mjs';
@@ -141,8 +141,6 @@ function arg(name) {
   return i === -1 ? null : process.argv[i + 1];
 }
 
-const jobId = (sourceId, url) => createHash('sha1').update(`${sourceId}|${url}`).digest('hex').slice(0, 12);
-
 async function readJson(file, fallback) {
   try {
     return JSON.parse(await readFile(file, 'utf8'));
@@ -193,7 +191,7 @@ async function scrapeSource(source) {
   // the title and employer, so it has to run on the merged row.
   const jobs = raw.map((job) => {
     const row = {
-      id: jobId(source.id, job.url),
+      id: jobId(source.id, job.url, job.title),
       sourceId: source.id,
       employer: source.name,
       sector: source.sector,

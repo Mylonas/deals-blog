@@ -100,11 +100,15 @@ export function parseScale(title: string): string | null {
   return sorted.length === 1 ? `A${sorted[0]}` : `A${sorted[0]}–A${sorted[sorted.length - 1]}`;
 }
 
-export function classifyExam(job: Pick<Job, "sector" | "title">): ExamStatus {
+export function classifyExam(job: Pick<Job, "sector" | "title" | "scale">): ExamStatus {
   if (job.sector !== "civil-service") return "none";
   const title = job.title.toUpperCase();
   if (SENIOR_RE.test(title)) return "none";
-  const scales = [...title.matchAll(SCALE_RE)].map((m) => Number(m[1])).filter((n) => n >= 1 && n <= 16);
+  // Titles often omit the scale; fall back to the one read from the notice.
+  // Euro amounts in job.scale do not match and stay "unknown".
+  const read = (text: string) => [...text.matchAll(SCALE_RE)].map((m) => Number(m[1])).filter((n) => n >= 1 && n <= 16);
+  const inTitle = read(title);
+  const scales = inTitle.length ? inTitle : read(job.scale ?? "");
   if (scales.length === 0) return "unknown";
   return Math.min(...scales) <= 8 ? "required" : "unknown";
 }
@@ -194,6 +198,9 @@ const DISTRICTS: Record<string, Record<Lang, string>> = {
 
 const PAGE_SIZE = 40;
 
+/** Lowercase, no accents, one sigma: «ΘΕΣΗ» must find «Θέση». */
+const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/ς/g, "σ");
+
 function daysUntil(date: string, today: string) {
   return Math.round((Date.parse(date) - Date.parse(today)) / 86_400_000);
 }
@@ -244,7 +251,7 @@ export default function JobsTable({ data: rawData, orgs, lang }: { data: JobsDat
   );
 
   const filtered = useMemo(() => {
-    const needle = q.trim().toLowerCase();
+    const needle = fold(q.trim());
     const rows = data.jobs.filter((job) => {
       if (sector && job.sector !== sector) return false;
       // Island-wide employers stay visible under every district: an ΕΔΥ
@@ -256,7 +263,7 @@ export default function JobsTable({ data: rawData, orgs, lang }: { data: JobsDat
       // is not shown anywhere on the map, so this is the only way to reach it.
       if (place === PANCYPRUS_PLACE && (job.locations ?? []).length > 0) return false;
       if (place !== null && place !== PANCYPRUS_PLACE && !(job.locations ?? []).some((l) => l.name === place)) return false;
-      if (needle && !`${job.title} ${job.employer}`.toLowerCase().includes(needle)) return false;
+      if (needle && !fold(`${job.title} ${job.employer}`).includes(needle)) return false;
       return true;
     });
 
@@ -276,12 +283,12 @@ export default function JobsTable({ data: rawData, orgs, lang }: { data: JobsDat
   // Recently published posts whose closing date could not be read. Same search
   // and dropdown filters as the list above, but never counted as open positions.
   const notStated = useMemo(() => {
-    const needle = q.trim().toLowerCase();
+    const needle = fold(q.trim());
     return (rawData.notStated ?? []).filter((job) => {
       if (sector && job.sector !== sector) return false;
       if (district && job.district !== district && job.district !== "pancyprus") return false;
       if (employer && job.employer !== employer) return false;
-      if (needle && !`${job.title} ${job.employer}`.toLowerCase().includes(needle)) return false;
+      if (needle && !fold(`${job.title} ${job.employer}`).includes(needle)) return false;
       return true;
     });
   }, [rawData.notStated, q, sector, district, employer]);

@@ -1,13 +1,18 @@
 import ToolPage from "@/components/ToolPage";
 import JobsTable, { type JobsData, type OrgsData } from "@/components/JobsTable";
 import data from "@/data/public-jobs.json";
+import { pageMeta } from "@/lib/seo";
 import orgs from "@/data/public-jobs-orgs.json";
 
 export const metadata = {
+  ...pageMeta({
+    lang: "en",
+    path: "jobs",
+    title: "Cyprus Public Sector Jobs — Live Vacancies | Mouxti",
+    description:
+      "Every open public-sector vacancy in Cyprus in one place: the civil service (ΕΔΥ), semi-government organisations, the public universities and research institutes, the five district organisations and all 20 municipalities — filterable by district.",
+  }),
   robots: { index: false, follow: false },
-  title: "Cyprus Public Sector Jobs — Live Vacancies",
-  description:
-    "Every open public-sector vacancy in Cyprus in one place: the civil service (ΕΔΥ), semi-government organisations, the public universities and research institutes, the five district organisations and all 20 municipalities — filterable by district.",
 };
 
 export default function PublicJobsEN() {

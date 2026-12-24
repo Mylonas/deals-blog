@@ -12,6 +12,12 @@ const DATASET_NOTE: Record<Lang, string> = {
   ru: "Цены регулярно собираются из открытых источников и приложений доставки и бесплатно публикуются Mouxti.",
 };
 
+const JOBS_DATASET_NOTE: Record<Lang, string> = {
+  en: "Vacancies and closing dates are collected regularly from official public-sector sources and published free by Mouxti.",
+  el: "Οι κενές θέσεις και οι προθεσμίες συλλέγονται τακτικά από επίσημες πηγές του δημόσιου τομέα και δημοσιεύονται δωρεάν από το Mouxti.",
+  ru: "Вакансии и сроки подачи регулярно собираются из официальных источников госсектора и бесплатно публикуются Mouxti.",
+};
+
 type Source = { label: string; href?: string };
 
 // One template for the five trackers in all three languages:
@@ -58,7 +64,7 @@ export default function ToolPage({
       "@type": "Dataset",
       name: title,
       // Google needs 50+ characters here; the one-line summary alone can be shorter.
-      description: `${s.toolSummary[tool]} ${DATASET_NOTE[lang]}`,
+      description: `${s.toolSummary[tool]} ${(tool === "jobs" ? JOBS_DATASET_NOTE : DATASET_NOTE)[lang]}`,
       url: pageUrl,
       inLanguage: lang,
       spatialCoverage: "Cyprus",

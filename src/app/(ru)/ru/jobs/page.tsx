@@ -1,13 +1,18 @@
 import ToolPage from "@/components/ToolPage";
 import JobsTable, { type JobsData, type OrgsData } from "@/components/JobsTable";
 import data from "@/data/public-jobs.json";
+import { pageMeta } from "@/lib/seo";
 import orgs from "@/data/public-jobs-orgs.json";
 
 export const metadata = {
+  ...pageMeta({
+    lang: "ru",
+    path: "jobs",
+    title: "Вакансии госсектора Кипра — актуальный список | Mouxti",
+    description:
+      "Все открытые вакансии государственного сектора Кипра в одном месте: госслужба (ΕΔΥ), полугосударственные организации, государственные университеты и научные центры, пять районных организаций самоуправления и все 20 муниципалитетов — с фильтром по району.",
+  }),
   robots: { index: false, follow: false },
-  title: "Вакансии госсектора Кипра — актуальный список",
-  description:
-    "Все открытые вакансии государственного сектора Кипра в одном месте: госслужба (ΕΔΥ), полугосударственные организации, государственные университеты и научные центры, пять районных организаций самоуправления и все 20 муниципалитетов — с фильтром по району.",
 };
 
 export default function PublicJobsRu() {

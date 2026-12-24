@@ -8,6 +8,7 @@
 
 import { get } from './util.mjs';
 import { scaleFromText, enrichFromPdf, loadCache, saveCache } from './pdf.mjs';
+import { sectionFor } from './section.mjs';
 
 const CACHE_VERSION = 3;
 const RETRY_AFTER_DAYS = 14;
@@ -21,7 +22,7 @@ function isStale(entry) {
 async function scaleFromPage(url, timeout) {
   const store = await loadCache();
   const key = `scale:${url}`;
-  const hit = store[key];
+  const hit = url.includes('#') ? null : store[key];
   if (hit?.version === CACHE_VERSION) {
     if (hit.scale) return hit.scale;
     if (!isStale(hit)) return null;
@@ -30,7 +31,7 @@ async function scaleFromPage(url, timeout) {
   const entry = { version: CACHE_VERSION, checkedAt: new Date().toISOString().slice(0, 10) };
   try {
     const html = await get(url, { timeout });
-    const body = html.replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<script[\s\S]*?<\/script>/gi, '');
+    const body = sectionFor(html, url).replace(/<style[\s\S]*?<\/style>/gi, '').replace(/<script[\s\S]*?<\/script>/gi, '');
     const text = body.replace(/<[^>]+>/g, ' ').replace(/&euro;/gi, '€').replace(/&nbsp;/gi, ' ');
     entry.scale = scaleFromText(text) ?? undefined;
   } catch (err) {
