@@ -53,8 +53,37 @@ ScrapeNode() {
   return 0
 }
 
-# undo a failed/partial scrape so the next step's commit does not pick it up
-Restore() { git checkout -- "$@" >/dev/null 2>&1; }
+# undo a failed/partial scrape so the next step's commit does not pick it up. New files
+# (e.g. today's history snapshot) must go too: left untracked they block the next pull.
+Restore() { git checkout -- "$@" >/dev/null 2>&1; git clean -fdq -- "$@" >/dev/null 2>&1; }
+
+# Rebase local commits onto origin/master. CI rewrites the same generated files all day, so
+# conflicting hunks take this machine's copy, then the merged price files are rebuilt from
+# GitHub's latest Wolt/Bolt scans plus the local Foody one.
+SyncMaster() {
+  local kind f merged
+  logrun "  git fetch: " git fetch origin master || return 1
+  if ! logrun "  git rebase: " git rebase --autostash -X theirs origin/master; then
+    logrun "  git rebase --abort: " git rebase --abort
+    return 1
+  fi
+  for kind in souvlaki coffee; do
+    git diff --quiet origin/master HEAD -- "src/data/$kind-prices-foody.json" && continue
+    merged="src/data/$kind-prices.json"
+    git checkout origin/master -- "$merged"
+    if ! logrun "  re-merge: " node "scripts/merge-$kind-sources.mjs"; then
+      git checkout HEAD -- "$merged"
+      return 1
+    fi
+    git add -- "$merged" "src/data/history/$kind"
+    git diff --cached --quiet || logrun "  git: " git commit -m "chore: re-merge $kind prices $(date +%Y-%m-%d)" || return 1
+  done
+  # a line-level resolution must never publish broken JSON
+  for f in $(git diff --name-only --diff-filter=AM origin/master HEAD -- '*.json'); do
+    node -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8").replace(/^\uFEFF/,""))' "$f" 2>/dev/null ||
+      { Log "ERROR: $f is not valid JSON after rebase"; return 1; }
+  done
+}
 
 # CommitIf "message" path...
 CommitIf() {
@@ -106,22 +135,9 @@ step_pull() {
     Log '  a rebase from an earlier run was left open; aborting it'
     logrun "  git: " git rebase --abort
   fi
-  if ! logrun "  git: " git pull --rebase --autostash origin master; then
-    local rc=$?
-    Log '  pull failed; aborting the rebase so the checkout is not left half-done'
-    logrun "  git: " git rebase --abort
-    # Unpushed commits made only of daily data ("chore: ...") are rebuilt by this
-    # run anyway, so drop them and start from GitHub. Anything else is kept.
-    local total other
-    total=$(git log --format=%s origin/master..HEAD | grep -c '')
-    other=$(git log --format=%s origin/master..HEAD | grep -vc '^chore')
-    if [ "$total" -gt 0 ] && [ "$other" -eq 0 ]; then
-      Log "  dropping $total unpushed data commit(s); this run makes fresh ones"
-      logrun "  git: " git reset --hard origin/master
-    else
-      Log "  git pull --rebase failed (unpushed work kept, fix by hand)"
-      return 1
-    fi
+  if ! SyncMaster; then
+    Log '  could not sync with origin/master (unpushed work kept, fix by hand)'
+    return 1
   fi
   return 0
 }
@@ -200,17 +216,13 @@ step_push() {
     if [ "$w" -gt 0 ]; then Log "  waiting ${w}s before attempt $i"; sleep "$w"; fi
     if logrun "  git push: " git push origin master; then pushed=1; break; fi
     Log "Push rejected (attempt $i); rebasing on origin/master"
-    logrun "  git fetch: " git fetch origin master
-    if ! logrun "  git rebase: " git rebase --autostash origin/master; then
-      Log '  rebase failed; aborting it so the next try starts clean'
-      logrun "  git rebase --abort: " git rebase --abort
-    fi
+    SyncMaster || break
   done
   if [ "$pushed" -eq 1 ]; then
     gh workflow run deploy.yml --ref master
     Log 'Pushed and triggered redeploy.'
   else
-    Log 'ERROR: push still failing after 5 attempts - commits are local only.'
+    Log 'ERROR: push failed - commits are local only.'
     failures+=('push')
   fi
   return 0
