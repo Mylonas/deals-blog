@@ -12,6 +12,7 @@ export const metadata = {
     description:
       "Every open public-sector vacancy in Cyprus in one place: the civil service (ΕΔΥ), semi-government organisations, the public universities and research institutes, the five district organisations and all 20 municipalities — filterable by district.",
   }),
+  robots: { index: false, follow: false },
 };
 
 export default function PublicJobsEN() {

@@ -12,7 +12,7 @@ export default function SiteNav({ lang }: { lang: Lang }) {
   const current = toolFromPath(usePathname() ?? "/");
   return (
     <nav aria-label={s.mainNav} className="basis-full order-last">
-      <ul className="grid grid-cols-5 gap-1 pb-1 sm:flex sm:justify-center sm:gap-2">
+      <ul className="grid grid-cols-4 gap-1 pb-1 sm:flex sm:justify-center sm:gap-2">
         {TOOLS.map((t) => {
           const active = current === t;
           const ac = ACCENT[t];

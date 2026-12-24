@@ -58,5 +58,11 @@ export function onRequest(context) {
   if (fm) {
     return Response.redirect("https://mouxti.com" + fm[1] + "fuel-prices-cyprus/" + url.search, 301);
   }
+  if (/^\/(?:el\/|ru\/)?jobs\/?$/.test(url.pathname)) {
+    return new Response("Not found", {
+      status: 404,
+      headers: { "Cache-Control": "no-store", "Content-Type": "text/plain; charset=utf-8", "X-Robots-Tag": "noindex" },
+    });
+  }
   return context.next();
 }
