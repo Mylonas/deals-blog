@@ -61,8 +61,10 @@ Restore() { git checkout -- "$@" >/dev/null 2>&1; git clean -fdq -- "$@" >/dev/n
 # conflicting hunks take this machine's copy, then the merged price files are rebuilt from
 # GitHub's latest Wolt/Bolt scans plus the local Foody one.
 SyncMaster() {
-  local kind f merged
+  local kind f merged before base
   logrun "  git fetch: " git fetch origin master || return 1
+  before=$(git rev-parse HEAD)
+  base=$(git merge-base "$before" origin/master) || return 1
   if ! logrun "  git rebase: " git rebase --autostash -X theirs origin/master; then
     logrun "  git rebase --abort: " git rebase --abort
     return 1
@@ -78,6 +80,12 @@ SyncMaster() {
     git add -- "$merged" "src/data/history/$kind"
     git diff --cached --quiet || logrun "  git: " git commit -m "chore: re-merge $kind prices $(date +%Y-%m-%d)" || return 1
   done
+  # public-jobs files are one scan's snapshot: never keep a line-level mix of two
+  if ! git diff --quiet "$base" "$before" -- 'src/data/public-jobs*.json'; then
+    logrun "  re-merge jobs: " node scripts/merge-jobs-data.mjs "$before" origin/master || return 1
+    git add -- 'src/data/public-jobs*.json'
+    git diff --cached --quiet || logrun "  git: " git commit -m "chore: re-merge public-sector jobs $(date +%Y-%m-%d)" || return 1
+  fi
   # a line-level resolution must never publish broken JSON
   for f in $(git diff --name-only --diff-filter=AM origin/master HEAD -- '*.json'); do
     node -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8").replace(/^\uFEFF/,""))' "$f" 2>/dev/null ||
@@ -145,7 +153,7 @@ Step 'pull' step_pull
 
 step_jobs() {
   # Full public-sector jobs scrape from a residential IP: gets the EAC and any other blocked source.
-  local files=(src/data/public-jobs.json src/data/public-jobs-seen.json src/data/public-jobs-pdf-cache.json)
+  local files=(src/data/public-jobs.json src/data/public-jobs-seen.json src/data/public-jobs-pdf-cache.json src/data/public-jobs-orgs.json)
   if Scrape 'public-sector jobs (full)' jobs; then
     CommitIf "chore: local jobs refresh (incl. EAC) $today" "${files[@]}"
   else Restore "${files[@]}"; fi

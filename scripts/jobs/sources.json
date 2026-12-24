@@ -18,6 +18,52 @@
       "homepage": "https://www.eey.gov.cy/"
     },
     {
+      "id": "defa",
+      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
+      "sector": "semi-government",
+      "district": "nicosia",
+      "adapter": "site",
+      "homepage": "https://defa.com.cy/",
+      "vacanciesUrl": "https://defa.com.cy/θέσεις-εργασίας.html"
+    },
+    {
+      "id": "dsa",
+      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
+      "sector": "semi-government",
+      "district": "nicosia",
+      "adapter": "dsa",
+      "homepage": "https://dsa.cy/",
+      "vacanciesUrl": "https://dsa.cy/careers"
+    },
+    {
+      "id": "cna",
+      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
+      "sector": "semi-government",
+      "district": "nicosia",
+      "adapter": "cna",
+      "homepage": "https://cna.org.cy/",
+      "vacanciesUrl": "https://cna.org.cy/prokhrykseis"
+    },
+    {
+      "id": "law-office",
+      "name": "Νομική Υπηρεσία της Δημοκρατίας",
+      "sector": "civil-service",
+      "district": "nicosia",
+      "adapter": "site",
+      "homepage": "https://www.law.gov.cy/",
+      "vacanciesUrl": "https://www.law.gov.cy/law/law.nsf/vacantpositions-en/vacantpositions-en?OpenDocument",
+      "timeout": 60000
+    },
+    {
+      "id": "govcy",
+      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
+      "sector": "civil-service",
+      "district": "pancyprus",
+      "adapter": "govcy",
+      "homepage": "https://www.gov.cy/",
+      "timeout": 60000
+    },
+    {
       "id": "cyta",
       "name": "Cyta (ΑΤΗΚ)",
       "sector": "semi-government",
@@ -149,7 +195,7 @@
       "sector": "semi-government",
       "district": "nicosia",
       "adapter": "site",
-      "homepage": "https://cybc.com.cy/"
+      "homepage": "https://www.rik.cy/"
     },
     {
       "id": "centralbank",
@@ -269,7 +315,7 @@
       "name": "ΤΕΠΑΚ",
       "sector": "university",
       "district": "limassol",
-      "adapter": "site",
+      "adapter": "cut",
       "homepage": "https://www.cut.ac.cy/",
       "vacanciesUrl": "https://www.cut.ac.cy/university/administration/administrative-services/hr/jobs/"
     },
@@ -527,8 +573,8 @@
       "sector": "municipality",
       "district": "famagusta",
       "adapter": "site",
-      "homepage": "https://www.ayianapa.org.cy/",
-      "vacanciesUrl": "https://www.ayianapa.org.cy/el/enimerosi/nea-anakoinoseis"
+      "homepage": "https://www.agianapa.org.cy/",
+      "vacanciesUrl": "https://www.agianapa.org.cy/el/enimerosi/nea-anakoinoseis"
     },
     {
       "id": "dimos-ammochostou",
@@ -543,8 +589,8 @@
     "Συμβούλια Υδατοπρομήθειας και Αποχετεύσεων — abolished by the 2024 reform; their staff and vacancies moved to the ΕΟΑ, which are covered above. wbn.org.cy, wbl.com.cy, larnacawater.org.cy, sbn.org.cy and sapa.org.cy no longer resolve.",
     "ΚΟΑΠ (Κυπριακός Οργανισμός Αγροτικών Πληρωμών) — capo.gov.cy renders its whole site from JavaScript and exposes no links to scrape.",
     "Σχολικές Εφορείες — 20+ separate boards, most without a website; they advertise in the press.",
-    "ΚΥΠΕ — cna.org.cy/el/prokhrykseis is a news page wrapped in the agency's own headlines, so every scan returns articles about other people's προκηρύξεις and never a vacancy.",
     "ΕΤΕΚ — its «Θέσεις Εργασίας» page advertises private-sector posts to members, not ΕΤΕΚ's own.",
-    "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ / DSA) — dsa.cy/careers is an undated archive that keeps every past προκήρυξη (incl. ones marked ΔΙΑΚΟΠΗΚΕ and concluded competitions with published results). With no deadline or date per posting the scraper cannot tell open from closed, so it surfaces only stale notices. Re-add with a dated adapter if the DSA ever posts a live vacancy."
+    "ΚΥΠΕ, ΑΨΑ, ΔΕΦΑ, Νομική Υπηρεσία — now covered (sources cna, dsa, defa, law-office). The Law Office «Vacant Positions» page is currently empty, which is a valid answer.",
+    "Επίσημη Εφημερίδα της Δημοκρατίας — mof.gov.cy gazette landing page times out / resets from the laptop (checked 2026-12-11); not usable as a source. Its civil-service competitions arrive through ΕΔΥ."
   ]
 }

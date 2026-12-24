@@ -7,6 +7,7 @@ import fuel from "@/data/fuel-prices.json";
 import fuelHistory from "@/data/fuel-price-history.json";
 import coffee from "@/data/coffee-prices.json";
 import souvlaki from "@/data/souvlaki-prices.json";
+import jobs from "@/data/public-jobs.json";
 import deals from "@/data/supermarket-deals.json";
 import { chainLabel } from "./chains";
 import { placeName } from "./places";
@@ -133,6 +134,12 @@ export function answer(tool: Tool, lang: Lang): Answer | null {
       case "souvlaki": {
         const v = souvlakiRows()[0];
         return v ? { figure: formatEuro(v.prices.souvlaki, lang), place: `${v.name}, ${cityName(v.city, lang)}`, label: s.cardLabel.souvlaki, updatedAt: (souvlaki as any).updatedAt, change: trackerChange("souvlaki", v.prices.souvlaki, (souvlaki as any).updatedAt, lang) } : null;
+      }
+      case "jobs": {
+        const today = cyDate(new Date().toISOString());
+        const open = ((jobs as any).jobs ?? []).filter((j: any) => !j.deadline || j.deadline >= today).length;
+        const place = { en: "Across Cyprus", el: "Σε όλη την Κύπρο", ru: "По всему Кипру" }[lang];
+        return open ? { figure: String(open), place, label: s.cardLabel.jobs, updatedAt: (jobs as any).fetchedAt, change: null } : null;
       }
       default:
         return null;

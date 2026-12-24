@@ -3,7 +3,7 @@
 // (ΟΚΥπΥ publishes a "job-position" type), so we search every public type that
 // looks vacancy-related, then fall back to keyword search over posts and pages.
 
-import { get, text, findDate, matches, VACANCY_RE } from '../lib/util.mjs';
+import { get, text, findDeadline, matches, VACANCY_RE } from '../lib/util.mjs';
 import { scrape as scrapeSite } from './site.mjs';
 
 const KEYWORDS = ['κενές θέσεις', 'θέσεις εργασίας', 'προκήρυξη', 'πρόσληψη'];
@@ -83,11 +83,13 @@ export async function scrape(source) {
   const add = (item, { requireMatch }) => {
     const title = text(item.title?.rendered ?? '');
     if (!title || (requireMatch && !matches(VACANCY_RE, title))) return;
+    const stated = findDeadline(text(item.excerpt?.rendered ?? ''));
     found.set(item.link, {
       title,
       url: item.link,
       published: item.date ? item.date.slice(0, 10) : null,
-      deadline: findDate(text(item.excerpt?.rendered ?? '')),
+      deadline: stated?.date ?? null,
+      ...(stated?.time ? { deadlineTime: stated.time } : {}),
       reference: null,
     });
   };

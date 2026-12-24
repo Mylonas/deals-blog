@@ -7,7 +7,7 @@ import { cyprusToday } from "@/lib/blackFriday";
 import JsonLd from "@/components/JsonLd";
 import { SITE, SITE_NAME, absUrl } from "@/lib/seo";
 
-// Home (/, /el/, /ru/): the answer first. Four cards, each ONE link: icon + label, the big
+// Home (/, /el/, /ru/): the answer first. Five cards, each ONE link: icon + label, the big
 // number, the place, a change indicator (only where real history exists), the data date and a
 // "see all prices" cue. Then one light trust strip that links to About. Nothing else.
 export default function HomeHub({ lang }: { lang: Lang }) {
@@ -40,11 +40,11 @@ export default function HomeHub({ lang }: { lang: Lang }) {
         <h1 className="text-2xl sm:text-3xl font-bold leading-tight">{s.todayTitle}</h1>
       </header>
 
-      <ul className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <ul className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4">
         {cards.map(({ t, a }) => {
           const ac = ACCENT[t];
           return (
-            <li key={t} className="min-w-0">
+            <li key={t} className="min-w-0 last:col-span-2 lg:last:col-span-1">
               <a
                 href={toolHref(lang, t)}
                 className={`flex h-full flex-col no-underline rounded-2xl border p-3 sm:p-4 transition-shadow motion-reduce:transition-none hover:shadow-md focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-2 ${ac.card} ${ac.ring}`}
@@ -55,7 +55,7 @@ export default function HomeHub({ lang }: { lang: Lang }) {
                 </span>
                 {a ? (
                   <>
-                    <span className={`mt-2 block text-3xl sm:text-4xl font-extrabold tracking-tight leading-none ${ac.text}`}>{a.figure}</span>
+                    <span className={`mt-2 block text-3xl sm:text-4xl lg:text-3xl font-extrabold tracking-tight leading-none ${ac.text}`}>{a.figure}</span>
                     <span className="mt-1.5 block text-sm font-medium text-gray-900 dark:text-gray-100 leading-snug break-words">{a.place}</span>
                     {a.change && (
                       <span className="mt-1.5 flex items-start gap-1 text-xs font-medium text-gray-800 dark:text-gray-200">

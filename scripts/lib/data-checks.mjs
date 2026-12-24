@@ -80,7 +80,6 @@ export const CHECKS = [
   // nothing at all before, despite being a daily user-facing dataset.
   {
     file: "src/data/public-jobs.json",
-    paused: true, // hidden page; workflow schedule off (see README)
     workflow: "update-public-jobs.yml",
     label: "Public-sector Jobs",
     maxAgeHours: DAILY_MAX_AGE,

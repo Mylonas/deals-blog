@@ -9,7 +9,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { fold, findDate } from './util.mjs';
+import { fold, findDate, findDeadline } from './util.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 const CACHE_FILE = join(ROOT, 'src', 'data', 'public-jobs-pdf-cache.json');
@@ -17,7 +17,7 @@ const CACHE_FILE = join(ROOT, 'src', 'data', 'public-jobs-pdf-cache.json');
 // Bump when the extraction logic changes: a cached "no deadline found" is a
 // verdict from a particular parser, and stale nulls silently outlive the fix.
 // (Raising this to 2 recovered every notice, after v1 read only 3 pages.)
-const PARSER_VERSION = 8;
+const PARSER_VERSION = 10;
 
 const MAX_BYTES = 12 * 1024 * 1024;
 // The closing date is usually near the end, after the duties and qualifications
@@ -27,8 +27,17 @@ const RETRY_FAILED_AFTER_DAYS = 14;
 
 // Wording that introduces a closing date. «μέχρι» alone is the common one;
 // the rest cover the more formal phrasings.
-const DEADLINE_CUE_RE =
-  /(μεχρι|προθεσμ|τελευταια\s+ημερομηνια|το\s+αργοτερο|ληγει|υποβαλλονται|υποβολη[ς]?\s+αιτησ|deadline|no\s+later\s+than|submitted\s+by)/g;
+const DEADLINE_CUE_RE = new RegExp(
+  [
+    'μεχρι', 'προθεσμ', 'τελευταια\\s+(?:ημερομηνια|ημερα)', 'καταληκτικ', 'το\\s+αργοτερο',
+    'οχι\\s+αργοτερα', 'ληγει', 'ληξη', 'υποβαλλονται', 'υποβολη[ς]?\\s+(?:των\\s+)?αιτησ',
+    'παραλαβη[ς]?\\s+(?:των\\s+)?αιτησ', 'δεκτ[εηο]σ?\\s+(?:οι\\s+αιτησεισ\\s+)?(?:μεχρι|εωσ)',
+    'δεν\\s+θα\\s+γινει\\s+δεκτ', 'δεκτεσ\\s+αιτησεισ', 'εωσ\\s+(?:και\\s+)?(?:την|τισ|τη)',
+    'deadline', 'closing\\s+date', 'no\\s+later\\s+than', 'submitted\\s+by', 'apply\\s+by',
+    'applications?\\s+(?:must|should|will)', 'by\\s+(?:monday|tuesday|wednesday|thursday|friday)',
+  ].join('|'),
+  'g',
+);
 
 let cache = null;
 
@@ -74,22 +83,9 @@ function normalise(text) {
   return fold(text).replace(/\s+/g, ' ').replace(/(\d)\s+(?=\d)/g, '$1');
 }
 
-/** Every full date in the text, in order. */
-function allDates(normalised) {
-  const dates = new Set();
-  for (let i = 0; i < normalised.length; i += 40) {
-    const date = findDate(normalised.slice(i, i + 220));
-    if (date) dates.add(date);
-  }
-  return [...dates].sort();
-}
-
 /**
  * The closing date, plus how confident we are in it:
  *   'cue'      — stated next to «μέχρι», «προθεσμία» and friends. Trustworthy.
- *   'fallback' — no cue anywhere, so the latest date in the document. Short
- *                one-page notices from the smaller municipalities carry exactly
- *                one date and no cue wording at all.
  * Returns { deadline: null, reason } when there is nothing to read.
  */
 export function deadlineFromText(text) {
@@ -103,27 +99,22 @@ export function deadlineFromText(text) {
     // Generous: «Προθεσμία υποβολής αιτήσεων: στα κεντρικά γραφεία της Αρχής,
     // μέχρι τις 12:00 το μεσημέρι της Παρασκευής, 8 Αυγούστου 2026» puts a lot
     // of address and time between the cue and the date.
-    const date = findDate(normalised.slice(cue.index, cue.index + 300));
-    if (date) cued.push(date);
+    const found = findDeadline(normalised.slice(cue.index, cue.index + 300));
+    if (found) cued.push(found);
   }
 
   // A notice mentions other dates (when the post falls vacant, when the law was
   // passed). Taking the latest cue-adjacent one is the safe read: erring late
   // keeps a job listed a little too long rather than hiding an open one.
-  if (cued.length > 0) return { deadline: cued.sort().pop(), basis: 'cue' };
-
-  // Without a cue the latest date is a guess, so only accept a plausible one.
-  // An old date here is far more likely to be a law year or an establishment
-  // date than a deadline, and acting on it would hide a job that is still open.
-  const dates = allDates(normalised);
-  const latest = dates.pop();
-  if (latest) {
-    const ageDays = (Date.now() - Date.parse(latest)) / 86400000;
-    if (ageDays < 400) return { deadline: latest, basis: 'fallback' };
-    return { deadline: null, reason: `only implausible dates (latest ${latest})` };
+  if (cued.length > 0) {
+    cued.sort((x, y) => x.date.localeCompare(y.date) || (x.time ?? '').localeCompare(y.time ?? ''));
+    const last = cued.at(-1);
+    return { deadline: last.date, ...(last.time ? { deadlineTime: last.time } : {}), basis: 'cue' };
   }
 
-  return { deadline: null, reason: 'no date in document' };
+  // No cue wording: any date in the document could be a law year, a posting
+  // date or a start date. Dates are never guessed, so this is "not stated".
+  return { deadline: null, reason: 'no deadline wording in the document' };
 }
 
 function parseEuro(raw) {
@@ -223,8 +214,8 @@ export async function enrichFromPdf(url, { timeout = 45000 } = {}) {
   const store = await loadCache();
   const hit = store[url];
   if (hit?.version === PARSER_VERSION) {
-    if (hit.deadline || hit.scale) return { deadline: hit.deadline ?? null, scale: hit.scale ?? null };
-    if (!isStale(hit)) return { deadline: null, scale: null };
+    if (hit.deadline || hit.scale) return { deadline: hit.deadline ?? null, deadlineTime: hit.deadlineTime ?? null, scale: hit.scale ?? null };
+    if (!isStale(hit)) return { deadline: null, deadlineTime: null, scale: null };
   }
 
   const entry = { version: PARSER_VERSION, checkedAt: new Date().toISOString().slice(0, 10) };
@@ -246,12 +237,13 @@ export async function enrichFromPdf(url, { timeout = 45000 } = {}) {
   }
 
   store[url] = entry;
-  return { deadline: entry.deadline ?? null, scale: entry.scale ?? null };
+  return { deadline: entry.deadline ?? null, deadlineTime: entry.deadlineTime ?? null, scale: entry.scale ?? null };
 }
 
-/** Closing date for one PDF, or null. Cached permanently on success. */
+/** Closing date (and time) for one PDF, or nulls. Cached permanently on success. */
 export async function deadlineFromPdf(url, opts) {
-  return (await enrichFromPdf(url, opts)).deadline;
+  const { deadline, deadlineTime } = await enrichFromPdf(url, opts);
+  return { deadline, deadlineTime };
 }
 
 function isStale(entry) {

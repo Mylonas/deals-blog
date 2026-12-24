@@ -1,24 +1,31 @@
 import ToolPage from "@/components/ToolPage";
-import JobsTable, { type JobsData } from "@/components/JobsTable";
+import JobsTable, { type JobsData, type OrgsData } from "@/components/JobsTable";
 import data from "@/data/public-jobs.json";
+import { pageMeta } from "@/lib/seo";
+import orgs from "@/data/public-jobs-orgs.json";
 
 export const metadata = {
-  title: "Κενές Θέσεις Δημοσίου Κύπρου — Ζωντανή Ενημέρωση",
-  description:
-    "Όλες οι ανοικτές θέσεις του δημόσιου τομέα στην Κύπρο σε ένα σημείο: Δημόσια Υπηρεσία (ΕΔΥ), ημικρατικοί οργανισμοί, δημόσια πανεπιστήμια και ερευνητικά κέντρα, οι πέντε Επαρχιακοί Οργανισμοί Αυτοδιοίκησης και οι 20 δήμοι — με φίλτρο ανά επαρχία.",
+  ...pageMeta({
+    lang: "el",
+    path: "jobs",
+    title: "Κενές Θέσεις Δημοσίου Κύπρου — Ζωντανή Ενημέρωση | Mouxti",
+    description:
+      "Όλες οι ανοικτές θέσεις του δημόσιου τομέα στην Κύπρο σε ένα σημείο: Δημόσια Υπηρεσία (ΕΔΥ), ημικρατικοί οργανισμοί, δημόσια πανεπιστήμια και ερευνητικά κέντρα, οι πέντε Επαρχιακοί Οργανισμοί Αυτοδιοίκησης και οι 20 δήμοι — με φίλτρο ανά επαρχία.",
+  }),
 };
 
 export default function PublicJobsEl() {
+  const sourceCount = ((data as any).sources ?? []).length;
   return (
     <ToolPage
       lang="el"
       tool="jobs"
       title="Κενές Θέσεις Δημοσίου Κύπρου"
       updatedAt={(data as any).updatedAt ?? (data as any).fetchedAt}
-      source={{ label: "62 επίσημες πηγές" }}
+      source={{ label: `${sourceCount} επίσημες πηγές` }}
       wide
       details={<p>
-        Όλες οι ανοικτές θέσεις του δημόσιου τομέα, από 62 επίσημες πηγές: οι
+        Όλες οι ανοικτές θέσεις του δημόσιου τομέα, από {sourceCount} επίσημες πηγές: οι
         προκηρύξεις της Επιτροπής Δημόσιας Υπηρεσίας, οι ημικρατικοί οργανισμοί
         (Cyta, ΑΗΚ, Αρχή Λιμένων, ΟΚΥπΥ, ΟΑΥ, οι ρυθμιστικές αρχές), τα δημόσια
         πανεπιστήμια, τα ερευνητικά κέντρα (Ινστιτούτο Νευρολογίας και Γενετικής,
@@ -31,7 +38,7 @@ export default function PublicJobsEl() {
         })}.
       </p>}
     >
-      <JobsTable data={data as unknown as JobsData} lang="el" />
+      <JobsTable data={data as unknown as JobsData} orgs={orgs as unknown as OrgsData} lang="el" />
 
       <p className="text-sm text-gray-600 dark:text-gray-400 mt-8">
         Επίσημη πηγή παραμένει η Επίσημη Εφημερίδα της Δημοκρατίας, που εκδίδεται

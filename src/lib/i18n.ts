@@ -4,14 +4,11 @@
 export type Lang = "en" | "el" | "ru";
 export const LANGS: Lang[] = ["en", "el", "ru"];
 
-// Every tracker the code knows about, and the ones that are live. "supermarket" and
-// "jobs" are hidden for now (their routes are the private _jobs and
-// _supermarket-price-watch folders). To show one again: rename its route folders back,
-// remove `hidden: true` from the supermarket markdown, add the tool to TOOLS below,
-// restore the sitemap entry and remove it from functions/_middleware.js.
+// Every tracker the code knows about, and the ones that are live. To hide one: remove
+// it from TOOLS and from the sitemap, and 404 it in functions/_middleware.js.
 export const ALL_TOOLS = ["fuel", "supermarket", "coffee", "souvlaki", "jobs"] as const;
 export type Tool = (typeof ALL_TOOLS)[number];
-export const TOOLS: readonly Tool[] = ["fuel", "supermarket", "coffee", "souvlaki"];
+export const TOOLS: readonly Tool[] = ["fuel", "supermarket", "coffee", "souvlaki", "jobs"];
 
 // URL path (no leading/trailing slash) of each tool, identical in every language.
 export const TOOL_PATH: Record<Tool, string> = {

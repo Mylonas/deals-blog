@@ -8,7 +8,7 @@
 import {
   get,
   links,
-  findDate,
+  findDeadline,
   matches,
   fold,
   VACANCY_RE,
@@ -70,13 +70,18 @@ export function extractJobs(html, listingUrl) {
     const title = (isDoc || namedByUrl) && matches(GENERIC_LINK_RE, label) ? titleFromPdfUrl(href) : label;
     if (!title || (namedByUrl && title.length < 10)) continue;
 
+    // The same post is often linked twice: once from its headline and again from
+    // a «Διαβάστε περισσότερα». Keep the headline, not a title rebuilt from the URL.
+    if (found.has(href) && title !== label) continue;
+    const stated = findDeadline(label);
     found.set(href, {
       title,
       url: href,
       published: dateFromUrlPath(href),
       // Only ever from the link text. A URL like «…/Theseis Ergasias/2026/03-2026.pdf»
       // reads as 26/03/2026 to any date regex, which silently expired every ΡΑΕΚ post.
-      deadline: findDate(label),
+      deadline: stated?.date ?? null,
+      ...(stated?.time ? { deadlineTime: stated.time } : {}),
       reference: null,
     });
   }
