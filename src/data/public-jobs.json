@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2026-12-24T11:38:15.645Z",
+  "fetchedAt": "2026-12-24T16:44:38.257Z",
   "count": 37,
   "notStatedCount": 3,
   "sources": [
+    {
+      "id": "eey",
+      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
     {
       "id": "dsa",
       "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
       "found": 12,
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "defa",
-      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
-      "found": 1,
-      "count": 1,
       "error": null
     },
     {
@@ -28,13 +28,6 @@
       "id": "cyta",
       "name": "Cyta (ΑΤΗΚ)",
       "found": 15,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eey",
-      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
-      "found": 0,
       "count": 0,
       "error": null
     },
@@ -62,7 +55,7 @@
     {
       "id": "cera",
       "name": "ΡΑΕΚ (Ρυθμιστική Αρχή Ενέργειας)",
-      "found": 0,
+      "found": 3,
       "count": 0,
       "error": null,
       "via": "site→browser"
@@ -76,12 +69,27 @@
       "via": "site→browser"
     },
     {
+      "id": "defa",
+      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
+      "found": 1,
+      "count": 1,
+      "error": null
+    },
+    {
       "id": "competition",
       "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
       "found": 0,
       "count": 0,
       "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
       "blocked": true
+    },
+    {
+      "id": "cna",
+      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
+      "found": 6,
+      "count": 0,
+      "error": null,
+      "via": "cna→browser"
     },
     {
       "id": "cso",
@@ -99,14 +107,6 @@
       "blocked": true
     },
     {
-      "id": "cna",
-      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
-      "found": 6,
-      "count": 0,
-      "error": null,
-      "via": "cna→browser"
-    },
-    {
       "id": "thoc",
       "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
       "found": 8,
@@ -114,15 +114,22 @@
       "error": null
     },
     {
-      "id": "cyada",
-      "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
-      "found": 0,
+      "id": "cysec",
+      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
+      "found": 3,
       "count": 0,
       "error": null
     },
     {
       "id": "cybc",
       "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "cyada",
+      "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
       "found": 0,
       "count": 0,
       "error": null
@@ -135,10 +142,11 @@
       "error": null
     },
     {
-      "id": "cysec",
-      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
-      "found": 3,
+      "id": "hfc",
+      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
+      "found": 30,
       "count": 0,
+      "notStated": 1,
       "error": null
     },
     {
@@ -149,11 +157,17 @@
       "error": null
     },
     {
-      "id": "hfc",
-      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
-      "found": 30,
+      "id": "shso",
+      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "found": 76,
+      "count": 7,
+      "error": null
+    },
+    {
+      "id": "onek",
+      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
+      "found": 16,
       "count": 0,
-      "notStated": 1,
       "error": null
     },
     {
@@ -164,9 +178,9 @@
       "error": null
     },
     {
-      "id": "onek",
-      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "found": 16,
+      "id": "kodap",
+      "name": "ΚΟΔΑΠ",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -179,20 +193,6 @@
       "via": "site→browser"
     },
     {
-      "id": "kodap",
-      "name": "ΚΟΔΑΠ",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "shso",
-      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "found": 76,
-      "count": 7,
-      "error": null
-    },
-    {
       "id": "nba",
       "name": "Εθνική Αρχή Στοιχημάτων",
       "found": 13,
@@ -200,16 +200,16 @@
       "error": null
     },
     {
-      "id": "research",
-      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
-      "found": 5,
+      "id": "cys",
+      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "cys",
-      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
-      "found": 0,
+      "id": "research",
+      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
+      "found": 5,
       "count": 0,
       "error": null
     },
@@ -235,13 +235,6 @@
       "error": null
     },
     {
-      "id": "cut",
-      "name": "ΤΕΠΑΚ",
-      "found": 28,
-      "count": 8,
-      "error": null
-    },
-    {
       "id": "cing",
       "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "found": 4,
@@ -249,10 +242,10 @@
       "error": null
     },
     {
-      "id": "ucy",
-      "name": "Πανεπιστήμιο Κύπρου",
-      "found": 0,
-      "count": 0,
+      "id": "cut",
+      "name": "ΤΕΠΑΚ",
+      "found": 28,
+      "count": 8,
       "error": null
     },
     {
@@ -263,15 +256,22 @@
       "error": null
     },
     {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
       "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
+      "id": "ucy",
+      "name": "Πανεπιστήμιο Κύπρου",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
       "found": 0,
       "count": 0,
       "error": null
@@ -284,13 +284,6 @@
       "error": null
     },
     {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "eoa-lefkosias",
       "name": "ΕΟΑ Λευκωσίας",
       "found": 43,
@@ -298,16 +291,16 @@
       "error": null
     },
     {
-      "id": "eoa-larnakas",
-      "name": "ΕΟΑ Λάρνακας",
-      "found": 46,
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-lefkosias",
-      "name": "Δήμος Λευκωσίας",
-      "found": 17,
+      "id": "eoa-larnakas",
+      "name": "ΕΟΑ Λάρνακας",
+      "found": 46,
       "count": 0,
       "error": null
     },
@@ -319,11 +312,25 @@
       "error": null
     },
     {
+      "id": "dimos-lefkosias",
+      "name": "Δήμος Λευκωσίας",
+      "found": 17,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "dimos-strovolou",
       "name": "Δήμος Στροβόλου",
       "found": 31,
       "count": 0,
       "notStated": 1,
+      "error": null
+    },
+    {
+      "id": "dimos-latsion-geriou",
+      "name": "Δήμος Λατσιών-Γερίου",
+      "found": 13,
+      "count": 0,
       "error": null
     },
     {
@@ -348,6 +355,13 @@
       "error": null
     },
     {
+      "id": "dimos-polemidion",
+      "name": "Δήμος Πολεμιδιών",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "dimos-anatolikis-lemesou",
       "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
       "found": 0,
@@ -355,8 +369,15 @@
       "error": null
     },
     {
-      "id": "dimos-polemidion",
-      "name": "Δήμος Πολεμιδιών",
+      "id": "dimos-dytikis-lemesou",
+      "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
+      "found": 7,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-larnakas",
+      "name": "Δήμος Λάρνακας",
       "found": 0,
       "count": 0,
       "error": null
@@ -369,6 +390,13 @@
       "error": null
     },
     {
+      "id": "dimos-lefkaron",
+      "name": "Δήμος Λευκάρων",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "eoa-ammochostou",
       "name": "ΕΟΑ Αμμοχώστου",
       "found": 0,
@@ -376,23 +404,9 @@
       "error": null
     },
     {
-      "id": "dimos-larnakas",
-      "name": "Δήμος Λάρνακας",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-latsion-geriou",
-      "name": "Δήμος Λατσιών-Γερίου",
+      "id": "dimos-dromolaxias-meneou",
+      "name": "Δήμος Δρομολαξιάς-Μενεού",
       "found": 13,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-lefkaron",
-      "name": "Δήμος Λευκάρων",
-      "found": 0,
       "count": 0,
       "error": null
     },
@@ -405,20 +419,6 @@
       "blocked": true
     },
     {
-      "id": "dimos-dytikis-lemesou",
-      "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
-      "found": 7,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-dromolaxias-meneou",
-      "name": "Δήμος Δρομολαξιάς-Μενεού",
-      "found": 13,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-akama",
       "name": "Δήμος Ακάμα (Πέγεια)",
       "found": 22,
@@ -426,15 +426,15 @@
       "error": null
     },
     {
-      "id": "dimos-lakatamias",
-      "name": "Δήμος Λακατάμειας",
+      "id": "dimos-polis-chrysochous",
+      "name": "Δήμος Πόλης Χρυσοχούς",
       "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-polis-chrysochous",
-      "name": "Δήμος Πόλης Χρυσοχούς",
+      "id": "dimos-lakatamias",
+      "name": "Δήμος Λακατάμειας",
       "found": 0,
       "count": 0,
       "error": null
