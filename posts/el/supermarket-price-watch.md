@@ -24,7 +24,7 @@ pinned: false
 | Νερό 1.5L ×6 | **[€1.79](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
 | Γιαούρτι 450g | **[€3.15](https://www.e-kalathi.gov.cy/product-information/301)** | Charalambides Christis |
 | Ρύζι 1kg | **[€2.29](https://www.e-kalathi.gov.cy/product-information/1121)** | 3A |
-| Χυμός Πορτοκάλι 1L | **[€1.69](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
+| Χυμός Πορτοκάλι 1L | **[€1.68](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
 | Coca-Cola 1L ×2 | **[€2.35](https://www.e-kalathi.gov.cy/product-information/2199)** | Coca Cola |
 
 <!-- PRICES_END -->

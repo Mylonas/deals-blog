@@ -24,7 +24,7 @@ pinned: false
 | Вода 1.5L ×6 | **[€1.79](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
 | Йогурт 450г | **[€3.15](https://www.e-kalathi.gov.cy/product-information/301)** | Charalambides Christis |
 | Рис 1кг | **[€2.29](https://www.e-kalathi.gov.cy/product-information/1121)** | 3A |
-| Апельсиновый сок 1L | **[€1.69](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
+| Апельсиновый сок 1L | **[€1.68](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
 | Кока-Кола 1L ×2 | **[€2.35](https://www.e-kalathi.gov.cy/product-information/2199)** | Coca Cola |
 
 <!-- PRICES_END -->
