@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T16:36:17.553Z",
+  "fetchedAt": "2026-12-25T05:32:31.782Z",
   "count": 37,
   "notStatedCount": 4,
   "sources": [
@@ -11,6 +11,13 @@
       "error": null
     },
     {
+      "id": "dsa",
+      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
+      "found": 12,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "defa",
       "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
       "found": 1,
@@ -18,9 +25,9 @@
       "error": null
     },
     {
-      "id": "dsa",
-      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
-      "found": 12,
+      "id": "eey",
+      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -32,13 +39,6 @@
       "error": null
     },
     {
-      "id": "cpa",
-      "name": "Αρχή Λιμένων Κύπρου",
-      "found": 2,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "psc",
       "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
       "found": 5,
@@ -46,9 +46,9 @@
       "error": null
     },
     {
-      "id": "eey",
-      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
-      "found": 0,
+      "id": "cpa",
+      "name": "Αρχή Λιμένων Κύπρου",
+      "found": 2,
       "count": 0,
       "error": null
     },
@@ -81,12 +81,12 @@
       "error": null
     },
     {
-      "id": "cna",
-      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
-      "found": 6,
+      "id": "competition",
+      "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
+      "found": 0,
       "count": 0,
-      "error": null,
-      "via": "cna→browser"
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
+      "blocked": true
     },
     {
       "id": "crta",
@@ -97,14 +97,6 @@
       "blocked": true
     },
     {
-      "id": "competition",
-      "name": "Επιτροπή Προστασίας του Ανταγωνισμού",
-      "found": 0,
-      "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_COMMON_NAME_INVALID at https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\nCall log:\n  - navigating to \"https://www.competition.gov.cy/competition/competition.nsf/page34_gr/page34_gr?OpenDocument\", waiting until \"domcontentloaded\"\n",
-      "blocked": true
-    },
-    {
       "id": "cso",
       "name": "ΚΟΑ (Κυπριακός Οργανισμός Αθλητισμού)",
       "found": 7,
@@ -112,9 +104,17 @@
       "error": null
     },
     {
-      "id": "thoc",
-      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
-      "found": 8,
+      "id": "cna",
+      "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
+      "found": 6,
+      "count": 0,
+      "error": null,
+      "via": "cna→browser"
+    },
+    {
+      "id": "cyada",
+      "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -126,9 +126,9 @@
       "error": null
     },
     {
-      "id": "centralbank",
-      "name": "Κεντρική Τράπεζα της Κύπρου",
-      "found": 0,
+      "id": "thoc",
+      "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
+      "found": 8,
       "count": 0,
       "error": null
     },
@@ -140,8 +140,8 @@
       "error": null
     },
     {
-      "id": "cyada",
-      "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
+      "id": "centralbank",
+      "name": "Κεντρική Τράπεζα της Κύπρου",
       "found": 0,
       "count": 0,
       "error": null
@@ -154,13 +154,6 @@
       "error": null
     },
     {
-      "id": "cse",
-      "name": "Χρηματιστήριο Αξιών Κύπρου",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "hfc",
       "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
       "found": 30,
@@ -169,8 +162,8 @@
       "error": null
     },
     {
-      "id": "kodap",
-      "name": "ΚΟΔΑΠ",
+      "id": "cse",
+      "name": "Χρηματιστήριο Αξιών Κύπρου",
       "found": 0,
       "count": 0,
       "error": null
@@ -184,6 +177,13 @@
       "via": "site→browser"
     },
     {
+      "id": "kodap",
+      "name": "ΚΟΔΑΠ",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "onek",
       "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
       "found": 16,
@@ -191,16 +191,16 @@
       "error": null
     },
     {
-      "id": "research",
-      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
-      "found": 5,
+      "id": "nba",
+      "name": "Εθνική Αρχή Στοιχημάτων",
+      "found": 13,
       "count": 0,
       "error": null
     },
     {
-      "id": "nba",
-      "name": "Εθνική Αρχή Στοιχημάτων",
-      "found": 13,
+      "id": "research",
+      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
+      "found": 5,
       "count": 0,
       "error": null
     },
@@ -240,13 +240,6 @@
       "error": null
     },
     {
-      "id": "ucm",
-      "name": "Ένωση Δήμων Κύπρου",
-      "found": 14,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "ucy",
       "name": "Πανεπιστήμιο Κύπρου",
       "found": 0,
@@ -254,10 +247,10 @@
       "error": null
     },
     {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
-      "found": 0,
-      "count": 0,
+      "id": "shso",
+      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
+      "found": 76,
+      "count": 7,
       "error": null
     },
     {
@@ -268,10 +261,17 @@
       "error": null
     },
     {
-      "id": "shso",
-      "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "found": 76,
-      "count": 7,
+      "id": "ucm",
+      "name": "Ένωση Δήμων Κύπρου",
+      "found": 14,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -296,9 +296,9 @@
       "error": null
     },
     {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
-      "found": 0,
+      "id": "eoa-larnakas",
+      "name": "ΕΟΑ Λάρνακας",
+      "found": 46,
       "count": 0,
       "error": null
     },
@@ -310,9 +310,16 @@
       "error": null
     },
     {
-      "id": "eoa-larnakas",
-      "name": "ΕΟΑ Λάρνακας",
-      "found": 46,
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "govcy",
+      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
+      "found": 1,
       "count": 0,
       "error": null
     },
@@ -322,13 +329,6 @@
       "found": 31,
       "count": 0,
       "notStated": 1,
-      "error": null
-    },
-    {
-      "id": "govcy",
-      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
-      "found": 1,
-      "count": 0,
       "error": null
     },
     {
@@ -395,18 +395,18 @@
       "error": null
     },
     {
-      "id": "eoa-pafou",
-      "name": "ΕΟΑ Πάφου",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-larnakas",
       "name": "Δήμος Λάρνακας",
       "found": 41,
       "count": 0,
       "notStated": 1,
+      "error": null
+    },
+    {
+      "id": "eoa-pafou",
+      "name": "ΕΟΑ Πάφου",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -431,19 +431,19 @@
       "error": null
     },
     {
+      "id": "dimos-lakatamias",
+      "name": "Δήμος Λακατάμειας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "dimos-agias-napas",
       "name": "Δήμος Αγίας Νάπας",
       "found": 0,
       "count": 1,
       "error": null,
       "carriedForward": true
-    },
-    {
-      "id": "dimos-lakatamias",
-      "name": "Δήμος Λακατάμειας",
-      "found": 0,
-      "count": 0,
-      "error": null
     },
     {
       "id": "dimos-athienou",
