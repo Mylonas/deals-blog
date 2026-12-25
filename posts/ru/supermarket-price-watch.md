@@ -21,8 +21,8 @@ pinned: false
 | Халлуми 200г | **[€1.79](https://www.e-kalathi.gov.cy/product-information/254)** | Charalambides Christis |
 | Спагетти 500г | **[€0.89](https://www.e-kalathi.gov.cy/product-information/1069)** | Mitsides |
 | Оливковое масло 1L | **[€3.84](https://www.e-kalathi.gov.cy/product-information/904)** | Despina |
-| Вода 1.5L ×6 | **[€1.79](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
-| Йогурт 450г | **[€3.15](https://www.e-kalathi.gov.cy/product-information/301)** | Charalambides Christis |
+| Вода 1.5L ×6 | **[€1.99](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
+| Йогурт 450г | **[€1.84](https://www.e-kalathi.gov.cy/product-information/298)** | Charalambides Christis |
 | Рис 1кг | **[€2.29](https://www.e-kalathi.gov.cy/product-information/1121)** | 3A |
 | Апельсиновый сок 1L | **[€1.68](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
 | Кока-Кола 1L ×2 | **[€2.35](https://www.e-kalathi.gov.cy/product-information/2199)** | Coca Cola |
