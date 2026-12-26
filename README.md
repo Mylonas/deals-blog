@@ -382,3 +382,13 @@ Shows trending Cyprus news headlines categorised by deal type (fuel, food, trave
 ---
 
 *Built with Next.js 16 · Deployed on Cloudflare Pages · Data from Cyprus government sources*
+
+## Dependency updates
+
+Dependabot opens PRs weekly (minor and patch updates grouped). CI merges a patch
+or minor PR itself once the checks pass on that commit; major updates wait for a
+person. A PR that changes workflow files may also have to be merged by hand.
+
+A merge made with `GITHUB_TOKEN` does not trigger `deploy.yml`. It goes live with
+the next data workflow that dispatches a deploy or the next push to `master`; to
+deploy at once run `gh workflow run deploy.yml --ref master`.
