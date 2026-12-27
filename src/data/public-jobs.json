@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "2026-12-27T05:30:09.227Z",
+  "fetchedAt": "2026-12-27T05:33:54.143Z",
   "count": 34,
   "notStatedCount": 3,
   "sources": [
     {
-      "id": "psc",
-      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
-      "found": 5,
-      "count": 5,
+      "id": "eey",
+      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -18,10 +18,17 @@
       "error": null
     },
     {
-      "id": "defa",
-      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
-      "found": 1,
-      "count": 1,
+      "id": "psc",
+      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "found": 5,
+      "count": 5,
+      "error": null
+    },
+    {
+      "id": "law-office",
+      "name": "Νομική Υπηρεσία της Δημοκρατίας",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -46,17 +53,10 @@
       "error": null
     },
     {
-      "id": "eey",
-      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "law-office",
-      "name": "Νομική Υπηρεσία της Δημοκρατίας",
-      "found": 0,
-      "count": 0,
+      "id": "defa",
+      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
+      "found": 1,
+      "count": 1,
       "error": null
     },
     {
@@ -120,13 +120,6 @@
       "blocked": true
     },
     {
-      "id": "cysec",
-      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
-      "found": 3,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "cybc",
       "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
       "found": 0,
@@ -134,9 +127,23 @@
       "error": null
     },
     {
+      "id": "cysec",
+      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
+      "found": 3,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "centralbank",
       "name": "Κεντρική Τράπεζα της Κύπρου",
       "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "kedipes",
+      "name": "ΚΕΔΙΠΕΣ",
+      "found": 1,
       "count": 0,
       "error": null
     },
@@ -149,23 +156,16 @@
       "error": null
     },
     {
-      "id": "onek",
-      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "found": 16,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "kedipes",
-      "name": "ΚΕΔΙΠΕΣ",
-      "found": 1,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "cse",
       "name": "Χρηματιστήριο Αξιών Κύπρου",
       "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "onek",
+      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
+      "found": 16,
       "count": 0,
       "error": null
     },
@@ -192,16 +192,16 @@
       "error": null
     },
     {
-      "id": "nba",
-      "name": "Εθνική Αρχή Στοιχημάτων",
-      "found": 13,
+      "id": "cys",
+      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "cys",
-      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
-      "found": 0,
+      "id": "nba",
+      "name": "Εθνική Αρχή Στοιχημάτων",
+      "found": 13,
       "count": 0,
       "error": null
     },
@@ -241,10 +241,10 @@
       "error": null
     },
     {
-      "id": "ucm",
-      "name": "Ένωση Δήμων Κύπρου",
-      "found": 14,
-      "count": 0,
+      "id": "cyi",
+      "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
+      "found": 35,
+      "count": 9,
       "error": null
     },
     {
@@ -255,10 +255,10 @@
       "error": null
     },
     {
-      "id": "cyi",
-      "name": "Ινστιτούτο Κύπρου (The Cyprus Institute)",
-      "found": 35,
-      "count": 9,
+      "id": "ucm",
+      "name": "Ένωση Δήμων Κύπρου",
+      "found": 14,
+      "count": 0,
       "error": null
     },
     {
@@ -269,11 +269,19 @@
       "error": null
     },
     {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
-      "found": 0,
+      "id": "govcy",
+      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
+      "found": 1,
       "count": 0,
       "error": null
+    },
+    {
+      "id": "eoa-lefkosias",
+      "name": "ΕΟΑ Λευκωσίας",
+      "found": 0,
+      "count": 2,
+      "error": null,
+      "carriedForward": true
     },
     {
       "id": "eoa-lemesou",
@@ -283,15 +291,15 @@
       "error": null
     },
     {
-      "id": "govcy",
-      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
-      "found": 1,
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
       "found": 0,
       "count": 0,
       "error": null
@@ -326,13 +334,6 @@
       "error": null
     },
     {
-      "id": "cyens",
-      "name": "CYENS Centre of Excellence",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-notias-lefkosias",
       "name": "Δήμος Νότιας Λευκωσίας-Ιδαλίου",
       "found": 0,
@@ -344,6 +345,13 @@
       "name": "Δήμος Λεμεσού",
       "found": 3,
       "count": 1,
+      "error": null
+    },
+    {
+      "id": "cyens",
+      "name": "CYENS Centre of Excellence",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -368,16 +376,16 @@
       "error": null
     },
     {
-      "id": "dimos-larnakas",
-      "name": "Δήμος Λάρνακας",
-      "found": 0,
+      "id": "dimos-dytikis-lemesou",
+      "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
+      "found": 7,
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-dytikis-lemesou",
-      "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
-      "found": 7,
+      "id": "dimos-larnakas",
+      "name": "Δήμος Λάρνακας",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -403,6 +411,21 @@
       "error": null
     },
     {
+      "id": "hio",
+      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
+      "found": 0,
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
+      "blocked": true
+    },
+    {
+      "id": "dimos-lakatamias",
+      "name": "Δήμος Λακατάμειας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "dimos-akama",
       "name": "Δήμος Ακάμα (Πέγεια)",
       "found": 22,
@@ -424,16 +447,16 @@
       "error": null
     },
     {
-      "id": "dimos-ammochostou",
-      "name": "Δήμος Παραλιμνίου-Δερύνειας",
-      "found": 30,
-      "count": 0,
+      "id": "dimos-agias-napas",
+      "name": "Δήμος Αγίας Νάπας",
+      "found": 11,
+      "count": 1,
       "error": null
     },
     {
-      "id": "dimos-lakatamias",
-      "name": "Δήμος Λακατάμειας",
-      "found": 0,
+      "id": "dimos-ammochostou",
+      "name": "Δήμος Παραλιμνίου-Δερύνειας",
+      "found": 30,
       "count": 0,
       "error": null
     },
@@ -457,27 +480,6 @@
       "name": "Δήμος Αραδίππου",
       "found": 0,
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "hio",
-      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
-      "found": 5,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eoa-lefkosias",
-      "name": "ΕΟΑ Λευκωσίας",
-      "found": 43,
-      "count": 2,
-      "error": null
-    },
-    {
-      "id": "dimos-agias-napas",
-      "name": "Δήμος Αγίας Νάπας",
-      "found": 11,
-      "count": 1,
       "error": null
     }
   ],
@@ -633,7 +635,8 @@
       "deadlineFrom": "pdf",
       "scale": "A13",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf"
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-anwterou-dioikitikou-leitourgou.pdf",
+      "carriedForward": true
     },
     {
       "id": "f24ac60a3eaa",
@@ -660,7 +663,8 @@
       "deadlineFrom": "pdf",
       "scale": "A9–A12",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf"
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf",
+      "carriedForward": true
     },
     {
       "id": "61bca8bbe210",
