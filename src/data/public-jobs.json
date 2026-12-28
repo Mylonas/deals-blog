@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2026-12-27T05:32:31.711Z",
+  "fetchedAt": "2026-12-28T05:32:30.074Z",
   "count": 34,
   "notStatedCount": 4,
   "sources": [
-    {
-      "id": "psc",
-      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
-      "found": 5,
-      "count": 5,
-      "error": null
-    },
     {
       "id": "cna",
       "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
       "found": 6,
       "count": 0,
+      "error": null
+    },
+    {
+      "id": "psc",
+      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "found": 5,
+      "count": 5,
       "error": null
     },
     {
@@ -67,17 +67,17 @@
       "error": null
     },
     {
-      "id": "ocecpr",
-      "name": "ΓΕΡΗΕΤ (Επίτροπος Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων)",
-      "found": 13,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "defa",
       "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
       "found": 1,
       "count": 1,
+      "error": null
+    },
+    {
+      "id": "ocecpr",
+      "name": "ΓΕΡΗΕΤ (Επίτροπος Ρυθμίσεως Ηλεκτρονικών Επικοινωνιών και Ταχυδρομείων)",
+      "found": 13,
+      "count": 0,
       "error": null
     },
     {
@@ -103,14 +103,6 @@
       "blocked": true
     },
     {
-      "id": "crta",
-      "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
-      "found": 0,
-      "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\n",
-      "blocked": true
-    },
-    {
       "id": "thoc",
       "name": "ΘΟΚ (Θεατρικός Οργανισμός Κύπρου)",
       "found": 8,
@@ -118,11 +110,12 @@
       "error": null
     },
     {
-      "id": "cybc",
-      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
+      "id": "crta",
+      "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
       "found": 0,
       "count": 0,
-      "error": null
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\n",
+      "blocked": true
     },
     {
       "id": "cysec",
@@ -132,8 +125,8 @@
       "error": null
     },
     {
-      "id": "centralbank",
-      "name": "Κεντρική Τράπεζα της Κύπρου",
+      "id": "cybc",
+      "name": "ΡΙΚ (Ραδιοφωνικό Ίδρυμα Κύπρου)",
       "found": 0,
       "count": 0,
       "error": null
@@ -146,16 +139,16 @@
       "error": null
     },
     {
-      "id": "kedipes",
-      "name": "ΚΕΔΙΠΕΣ",
-      "found": 1,
+      "id": "centralbank",
+      "name": "Κεντρική Τράπεζα της Κύπρου",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "cse",
-      "name": "Χρηματιστήριο Αξιών Κύπρου",
-      "found": 0,
+      "id": "kedipes",
+      "name": "ΚΕΔΙΠΕΣ",
+      "found": 1,
       "count": 0,
       "error": null
     },
@@ -165,6 +158,13 @@
       "found": 30,
       "count": 0,
       "notStated": 1,
+      "error": null
+    },
+    {
+      "id": "cse",
+      "name": "Χρηματιστήριο Αξιών Κύπρου",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -197,16 +197,16 @@
       "error": null
     },
     {
-      "id": "cys",
-      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
-      "found": 0,
+      "id": "research",
+      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
+      "found": 5,
       "count": 0,
       "error": null
     },
     {
-      "id": "research",
-      "name": "ΙδΕΚ (Ίδρυμα Έρευνας και Καινοτομίας)",
-      "found": 5,
+      "id": "cys",
+      "name": "CYS (Κυπριακός Οργανισμός Τυποποίησης)",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -267,10 +267,10 @@
       "error": null
     },
     {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
-      "found": 0,
-      "count": 0,
+      "id": "eoa-lefkosias",
+      "name": "ΕΟΑ Λευκωσίας",
+      "found": 43,
+      "count": 2,
       "error": null
     },
     {
@@ -281,10 +281,17 @@
       "error": null
     },
     {
-      "id": "eoa-lefkosias",
-      "name": "ΕΟΑ Λευκωσίας",
-      "found": 43,
-      "count": 2,
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "cmmi",
+      "name": "Cyprus Marine and Maritime Institute",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -298,13 +305,6 @@
       "id": "eoa-larnakas",
       "name": "ΕΟΑ Λάρνακας",
       "found": 46,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "cmmi",
-      "name": "Cyprus Marine and Maritime Institute",
-      "found": 0,
       "count": 0,
       "error": null
     },
@@ -380,6 +380,14 @@
       "error": null
     },
     {
+      "id": "dimos-larnakas",
+      "name": "Δήμος Λάρνακας",
+      "found": 41,
+      "count": 0,
+      "notStated": 1,
+      "error": null
+    },
+    {
       "id": "cyens",
       "name": "CYENS Centre of Excellence",
       "found": 0,
@@ -391,14 +399,6 @@
       "name": "Δήμος Λευκάρων",
       "found": 0,
       "count": 0,
-      "error": null
-    },
-    {
-      "id": "dimos-larnakas",
-      "name": "Δήμος Λάρνακας",
-      "found": 41,
-      "count": 0,
-      "notStated": 1,
       "error": null
     },
     {
@@ -416,9 +416,9 @@
       "error": null
     },
     {
-      "id": "dimos-akama",
-      "name": "Δήμος Ακάμα (Πέγεια)",
-      "found": 22,
+      "id": "dimos-lakatamias",
+      "name": "Δήμος Λακατάμειας",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -430,9 +430,16 @@
       "error": null
     },
     {
-      "id": "dimos-lakatamias",
-      "name": "Δήμος Λακατάμειας",
-      "found": 0,
+      "id": "dimos-akama",
+      "name": "Δήμος Ακάμα (Πέγεια)",
+      "found": 22,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-athienou",
+      "name": "Δήμος Αθηένου",
+      "found": 27,
       "count": 0,
       "error": null
     },
@@ -441,13 +448,6 @@
       "name": "Δήμος Αγίας Νάπας",
       "found": 11,
       "count": 1,
-      "error": null
-    },
-    {
-      "id": "dimos-athienou",
-      "name": "Δήμος Αθηένου",
-      "found": 27,
-      "count": 0,
       "error": null
     },
     {
