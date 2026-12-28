@@ -2,7 +2,7 @@
 hidden: true
 title: "Мониторинг цен в супермаркетах — 10 основных продуктов"
 date: "2026-06-28"
-updated: "2026-12-27"
+updated: "2026-12-28"
 category: "Еда и напитки"
 summary: "Актуальные цены на 10 базовых товаров во всех крупных супермаркетах Кипра. Обновляется 4 раза в день с официального портала e-kalathi.gov.cy."
 pinned: false
@@ -12,17 +12,17 @@ pinned: false
 
 <!-- PRICES_START -->
 
-> Обновлено 27 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
+> Обновлено 28 December 2026 | Source: [e-kalathi.gov.cy](https://www.e-kalathi.gov.cy)
 
 | Продукт | Мин. цена | Бренд |
 |---------|---------|--------|
-| Свежее молоко 1L | **[€1.37](https://www.e-kalathi.gov.cy/product-information/30)** | Charalambides |
+| Свежее молоко 1L | **[€1.37](https://www.e-kalathi.gov.cy/product-information/34)** | Charalambides |
 | Яйца | **[€3.89](https://www.e-kalathi.gov.cy/product-information/413)** | Nikiforou |
 | Халлуми 200г | **[€1.79](https://www.e-kalathi.gov.cy/product-information/254)** | Charalambides Christis |
 | Спагетти 500г | **[€0.89](https://www.e-kalathi.gov.cy/product-information/1069)** | Mitsides |
 | Оливковое масло 1L | **[€3.84](https://www.e-kalathi.gov.cy/product-information/904)** | Despina |
 | Вода 1.5L ×6 | **[€1.99](https://www.e-kalathi.gov.cy/product-information/2077)** | Kykkos |
-| Йогурт 450г | **[€1.84](https://www.e-kalathi.gov.cy/product-information/298)** | Charalambides Christis |
+| Йогурт 450г | **[€3.15](https://www.e-kalathi.gov.cy/product-information/304)** | Charalambides Christis |
 | Рис 1кг | **[€2.29](https://www.e-kalathi.gov.cy/product-information/1121)** | 3A |
 | Апельсиновый сок 1L | **[€1.68](https://www.e-kalathi.gov.cy/product-information/2137)** | Kean |
 | Кока-Кола 1L ×2 | **[€2.35](https://www.e-kalathi.gov.cy/product-information/2199)** | Coca Cola |
