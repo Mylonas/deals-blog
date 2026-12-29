@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-28T05:50:46.882Z",
+  "updatedAt": "2026-12-29T05:51:06.260Z",
   "sources": {
     "wolt": "2026-12-27T20:54:40.965Z",
     "bolt": "2026-12-28T01:55:26.510Z",
-    "foody": "2026-12-28T05:50:46.877Z"
+    "foody": "2026-12-29T05:51:06.255Z"
   },
   "cities": [
     {
@@ -3806,10 +3806,10 @@
           "prices": {
             "porkchop": 12,
             "souvlaki": 7.5,
-            "mix": 7.5,
             "souvlakiLarge": 8.5,
             "mixLarge": 8.5,
             "chicken": 7.5,
+            "mix": 7.5,
             "chickenLarge": 8.5
           },
           "source": "foody",
@@ -3838,14 +3838,6 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "mix": {
-              "name": "Pork Mix Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 7.5,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlakiLarge": {
               "name": "Pork Souvlaki Cypriot Pita Large",
               "cat": "Popular",
@@ -3870,6 +3862,14 @@
               "tier": "cypriot",
               "source": "foody"
             },
+            "mix": {
+              "name": "Pork Mix Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
             "chickenLarge": {
               "name": "Chicken Souvlaki Cypriot Pita Large",
               "cat": "Popular",
@@ -3885,10 +3885,10 @@
           "priceSources": {
             "porkchop": "foody",
             "souvlaki": "foody",
-            "mix": "foody",
             "souvlakiLarge": "foody",
             "mixLarge": "foody",
             "chicken": "foody",
+            "mix": "foody",
             "chickenLarge": "foody"
           }
         },
@@ -4071,7 +4071,7 @@
           "items": {
             "porkchop": {
               "name": "Grilled Pork Chop 500g Portion",
-              "cat": "Popular",
+              "cat": "Grill Meals",
               "desc": "",
               "price": 13,
               "source": "foody"
@@ -4118,7 +4118,7 @@
             },
             "chickenLarge": {
               "name": "Chicken Souvlaki Cypriot Pita Large",
-              "cat": "Grill Meals",
+              "cat": "Popular",
               "desc": "Parsley, cabbage, tomato, cucumber, onion",
               "price": 8.5,
               "tier": "cypriot",
@@ -4838,7 +4838,7 @@
             },
             "souvlaki": {
               "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Cypriot Pitta",
+              "cat": "Popular",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 7.8,
               "tier": "cypriot",
@@ -6447,7 +6447,7 @@
             },
             "chicken": {
               "name": "Chicken souvlaki Cypriot pita",
-              "cat": "Cypriot pita",
+              "cat": "Popular",
               "desc": "The standard pie contains 3 wedges & the enriched one 4 wedges.",
               "price": 9,
               "tier": "cypriot",
@@ -6536,8 +6536,8 @@
           "lng": 33.422422,
           "prices": {
             "souvlaki": 8,
-            "mix": 9,
-            "chicken": 8
+            "chicken": 8,
+            "mix": 9
           },
           "source": "foody",
           "hours": {
@@ -6558,19 +6558,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
+            "chicken": {
+              "name": "Chicken souvlaki in Cypriot pita",
+              "cat": "Popular",
+              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
             "mix": {
               "name": "Pork souvlaki & sheftalia in Cypriot pita",
               "cat": "Cypriot pita",
               "desc": "Pork souvlaki & sheftalia in Cypriot pita with the ingredients of your choice",
               "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
-            "chicken": {
-              "name": "Chicken souvlaki in Cypriot pita",
-              "cat": "Cypriot pita",
-              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
-              "price": 8,
               "tier": "cypriot",
               "source": "foody"
             }
@@ -6580,8 +6580,8 @@
           ],
           "priceSources": {
             "souvlaki": "foody",
-            "mix": "foody",
-            "chicken": "foody"
+            "chicken": "foody",
+            "mix": "foody"
           }
         },
         {
@@ -6591,6 +6591,7 @@
           "lat": 35.091378,
           "lng": 33.379726,
           "prices": {
+            "porkchop": 14,
             "souvlaki": 8,
             "mix": 8,
             "chicken": 8.5
@@ -6606,6 +6607,13 @@
             "Saturday": "18:00-22:00"
           },
           "items": {
+            "porkchop": {
+              "name": "Pork Chop Portion",
+              "cat": "Popular",
+              "desc": "Portion",
+              "price": 14,
+              "source": "foody"
+            },
             "souvlaki": {
               "name": "Pork Souvlaki Cypriot Pita",
               "cat": "Popular",
@@ -6635,6 +6643,7 @@
             "foody"
           ],
           "priceSources": {
+            "porkchop": "foody",
             "souvlaki": "foody",
             "mix": "foody",
             "chicken": "foody"
@@ -6831,7 +6840,7 @@
           "source": "foody",
           "hours": {
             "Sunday": "17:47-23:00",
-            "Monday": "17:05-22:15",
+            "Monday": "18:00-22:15",
             "Tuesday": "17:00-22:30",
             "Wednesday": "17:00-22:30",
             "Thursday": "closed",
@@ -7056,8 +7065,8 @@
           "lat": 35.122417,
           "lng": 33.298134,
           "prices": {
-            "souvlaki": 8,
             "mix": 8,
+            "souvlaki": 8,
             "chicken": 9.5
           },
           "source": "foody",
@@ -7071,18 +7080,18 @@
             "Saturday": "18:00-22:30"
           },
           "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Pork Mix Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 8,
               "tier": "cypriot",
               "source": "foody"
@@ -7100,8 +7109,8 @@
             "foody"
           ],
           "priceSources": {
-            "souvlaki": "foody",
             "mix": "foody",
+            "souvlaki": "foody",
             "chicken": "foody"
           }
         },
@@ -7112,8 +7121,8 @@
           "lat": 35.08102,
           "lng": 33.327583,
           "prices": {
-            "mix": 8,
             "souvlaki": 8,
+            "mix": 8,
             "chicken": 8.5
           },
           "source": "foody",
@@ -7127,18 +7136,18 @@
             "Saturday": "17:30-22:00"
           },
           "items": {
-            "mix": {
-              "name": "Pork Mix Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "The regular pita includes 1 skewer and 4 sheftalia and the large one 2 skewers and 4 sheftalia",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlaki": {
               "name": "Pork Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "Regular pita includes 2 skewers and large 3 skewers",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Pork Mix Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "The regular pita includes 1 skewer and 4 sheftalia and the large one 2 skewers and 4 sheftalia",
               "price": 8,
               "tier": "cypriot",
               "source": "foody"
@@ -7156,8 +7165,8 @@
             "foody"
           ],
           "priceSources": {
-            "mix": "foody",
             "souvlaki": "foody",
+            "mix": "foody",
             "chicken": "foody"
           }
         },
@@ -7168,8 +7177,8 @@
           "lat": 35.168222,
           "lng": 33.317817,
           "prices": {
-            "souvlaki": 8,
             "mix": 8,
+            "souvlaki": 8,
             "chicken": 9
           },
           "source": "foody",
@@ -7183,18 +7192,18 @@
             "Saturday": "18:00-21:00"
           },
           "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Regular pita includes 3 skewers and large pita 4 skewers",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Pork Mix Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "The regular pie contains 2 skewers and 2 sheftalies and the enhanced one 3 skewers and 2 sheftalies",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Regular pita includes 3 skewers and large pita 4 skewers",
               "price": 8,
               "tier": "cypriot",
               "source": "foody"
@@ -7212,8 +7221,8 @@
             "foody"
           ],
           "priceSources": {
-            "souvlaki": "foody",
             "mix": "foody",
+            "souvlaki": "foody",
             "chicken": "foody"
           }
         },
@@ -7553,8 +7562,8 @@
           "lng": 33.423256,
           "prices": {
             "souvlaki": 8,
-            "chicken": 9,
             "mix": 8,
+            "chicken": 9,
             "souvlakiLarge": 9,
             "chickenLarge": 10,
             "mixLarge": 9
@@ -7578,19 +7587,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "chicken": {
-              "name": "Alexis Chicken Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "3 chicken souvlaki skewers",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Pork Mix Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "Cypriot pita includes 2 skewers of pork souvlaki and 3 sheftalia and the large includes 3 skewers and 3 sheftalia",
               "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Alexis Chicken Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "3 chicken souvlaki skewers",
+              "price": 9,
               "tier": "cypriot",
               "source": "foody"
             },
@@ -7624,8 +7633,8 @@
           ],
           "priceSources": {
             "souvlaki": "foody",
-            "chicken": "foody",
             "mix": "foody",
+            "chicken": "foody",
             "souvlakiLarge": "foody",
             "chickenLarge": "foody",
             "mixLarge": "foody"
@@ -7641,9 +7650,9 @@
             "porkchop": 15,
             "souvlaki": 8,
             "mixLarge": 9,
+            "mix": 8,
             "souvlakiLarge": 9,
             "chicken": 9,
-            "mix": 8,
             "chickenLarge": 10
           },
           "source": "foody",
@@ -7680,6 +7689,14 @@
               "tier": "cypriot",
               "source": "foody"
             },
+            "mix": {
+              "name": "Pork Mix Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
             "souvlakiLarge": {
               "name": "Pork Souvlaki Cypriot Pita Large",
               "cat": "Popular",
@@ -7690,17 +7707,9 @@
             },
             "chicken": {
               "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Popular",
+              "cat": "Grill Meals",
               "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
-            "mix": {
-              "name": "Pork Mix Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 8,
               "tier": "cypriot",
               "source": "foody"
             },
@@ -7720,9 +7729,9 @@
             "porkchop": "foody",
             "souvlaki": "foody",
             "mixLarge": "foody",
+            "mix": "foody",
             "souvlakiLarge": "foody",
             "chicken": "foody",
-            "mix": "foody",
             "chickenLarge": "foody"
           }
         },
@@ -9516,8 +9525,8 @@
           "lng": 33.200371,
           "prices": {
             "porkchop": 14,
-            "mix": 9,
             "souvlaki": 9,
+            "mix": 9,
             "chicken": 10
           },
           "source": "foody",
@@ -9538,18 +9547,18 @@
               "price": 14,
               "source": "foody"
             },
-            "mix": {
-              "name": "Mix pork in Cypriot pita",
-              "cat": "Popular",
-              "desc": "Cypriot Pita Mix - Pork with Ingredients of Your Choice",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlaki": {
               "name": "Pork skewer in Cypriot pita",
               "cat": "Popular",
               "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Mix pork in Cypriot pita",
+              "cat": "Popular",
+              "desc": "Cypriot Pita Mix - Pork with Ingredients of Your Choice",
               "price": 9,
               "tier": "cypriot",
               "source": "foody"
@@ -9568,8 +9577,8 @@
           ],
           "priceSources": {
             "porkchop": "foody",
-            "mix": "foody",
             "souvlaki": "foody",
+            "mix": "foody",
             "chicken": "foody"
           }
         },
@@ -9580,8 +9589,8 @@
           "lat": 35.177655,
           "lng": 33.334386,
           "prices": {
-            "mix": 9,
             "souvlaki": 9,
+            "mix": 9,
             "chicken": 9.5
           },
           "source": "foody",
@@ -9595,18 +9604,18 @@
             "Saturday": "18:30-22:00"
           },
           "items": {
-            "mix": {
-              "name": "Pork Mix Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlaki": {
               "name": "Pork Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Pork Mix Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
               "price": 9,
               "tier": "cypriot",
               "source": "foody"
@@ -9624,8 +9633,8 @@
             "foody"
           ],
           "priceSources": {
-            "mix": "foody",
             "souvlaki": "foody",
+            "mix": "foody",
             "chicken": "foody"
           }
         },
@@ -12079,10 +12088,10 @@
             "porkchop": 15,
             "mix": 7,
             "souvlaki": 7,
-            "mixLarge": 9,
             "souvlakiLarge": 9,
             "chicken": 7,
-            "chickenLarge": 9
+            "chickenLarge": 9,
+            "mixLarge": 9
           },
           "source": "foody",
           "hours": {
@@ -12118,14 +12127,6 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "mixLarge": {
-              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
-              "cat": "Popular",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlakiLarge": {
               "name": "Pork Souvlaki Cypriot Pita Large",
               "cat": "Grill Meals",
@@ -12149,6 +12150,14 @@
               "price": 9,
               "tier": "cypriot",
               "source": "foody"
+            },
+            "mixLarge": {
+              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
+              "cat": "Grill Meals",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
             }
           },
           "platforms": [
@@ -12158,10 +12167,10 @@
             "porkchop": "foody",
             "mix": "foody",
             "souvlaki": "foody",
-            "mixLarge": "foody",
             "souvlakiLarge": "foody",
             "chicken": "foody",
-            "chickenLarge": "foody"
+            "chickenLarge": "foody",
+            "mixLarge": "foody"
           }
         },
         {
@@ -12831,7 +12840,7 @@
             },
             "souvlaki": {
               "name": "Pork souvlaki Cypriot pita",
-              "cat": "Popular",
+              "cat": "Cypriot pita",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 7.5,
               "tier": "cypriot",
@@ -12923,8 +12932,8 @@
             "mix": 7.5,
             "souvlakiLarge": 10,
             "chicken": 8,
-            "mixLarge": 10,
-            "chickenLarge": 10
+            "chickenLarge": 10,
+            "mixLarge": 10
           },
           "source": "foody",
           "hours": {
@@ -12969,18 +12978,18 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "mixLarge": {
-              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
-              "cat": "Popular",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 10,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "chickenLarge": {
               "name": "Chicken Souvlaki Cypriot Pita Large",
               "cat": "Cypriot Pitta",
               "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 10,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mixLarge": {
+              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
+              "cat": "Cypriot Pitta",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
               "price": 10,
               "tier": "cypriot",
               "source": "foody"
@@ -12994,8 +13003,8 @@
             "mix": "foody",
             "souvlakiLarge": "foody",
             "chicken": "foody",
-            "mixLarge": "foody",
-            "chickenLarge": "foody"
+            "chickenLarge": "foody",
+            "mixLarge": "foody"
           }
         },
         {
@@ -13102,8 +13111,8 @@
           "prices": {
             "porkchop": 15,
             "souvlaki": 7.5,
-            "souvlakiLarge": 9,
             "chicken": 8,
+            "souvlakiLarge": 9,
             "mixLarge": 9,
             "mix": 7.5,
             "chickenLarge": 9.5
@@ -13134,19 +13143,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot Pita Large",
-              "cat": "Popular",
-              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "chicken": {
               "name": "Chicken Souvlaki Cypriot Pita Regular",
               "cat": "Popular",
               "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita Large",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 9,
               "tier": "cypriot",
               "source": "foody"
             },
@@ -13181,8 +13190,8 @@
           "priceSources": {
             "porkchop": "foody",
             "souvlaki": "foody",
-            "souvlakiLarge": "foody",
             "chicken": "foody",
+            "souvlakiLarge": "foody",
             "mixLarge": "foody",
             "mix": "foody",
             "chickenLarge": "foody"
@@ -14465,7 +14474,7 @@
             },
             "chicken": {
               "name": "Chicken Souvlaki in Cypriot Pita",
-              "cat": "Popular",
+              "cat": "Cypriot pita",
               "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
               "price": 8,
               "tier": "cypriot",
@@ -14666,8 +14675,8 @@
           "lat": 34.662543,
           "lng": 33.014387,
           "prices": {
-            "souvlaki": 8,
             "mix": 8,
+            "souvlaki": 8,
             "chicken": 8
           },
           "source": "foody",
@@ -14681,18 +14690,18 @@
             "Saturday": "17:30-23:00"
           },
           "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Regular pita includes 2 skewers and large 3 skewers and the portion includes 3 skewers",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Pork Mix Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "The regular pie contains 1 chisel and 3 spoonfuls, the enhanced one 2 chisels and 3 spoonfuls, the portion 2 chisels and 3 spoonfuls",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Regular pita includes 2 skewers and large 3 skewers and the portion includes 3 skewers",
               "price": 8,
               "tier": "cypriot",
               "source": "foody"
@@ -14710,8 +14719,8 @@
             "foody"
           ],
           "priceSources": {
-            "souvlaki": "foody",
             "mix": "foody",
+            "souvlaki": "foody",
             "chicken": "foody"
           }
         },
@@ -14796,7 +14805,7 @@
           "items": {
             "porkchop": {
               "name": "Pork Chop 650g Portion",
-              "cat": "Grilled Portions",
+              "cat": "Popular",
               "desc": "Served with fries and mix salad",
               "price": 15,
               "source": "foody"
@@ -14884,7 +14893,7 @@
             },
             "mix": {
               "name": "Pork Mix Souvlaki Cypriot Pita",
-              "cat": "Popular",
+              "cat": "Cypriot Pitta",
               "desc": "Regular pita contains 1 souvlaki skewer and 2 sheftalia, and large pita contains 2 souvlaki skewers and 2 sheftalia",
               "price": 8,
               "tier": "cypriot",
@@ -15005,8 +15014,8 @@
           "prices": {
             "porkchop": 17,
             "mix": 8,
-            "chicken": 8,
-            "souvlaki": 8
+            "souvlaki": 8,
+            "chicken": 8
           },
           "source": "foody",
           "hours": {
@@ -15034,18 +15043,18 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlaki": {
               "name": "Pork Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 8,
               "tier": "cypriot",
               "source": "foody"
@@ -15057,8 +15066,8 @@
           "priceSources": {
             "porkchop": "foody",
             "mix": "foody",
-            "chicken": "foody",
-            "souvlaki": "foody"
+            "souvlaki": "foody",
+            "chicken": "foody"
           }
         },
         {
@@ -16625,8 +16634,8 @@
           "lat": 34.745857,
           "lng": 33.156143,
           "prices": {
-            "souvlaki": 9,
             "mix": 9,
+            "souvlaki": 9,
             "chicken": 9
           },
           "source": "foody",
@@ -16640,18 +16649,18 @@
             "Saturday": "12:00-22:15"
           },
           "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Pork Souvlaki & Sheftalia Cypriot Pita",
               "cat": "Popular",
               "desc": "",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 9,
               "tier": "cypriot",
               "source": "foody"
@@ -16669,8 +16678,8 @@
             "foody"
           ],
           "priceSources": {
-            "souvlaki": "foody",
             "mix": "foody",
+            "souvlaki": "foody",
             "chicken": "foody"
           }
         },
@@ -16780,8 +16789,8 @@
             "souvlaki": 9,
             "mix": 9,
             "chicken": 9.5,
-            "mixLarge": 11,
             "souvlakiLarge": 11,
+            "mixLarge": 11,
             "chickenLarge": 11.5
           },
           "source": "foody",
@@ -16826,18 +16835,18 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "mixLarge": {
-              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
-              "cat": "Popular",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 11,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlakiLarge": {
               "name": "Pork Souvlaki Cypriot Pita Large",
               "cat": "Popular",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 11,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mixLarge": {
+              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
+              "cat": "Popular",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
               "price": 11,
               "tier": "cypriot",
               "source": "foody"
@@ -16859,8 +16868,8 @@
             "souvlaki": "foody",
             "mix": "foody",
             "chicken": "foody",
-            "mixLarge": "foody",
             "souvlakiLarge": "foody",
+            "mixLarge": "foody",
             "chickenLarge": "foody"
           }
         },
@@ -18117,6 +18126,81 @@
           }
         },
         {
+          "name": "Psistaria Mavris",
+          "slug": "psistaria-mayris",
+          "url": "https://www.foody.com.cy/delivery/larnaka/psistaria-mayris",
+          "lat": 34.929306,
+          "lng": 33.636959,
+          "prices": {
+            "porkchop": 7,
+            "souvlaki": 7,
+            "souvlakiLarge": 8,
+            "chicken": 7,
+            "chickenLarge": 8
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "11:00-15:00",
+            "Tuesday": "11:00-15:00",
+            "Wednesday": "11:00-15:00",
+            "Thursday": "11:00-15:00",
+            "Friday": "11:00-15:00",
+            "Saturday": "11:00-15:00"
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop Portion",
+              "cat": "Grill Meals",
+              "desc": "With side dish",
+              "price": 7,
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Grill Meals",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita Large",
+              "cat": "Grill Meals",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Grill Meals",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Cypriot Pita Large",
+              "cat": "Grill Meals",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "porkchop": "foody",
+            "souvlaki": "foody",
+            "souvlakiLarge": "foody",
+            "chicken": "foody",
+            "chickenLarge": "foody"
+          }
+        },
+        {
           "name": "Gastroland Multi-Kitchen Project",
           "slug": "gastroland-multi-kitchen-project",
           "url": "https://www.foody.com.cy/delivery/larnaka/gastroland-multi-kitchen-project",
@@ -18567,6 +18651,52 @@
           }
         },
         {
+          "name": "Road Food & Grill",
+          "slug": "road-food-kai-grill-2000813310",
+          "url": "https://www.foody.com.cy/delivery/larnaka/road-food-kai-grill-2000813310",
+          "lat": 34.93011,
+          "lng": 33.575815,
+          "prices": {
+            "souvlaki": 7.5,
+            "chicken": 8.5
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "08:00-15:30",
+            "Tuesday": "08:00-15:30",
+            "Wednesday": "08:00-15:30",
+            "Thursday": "08:00-15:30",
+            "Friday": "08:00-15:30",
+            "Saturday": "08:00-14:30"
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Pork skewer in Cypriot pita",
+              "cat": "Popular",
+              "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "Cypriot pita",
+              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 8.5,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "souvlaki": "foody",
+            "chicken": "foody"
+          }
+        },
+        {
           "name": "Amfitheatro Grill & More",
           "slug": "amfitheatro-grill-kai-more-2000476721",
           "url": "https://www.foody.com.cy/delivery/larnaka/amfitheatro-grill-kai-more-2000476721",
@@ -18631,7 +18761,7 @@
           "prices": {
             "souvlaki": 7.5,
             "chicken": 8,
-            "mix": 7.5
+            "mix": 10
           },
           "source": "foody",
           "hours": {
@@ -18661,10 +18791,10 @@
               "source": "foody"
             },
             "mix": {
-              "name": "Pork Mix Souvlaki Cypriot Pita",
+              "name": "Chicken Mix Souvlaki Cypriot Pita",
               "cat": "Popular",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 7.5,
+              "desc": "Cypriot pita with chicken souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 10,
               "tier": "cypriot",
               "source": "foody"
             }
@@ -19164,8 +19294,8 @@
           "prices": {
             "porkchop": 12,
             "souvlaki": 8,
-            "mix": 9,
-            "chicken": 8.5
+            "chicken": 8.5,
+            "mix": 9
           },
           "source": "foody",
           "hours": {
@@ -19193,19 +19323,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "mix": {
-              "name": "Pork souvlaki & sheftalia in Cypriot pita",
-              "cat": "Popular",
-              "desc": "Pork souvlaki & sheftalia in Cypriot pita with the ingredients of your choice",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "chicken": {
               "name": "Chicken souvlaki in Cypriot pita",
               "cat": "Popular",
               "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
               "price": 8.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Pork souvlaki & sheftalia in Cypriot pita",
+              "cat": "Popular",
+              "desc": "Pork souvlaki & sheftalia in Cypriot pita with the ingredients of your choice",
+              "price": 9,
               "tier": "cypriot",
               "source": "foody"
             }
@@ -19216,8 +19346,8 @@
           "priceSources": {
             "porkchop": "foody",
             "souvlaki": "foody",
-            "mix": "foody",
-            "chicken": "foody"
+            "chicken": "foody",
+            "mix": "foody"
           }
         },
         {
@@ -19485,7 +19615,7 @@
           "items": {
             "souvlaki": {
               "name": "Pork souvlaki Cypriot pita",
-              "cat": "Popular",
+              "cat": "Cypriot pita",
               "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
               "price": 8,
               "tier": "cypriot",
@@ -19684,6 +19814,92 @@
             "chicken": "foody",
             "chickenLarge": "foody",
             "souvlakiLarge": "foody"
+          }
+        },
+        {
+          "name": "Vergi Grill House",
+          "slug": "vergi-grill-house",
+          "url": "https://www.foody.com.cy/delivery/larnaka/vergi-grill-house",
+          "lat": 34.926813,
+          "lng": 33.636079,
+          "prices": {
+            "souvlakiLarge": 9,
+            "mixLarge": 10,
+            "mix": 9,
+            "souvlaki": 8,
+            "chicken": 9,
+            "chickenLarge": 10
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "12:00-22:30",
+            "Monday": "12:00-22:30",
+            "Tuesday": "closed",
+            "Wednesday": "12:00-22:30",
+            "Thursday": "12:00-22:30",
+            "Friday": "12:00-22:30",
+            "Saturday": "12:00-22:30"
+          },
+          "items": {
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita Large",
+              "cat": "Popular",
+              "desc": "3 skewers",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mixLarge": {
+              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
+              "cat": "Popular",
+              "desc": "3 skewers and 2 sheftalia",
+              "price": 10,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Pork Mix Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pitta",
+              "desc": "2 skewers and 2 sheftalia",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "2 skewers",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "2 skewers",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Cypriot Pita Large",
+              "cat": "Cypriot Pitta",
+              "desc": "3 skewers",
+              "price": 10,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "souvlakiLarge": "foody",
+            "mixLarge": "foody",
+            "mix": "foody",
+            "souvlaki": "foody",
+            "chicken": "foody",
+            "chickenLarge": "foody"
           }
         },
         {
@@ -20479,6 +20695,118 @@
           }
         },
         {
+          "name": "Tou Christou to Souvlaki",
+          "slug": "toy-christoy-to-soyvlaki-2000680511",
+          "url": "https://www.foody.com.cy/delivery/larnaka/toy-christoy-to-soyvlaki-2000680511",
+          "lat": 34.952825,
+          "lng": 33.591432,
+          "prices": {
+            "souvlaki": 8.5,
+            "chicken": 8.5,
+            "mix": 8.7
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "closed",
+            "Tuesday": "17:30-21:30",
+            "Wednesday": "17:30-21:30",
+            "Thursday": "17:30-21:30",
+            "Friday": "17:30-21:30",
+            "Saturday": "17:30-21:30"
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Pork souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 8.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 8.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Mix Cypriot Pork",
+              "cat": "Cypriot pita",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 8.7,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "souvlaki": "foody",
+            "chicken": "foody",
+            "mix": "foody"
+          }
+        },
+        {
+          "name": "Souvlakia Pieris",
+          "slug": "soyvlakia-pieris-2000421733",
+          "url": "https://www.foody.com.cy/delivery/larnaka/soyvlakia-pieris-2000421733",
+          "lat": 34.923075,
+          "lng": 33.636541,
+          "prices": {
+            "souvlaki": 8.5,
+            "chicken": 9.5,
+            "mix": 9.5
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "09:00-22:00",
+            "Tuesday": "09:00-22:00",
+            "Wednesday": "09:00-22:00",
+            "Thursday": "09:00-22:00",
+            "Friday": "09:00-22:00",
+            "Saturday": "09:00-22:00"
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Pork souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Cypriot pork skewer pie with the ingredients of your choice. The normal pie contains 3 chisels and the enhanced one contains 4 chisels",
+              "price": 8.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Mix Cypriot Pork",
+              "cat": "Cypriot pita",
+              "desc": "The regular pie contains 2 chisels and 2 ladles and the enhanced 3 chisels and 2 ladles",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "souvlaki": "foody",
+            "chicken": "foody",
+            "mix": "foody"
+          }
+        },
+        {
           "name": "To Xitroullo",
           "slug": "to-ksitroyllo",
           "url": "https://www.foody.com.cy/delivery/larnaka/to-ksitroyllo",
@@ -20486,16 +20814,16 @@
           "lng": 33.622128,
           "prices": {
             "souvlaki": 8.5,
-            "souvlakiLarge": 10.5,
             "chicken": 9,
             "mix": 9,
+            "souvlakiLarge": 10.5,
             "chickenLarge": 11,
             "mixLarge": 11
           },
           "source": "foody",
           "hours": {
             "Sunday": "18:30-22:00",
-            "Monday": "17:00-22:00",
+            "Monday": "18:30-22:00",
             "Tuesday": "17:00-22:00",
             "Wednesday": "17:00-22:00",
             "Thursday": "17:00-22:00",
@@ -20508,14 +20836,6 @@
               "cat": "Popular",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 8.5,
-              "tier": "cypriot",
-              "source": "foody"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot Pita Large",
-              "cat": "Popular",
-              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 10.5,
               "tier": "cypriot",
               "source": "foody"
             },
@@ -20532,6 +20852,14 @@
               "cat": "Popular",
               "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
               "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita Large",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 10.5,
               "tier": "cypriot",
               "source": "foody"
             },
@@ -20557,9 +20885,9 @@
           ],
           "priceSources": {
             "souvlaki": "foody",
-            "souvlakiLarge": "foody",
             "chicken": "foody",
             "mix": "foody",
+            "souvlakiLarge": "foody",
             "chickenLarge": "foody",
             "mixLarge": "foody"
           }
@@ -20572,9 +20900,9 @@
           "lng": 33.631371,
           "prices": {
             "souvlaki": 8.5,
-            "mixLarge": 9.5,
             "souvlakiLarge": 9.5,
             "mix": 8.5,
+            "mixLarge": 9.5,
             "chicken": 9.5,
             "chickenLarge": 10.5
           },
@@ -20597,14 +20925,6 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "mixLarge": {
-              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
-              "cat": "Popular",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlakiLarge": {
               "name": "Pork Souvlaki Cypriot Pita Large",
               "cat": "Popular",
@@ -20618,6 +20938,14 @@
               "cat": "Popular",
               "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
               "price": 8.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mixLarge": {
+              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
+              "cat": "Popular",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 9.5,
               "tier": "cypriot",
               "source": "foody"
             },
@@ -20643,9 +20971,9 @@
           ],
           "priceSources": {
             "souvlaki": "foody",
-            "mixLarge": "foody",
             "souvlakiLarge": "foody",
             "mix": "foody",
+            "mixLarge": "foody",
             "chicken": "foody",
             "chickenLarge": "foody"
           }
@@ -21105,14 +21433,70 @@
           }
         },
         {
+          "name": "MatFood Kebab",
+          "slug": "matfood-kebab-2000471277",
+          "url": "https://www.foody.com.cy/delivery/larnaka/matfood-kebab-2000471277",
+          "lat": 34.869688,
+          "lng": 33.593188,
+          "prices": {
+            "mix": 10,
+            "souvlaki": 9,
+            "chicken": 10
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "12:00-22:00",
+            "Monday": "15:30-22:00",
+            "Tuesday": "15:30-22:00",
+            "Wednesday": "closed",
+            "Thursday": "15:30-22:00",
+            "Friday": "15:30-22:00",
+            "Saturday": "12:00-22:00"
+          },
+          "items": {
+            "mix": {
+              "name": "Pork souvlaki and sheftalia Cypriot pita",
+              "cat": "Popular",
+              "desc": "Pork souvlaki and sheftalia in Cypriot pita with the ingredients of your choice",
+              "price": 10,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 10,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "mix": "foody",
+            "souvlaki": "foody",
+            "chicken": "foody"
+          }
+        },
+        {
           "name": "Souvlakia El Milagro",
           "slug": "soyvlakia-el-milagro",
           "url": "https://www.foody.com.cy/delivery/larnaka/soyvlakia-el-milagro",
           "lat": 34.907543,
           "lng": 33.593403,
           "prices": {
-            "chicken": 9,
             "souvlaki": 9,
+            "chicken": 9,
             "souvlakiLarge": 10,
             "mixLarge": 10,
             "chickenLarge": 10,
@@ -21129,18 +21513,18 @@
             "Saturday": "17:30-22:00"
           },
           "items": {
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Includes 2 skewers of chicken souvlaki",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlaki": {
               "name": "Pork Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "Includes 3 skewers of pork souvlaki",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Includes 2 skewers of chicken souvlaki",
               "price": 9,
               "tier": "cypriot",
               "source": "foody"
@@ -21163,7 +21547,7 @@
             },
             "chickenLarge": {
               "name": "Chicken Souvlaki Cypriot Pita Large",
-              "cat": "Popular",
+              "cat": "Cypriot Pitta",
               "desc": "Includes 3 skewers of chicken souvlaki",
               "price": 10,
               "tier": "cypriot",
@@ -21182,8 +21566,8 @@
             "foody"
           ],
           "priceSources": {
-            "chicken": "foody",
             "souvlaki": "foody",
+            "chicken": "foody",
             "souvlakiLarge": "foody",
             "mixLarge": "foody",
             "chickenLarge": "foody",
