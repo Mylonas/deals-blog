@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-31T05:30:08.739Z",
+  "fetchedAt": "2026-12-31T05:34:46.535Z",
   "count": 33,
-  "notStatedCount": 4,
+  "notStatedCount": 3,
   "sources": [
     {
       "id": "psc",
@@ -11,16 +11,16 @@
       "error": null
     },
     {
-      "id": "dsa",
-      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
-      "found": 12,
+      "id": "eey",
+      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "law-office",
-      "name": "Νομική Υπηρεσία της Δημοκρατίας",
-      "found": 0,
+      "id": "dsa",
+      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
+      "found": 12,
       "count": 0,
       "error": null
     },
@@ -32,6 +32,13 @@
       "error": null
     },
     {
+      "id": "law-office",
+      "name": "Νομική Υπηρεσία της Δημοκρατίας",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "cyta",
       "name": "Cyta (ΑΤΗΚ)",
       "found": 15,
@@ -39,23 +46,9 @@
       "error": null
     },
     {
-      "id": "defa",
-      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
-      "found": 1,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "cpa",
       "name": "Αρχή Λιμένων Κύπρου",
       "found": 2,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eey",
-      "name": "Επιτροπή Εκπαιδευτικής Υπηρεσίας",
-      "found": 0,
       "count": 0,
       "error": null
     },
@@ -73,6 +66,13 @@
       "count": 0,
       "error": null,
       "via": "site→browser"
+    },
+    {
+      "id": "defa",
+      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
+      "found": 1,
+      "count": 0,
+      "error": null
     },
     {
       "id": "ocecpr",
@@ -98,11 +98,12 @@
       "blocked": true
     },
     {
-      "id": "cyada",
-      "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
+      "id": "crta",
+      "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
       "found": 0,
       "count": 0,
-      "error": null
+      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\n",
+      "blocked": true
     },
     {
       "id": "thoc",
@@ -112,9 +113,9 @@
       "error": null
     },
     {
-      "id": "cysec",
-      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
-      "found": 3,
+      "id": "cyada",
+      "name": "Κυπριακός Οργανισμός Αντι-Ντόπινγκ",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -133,25 +134,31 @@
       "error": null
     },
     {
+      "id": "cysec",
+      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
+      "found": 3,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "hfc",
       "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
-      "found": 0,
+      "found": 4,
       "count": 0,
       "notStated": 1,
-      "error": null,
-      "carriedForward": true
+      "error": null
+    },
+    {
+      "id": "kodap",
+      "name": "ΚΟΔΑΠ",
+      "found": 0,
+      "count": 0,
+      "error": null
     },
     {
       "id": "kedipes",
       "name": "ΚΕΔΙΠΕΣ",
       "found": 1,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "onek",
-      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
-      "found": 16,
       "count": 0,
       "error": null
     },
@@ -163,17 +170,9 @@
       "error": null
     },
     {
-      "id": "crta",
-      "name": "Αρχή Ραδιοτηλεόρασης Κύπρου",
-      "found": 0,
-      "count": 0,
-      "error": "fetch failed; browser fallback: page.goto: net::ERR_CERT_DATE_INVALID at https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\nCall log:\n  - navigating to \"https://www.crta.org.cy/index.php/el/%CF%80%CF%81%CE%BF%CE%BA%CE%B7%CF%81%CF%8D%CE%BE%CE%B5%CE%B9%CF%82-%CE%B8%CE%B5%CF%83%CE%B5%CF%89%CE%BD.html\", waiting until \"domcontentloaded\"\n",
-      "blocked": true
-    },
-    {
-      "id": "kodap",
-      "name": "ΚΟΔΑΠ",
-      "found": 0,
+      "id": "onek",
+      "name": "ΟΝΕΚ (Οργανισμός Νεολαίας Κύπρου)",
+      "found": 16,
       "count": 0,
       "error": null
     },
@@ -235,13 +234,6 @@
       "error": null
     },
     {
-      "id": "ucm",
-      "name": "Ένωση Δήμων Κύπρου",
-      "found": 14,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "cing",
       "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "found": 5,
@@ -256,15 +248,15 @@
       "error": null
     },
     {
-      "id": "ucy",
-      "name": "Πανεπιστήμιο Κύπρου",
-      "found": 0,
+      "id": "ucm",
+      "name": "Ένωση Δήμων Κύπρου",
+      "found": 14,
       "count": 0,
       "error": null
     },
     {
-      "id": "ucy-academic",
-      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
+      "id": "ucy",
+      "name": "Πανεπιστήμιο Κύπρου",
       "found": 0,
       "count": 0,
       "error": null
@@ -277,11 +269,27 @@
       "error": null
     },
     {
+      "id": "ucy-academic",
+      "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "eoa-lemesou",
       "name": "ΕΟΑ Λεμεσού",
       "found": 11,
       "count": 1,
       "error": null
+    },
+    {
+      "id": "eoa-lefkosias",
+      "name": "ΕΟΑ Λευκωσίας",
+      "found": 0,
+      "count": 1,
+      "notStated": 1,
+      "error": null,
+      "carriedForward": true
     },
     {
       "id": "cmmi",
@@ -341,9 +349,9 @@
       "error": null
     },
     {
-      "id": "dimos-latsion-geriou",
-      "name": "Δήμος Λατσιών-Γερίου",
-      "found": 13,
+      "id": "dimos-anatolikis-lemesou",
+      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -355,16 +363,16 @@
       "error": null
     },
     {
-      "id": "dimos-anatolikis-lemesou",
-      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
+      "id": "eoa-pafou",
+      "name": "ΕΟΑ Πάφου",
       "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "eoa-pafou",
-      "name": "ΕΟΑ Πάφου",
-      "found": 0,
+      "id": "dimos-dytikis-lemesou",
+      "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
+      "found": 7,
       "count": 0,
       "error": null
     },
@@ -390,9 +398,9 @@
       "error": null
     },
     {
-      "id": "dimos-dytikis-lemesou",
-      "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
-      "found": 7,
+      "id": "dimos-latsion-geriou",
+      "name": "Δήμος Λατσιών-Γερίου",
+      "found": 13,
       "count": 0,
       "error": null
     },
@@ -400,6 +408,13 @@
       "id": "dimos-dromolaxias-meneou",
       "name": "Δήμος Δρομολαξιάς-Μενεού",
       "found": 13,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "dimos-lakatamias",
+      "name": "Δήμος Λακατάμειας",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -425,16 +440,24 @@
       "error": null
     },
     {
-      "id": "dimos-ammochostou",
-      "name": "Δήμος Παραλιμνίου-Δερύνειας",
-      "found": 30,
+      "id": "hio",
+      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
+      "found": 0,
+      "count": 0,
+      "error": "fetch failed; browser fallback: page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.gesy.org.cy/el-gr/hiovacancies\", waiting until \"commit\"\n",
+      "blocked": true
+    },
+    {
+      "id": "dimos-agias-napas",
+      "name": "Δήμος Αγίας Νάπας",
+      "found": 11,
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-lakatamias",
-      "name": "Δήμος Λακατάμειας",
-      "found": 0,
+      "id": "dimos-ammochostou",
+      "name": "Δήμος Παραλιμνίου-Δερύνειας",
+      "found": 30,
       "count": 0,
       "error": null
     },
@@ -443,7 +466,6 @@
       "name": "Δήμος Ανατολικής Πάφου (Γεροσκήπου)",
       "found": 94,
       "count": 0,
-      "notStated": 1,
       "error": null
     },
     {
@@ -457,28 +479,6 @@
       "id": "dimos-aradippou",
       "name": "Δήμος Αραδίππου",
       "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "hio",
-      "name": "ΟΑΥ (Οργανισμός Ασφάλισης Υγείας)",
-      "found": 5,
-      "count": 0,
-      "error": null
-    },
-    {
-      "id": "eoa-lefkosias",
-      "name": "ΕΟΑ Λευκωσίας",
-      "found": 43,
-      "count": 1,
-      "notStated": 1,
-      "error": null
-    },
-    {
-      "id": "dimos-agias-napas",
-      "name": "Δήμος Αγίας Νάπας",
-      "found": 11,
       "count": 0,
       "error": null
     }
@@ -609,7 +609,8 @@
       "deadlineFrom": "pdf",
       "scale": "A9–A12",
       "reviewed": "open",
-      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf"
+      "evidenceUrl": "https://ndlgo.org.cy/wp-content/uploads/2026/11/Prokiriksi-ektelestikou-mixanikou-oximatwn.pdf",
+      "carriedForward": true
     },
     {
       "id": "61bca8bbe210",
@@ -1290,29 +1291,6 @@
   ],
   "notStated": [
     {
-      "id": "c6d5d9e5318b",
-      "sourceId": "dimos-anatolikis-pafou",
-      "employer": "Δήμος Ανατολικής Πάφου (Γεροσκήπου)",
-      "sector": "municipality",
-      "district": "paphos",
-      "title": "ΠΡΟΚΗΡΥΞΗ ΓΙΑ ΤΗΝ ΠΛΗΡΩΣΗ ΔΥΟ (2) ΚΕΝΩΝ ΘΕΣΕΩΝ ΕΡΓΑΤΩΝ ΠΕΡΙΣΥΛΛΟΓΗΣ ΣΚΥΒΑΛΩΝ",
-      "url": "https://ierokipia.org.cy/%cf%80%cf%81%ce%bf%ce%ba%ce%b7%cf%81%cf%85%ce%be%ce%b7-%ce%b3%ce%b9%ce%b1-%cf%84%ce%b7%ce%bd-%cf%80%ce%bb%ce%b7%cf%81%cf%89%cf%83%ce%b7-%ce%b4%cf%85%ce%bf-2-%ce%ba%ce%b5%ce%bd%cf%89%ce%bd-%ce%b8-3/",
-      "published": "2026-11-30",
-      "deadline": null,
-      "reference": null,
-      "locations": [
-        {
-          "name": "Γεροσκήπου",
-          "district": "paphos",
-          "districtName": "Πάφος",
-          "lat": 34.7581,
-          "lon": 32.455
-        }
-      ],
-      "locationFrom": "employer",
-      "scale": "E6–E7"
-    },
-    {
       "id": "1a570a6f65e7",
       "sourceId": "dimos-strovolou",
       "employer": "Δήμος Στροβόλου",
@@ -1354,7 +1332,8 @@
           "lon": 33.3823
         }
       ],
-      "locationFrom": "employer"
+      "locationFrom": "employer",
+      "carriedForward": true
     },
     {
       "id": "55034f263ea3",
@@ -1376,8 +1355,7 @@
           "lon": 33.3823
         }
       ],
-      "locationFrom": "district",
-      "carriedForward": true
+      "locationFrom": "district"
     }
   ]
 }
