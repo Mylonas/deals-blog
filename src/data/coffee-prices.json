@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T20:47:26.046Z",
-  "scrapedAt": "2026-12-31T20:47:25.427Z",
+  "updatedAt": "2026-12-31T22:01:28.896Z",
+  "scrapedAt": "2026-12-10T04:58:19.398Z",
   "note": "Top drinks and Freddo prices scraped monthly via Playwright from Wolt/Foody/Bolt Food Cyprus. topDrinks is empty until the first monthly run.",
   "items": [
     {
@@ -190,7 +190,7 @@
       "type": "chain",
       "singleLocation": false,
       "sources": {
-        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/mikel-coffee-themistokli-dervi",
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/mikel-coffee-ledras",
         "foody": null,
         "bolt": null
       },
@@ -208,8 +208,8 @@
           "popular": false
         },
         {
-          "name": "Mikel Livia Capsules 10pcs",
-          "price": 4.8,
+          "name": "Mikel Capsules Decaf 10pcs",
+          "price": 4.9,
           "platform": "wolt",
           "popular": false
         },
@@ -241,7 +241,7 @@
       "type": "chain",
       "singleLocation": false,
       "sources": {
-        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/caff-nero-elefteria-square",
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/cafe-nero-engomi",
         "foody": null,
         "bolt": "https://food.bolt.eu/en-CY/261-nicosia/p/caffe-nero-nicosia"
       },
@@ -286,14 +286,51 @@
       "type": "chain",
       "singleLocation": false,
       "sources": {
-        "wolt": null,
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/gloriaengomi",
         "foody": "https://www.foody.com.cy/delivery/menu/gloria-jeans-nicosia",
         "bolt": "https://food.bolt.eu/en-CY/261-nicosia/p/44759-gloria-jeans-coffee-mall-of-cyprus"
       },
-      "topDrinks": [],
-      "freddo": null,
+      "topDrinks": [
+        {
+          "name": "Iced Mango Matcha",
+          "price": 5.1,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Iced Matcha Latte",
+          "price": 4.9,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Raspberry Rumble",
+          "price": 4.9,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Sublime Lime",
+          "price": 4.9,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Strawberry Sensation",
+          "price": 4.9,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Freddo Espresso",
+          "price": 3.8,
+          "platform": "wolt",
+          "popular": false
+        }
+      ],
+      "freddo": 3.8,
       "delivery": 3.8,
-      "notes": "Not on Wolt — price unavailable."
+      "notes": "Also on Foody & Bolt Food."
     },
     {
       "cafe": "Second Cup",
@@ -623,7 +660,7 @@
       "type": "chain",
       "singleLocation": false,
       "sources": {
-        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/le-gout-kaimakli",
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/le-gout-geri",
         "foody": null,
         "bolt": null
       },
@@ -642,7 +679,7 @@
         },
         {
           "name": "Iced Latte",
-          "price": 3.03,
+          "price": 3.3,
           "platform": "wolt",
           "popular": false
         },
@@ -871,13 +908,13 @@
       "topDrinks": [
         {
           "name": "Espresso Single",
-          "price": 2,
+          "price": 1.8,
           "platform": "wolt",
           "popular": false
         },
         {
           "name": "Espresso Double",
-          "price": 2.5,
+          "price": 2.3,
           "platform": "wolt",
           "popular": false
         },
@@ -16637,7 +16674,7 @@
     }
   ],
   "sources": {
-    "wolt": "2026-12-31T20:47:25.427Z",
+    "wolt": "2026-12-29T21:03:42.904Z",
     "bolt": "2026-12-29T21:58:06.058Z",
     "foody": "2026-12-31T06:43:56.696Z"
   }
