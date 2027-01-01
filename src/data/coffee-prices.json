@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T21:11:17.118Z",
-  "scrapedAt": "2027-01-01T21:11:16.850Z",
+  "updatedAt": "2027-01-01T22:11:24.296Z",
+  "scrapedAt": "2026-12-10T04:58:19.398Z",
   "note": "Top drinks and Freddo prices scraped monthly via Playwright from Wolt/Foody/Bolt Food Cyprus. topDrinks is empty until the first monthly run.",
   "items": [
     {
@@ -190,7 +190,7 @@
       "type": "chain",
       "singleLocation": false,
       "sources": {
-        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/mikel-coffee-makedonitissa",
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/mikel-coffee-ledras",
         "foody": null,
         "bolt": null
       },
@@ -198,6 +198,18 @@
         {
           "name": "Coffee Beans 1kg",
           "price": 32,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Mikel Aldo Capsules 10pcs",
+          "price": 4.8,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Mikel Capsules Decaf 10pcs",
+          "price": 4.9,
           "platform": "wolt",
           "popular": false
         },
@@ -210,18 +222,6 @@
         {
           "name": "High Roast Coffee Beans (200 g)",
           "price": 9.5,
-          "platform": "wolt",
-          "popular": false
-        },
-        {
-          "name": "High Roast Ground (200 g)",
-          "price": 9.5,
-          "platform": "wolt",
-          "popular": false
-        },
-        {
-          "name": "Water 0.50 l",
-          "price": 0.8,
           "platform": "wolt",
           "popular": false
         },
@@ -241,7 +241,7 @@
       "type": "chain",
       "singleLocation": false,
       "sources": {
-        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/caff-nero-elefteria-square",
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/cafe-nero-engomi",
         "foody": null,
         "bolt": "https://food.bolt.eu/en-CY/261-nicosia/p/caffe-nero-nicosia"
       },
@@ -286,14 +286,51 @@
       "type": "chain",
       "singleLocation": false,
       "sources": {
-        "wolt": null,
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/gloriaengomi",
         "foody": "https://www.foody.com.cy/delivery/menu/gloria-jeans-nicosia",
         "bolt": "https://food.bolt.eu/en-CY/261-nicosia/p/44759-gloria-jeans-coffee-mall-of-cyprus"
       },
-      "topDrinks": [],
-      "freddo": null,
+      "topDrinks": [
+        {
+          "name": "Iced Mango Matcha",
+          "price": 5.1,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Iced Matcha Latte",
+          "price": 4.9,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Raspberry Rumble",
+          "price": 4.9,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Sublime Lime",
+          "price": 4.9,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Strawberry Sensation",
+          "price": 4.9,
+          "platform": "wolt",
+          "popular": false
+        },
+        {
+          "name": "Freddo Espresso",
+          "price": 3.8,
+          "platform": "wolt",
+          "popular": false
+        }
+      ],
+      "freddo": 3.8,
       "delivery": 3.8,
-      "notes": "Not on Wolt — price unavailable."
+      "notes": "Also on Foody & Bolt Food."
     },
     {
       "cafe": "Second Cup",
@@ -609,44 +646,13 @@
       "singleLocation": true,
       "mapsUrl": "https://www.google.com/maps/search/Bakalicom%20Nicosia%20Cyprus",
       "sources": {
-        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/bakalicom",
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/bakalicom-kiosk",
         "foody": null,
         "bolt": null
       },
-      "topDrinks": [
-        {
-          "name": "Freddo Espresso",
-          "price": 2.3,
-          "platform": "wolt",
-          "popular": false
-        },
-        {
-          "name": "Freddo Cappuccino",
-          "price": 2.8,
-          "platform": "wolt",
-          "popular": false
-        },
-        {
-          "name": "Iced Latte",
-          "price": 2.8,
-          "platform": "wolt",
-          "popular": false
-        },
-        {
-          "name": "Iced Americano",
-          "price": 2.3,
-          "platform": "wolt",
-          "popular": false
-        },
-        {
-          "name": "Iced Dark Mocha",
-          "price": 2.8,
-          "platform": "wolt",
-          "popular": false
-        }
-      ],
-      "freddo": 2.3,
-      "delivery": 2.3,
+      "topDrinks": [],
+      "freddo": null,
+      "delivery": null,
       "notes": "Deli-café, Nicosia."
     },
     {
@@ -654,7 +660,7 @@
       "type": "chain",
       "singleLocation": false,
       "sources": {
-        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/le-gout-kaimakli",
+        "wolt": "https://wolt.com/en/cyp/nicosia/restaurant/le-gout-geri",
         "foody": null,
         "bolt": null
       },
@@ -673,7 +679,7 @@
         },
         {
           "name": "Iced Latte",
-          "price": 3.03,
+          "price": 3.3,
           "platform": "wolt",
           "popular": false
         },
@@ -902,13 +908,13 @@
       "topDrinks": [
         {
           "name": "Espresso Single",
-          "price": 2,
+          "price": 1.8,
           "platform": "wolt",
           "popular": false
         },
         {
           "name": "Espresso Double",
-          "price": 2.5,
+          "price": 2.3,
           "platform": "wolt",
           "popular": false
         },
@@ -1075,6 +1081,18 @@
           ]
         },
         {
+          "cafe": "Grano Caffe",
+          "freddo": 2,
+          "address": "Archiepiskopou Makariou III 16, Lakatamia",
+          "lat": 35.1230799,
+          "lng": 33.32055056,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/grano-caffe",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
           "cafe": "The View Cafe",
           "freddo": 2,
           "slug": "the-view-cafe",
@@ -1186,6 +1204,18 @@
           "lat": 35.16095254,
           "lng": 33.37078161,
           "url": "https://wolt.com/en/cyp/nicosia/restaurant/energy-coffee-by-route-66",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Caffè River",
+          "freddo": 2.2,
+          "address": "Kyriakou Matsi 57A",
+          "lat": 35.16851807,
+          "lng": 33.33401489,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/caffe-river",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -1438,18 +1468,6 @@
           ]
         },
         {
-          "cafe": "Bakalicom",
-          "freddo": 2.3,
-          "address": "Archiepiskopou Makariou III 1 1065, Nicosia, Cyprus",
-          "lat": 35.16884524,
-          "lng": 33.35938454,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/bakalicom",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
           "cafe": "Gusto Cafe",
           "freddo": 2.3,
           "slug": "143523-gusto-cafe",
@@ -1646,18 +1664,6 @@
           "freddoSource": "foody",
           "platforms": [
             "foody"
-          ]
-        },
-        {
-          "cafe": "The Farm Coffee Shop",
-          "freddo": 2.4,
-          "address": "Stasikratous 45A",
-          "lat": 35.1651865,
-          "lng": 33.36281021,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/the-farm-coffee-roasters",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
           ]
         },
         {
@@ -5834,24 +5840,24 @@
           ]
         },
         {
-          "cafe": "Loca Cafe & Brunch",
-          "freddo": 2.9,
-          "address": "17 Lemesou Avenue Aglantzia",
-          "lat": 35.15194592,
-          "lng": 33.3747916,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/loca-cafe-brunch",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
           "cafe": "Mikel Coffee Makedonitissa",
           "freddo": 2.9,
           "address": "Markou Drakou 3 Egkomi",
           "lat": 35.16595266,
           "lng": 33.31863704,
           "url": "https://wolt.com/en/cyp/nicosia/restaurant/mikel-coffee-makedonitissa",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Loca Cafe & Brunch",
+          "freddo": 2.9,
+          "address": "17 Lemesou Avenue Aglantzia",
+          "lat": 35.15194592,
+          "lng": 33.3747916,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/loca-cafe-brunch",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -7423,7 +7429,7 @@
         {
           "cafe": "ShishaPuff Cafe",
           "freddo": 2,
-          "address": "Misiaouli & Kavazoglou 102",
+          "address": "Misiaouli & Kavazoglou 102,",
           "lat": 34.6737181,
           "lng": 33.0205524,
           "url": "https://wolt.com/en/cyp/limassol/restaurant/shishapuff-cafe",
@@ -7439,18 +7445,6 @@
           "lat": 34.70532436,
           "lng": 33.0251675,
           "url": "https://wolt.com/en/cyp/limassol/restaurant/love-coffee",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
-          ]
-        },
-        {
-          "cafe": "Coffee Time Cafe",
-          "freddo": 2.2,
-          "address": "25 Archiepiskopou Makariou C",
-          "lat": 34.67565987,
-          "lng": 33.02055686,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/coffee-time-cafe",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -7482,27 +7476,24 @@
         {
           "cafe": "Vendi Papafilippou Ice Cream",
           "freddo": 2.3,
-          "address": "Georgiou Griva Digeni 99, Mesa Geitonia",
-          "lat": 34.69253269,
-          "lng": 33.06322146,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/vendi-papafilippou-ice-cream",
-          "freddoSource": "wolt",
+          "slug": "vendi-papafilippou-ice-cream-2000489738",
+          "url": "https://www.foody.com.cy/delivery/lemesos/vendi-papafilippou-ice-cream-2000489738",
+          "address": null,
+          "lat": 34.69271,
+          "lng": 33.063218,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:30-23:00",
+            "Monday": "07:30-23:00",
+            "Tuesday": "07:30-23:00",
+            "Wednesday": "07:30-23:00",
+            "Thursday": "07:30-23:00",
+            "Friday": "07:30-23:00",
+            "Saturday": "07:30-23:00"
+          },
+          "freddoSource": "foody",
           "platforms": [
-            "wolt",
             "foody"
-          ],
-          "foodyUrl": "https://www.foody.com.cy/delivery/lemesos/vendi-papafilippou-ice-cream-2000489738"
-        },
-        {
-          "cafe": "Bubble Tale Makariou",
-          "freddo": 2.3,
-          "address": "Arch. Makarios III Avenue 198",
-          "lat": 34.68752569,
-          "lng": 33.04524387,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/bubble-tale-makariou",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
           ]
         },
         {
@@ -7621,32 +7612,27 @@
           ]
         },
         {
-          "cafe": "Cafeneio",
-          "freddo": 2.4,
-          "address": "Sofias Vempou 8",
-          "lat": 34.70246773,
-          "lng": 33.03281337,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/cafe-neio",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt",
-            "foody"
-          ],
-          "foodyUrl": "https://www.foody.com.cy/delivery/lemesos/cafeneio"
-        },
-        {
           "cafe": "The Doctor Espresso",
           "freddo": 2.4,
-          "address": "Odos pafou 191, kato polemidia ",
-          "lat": 34.67575455,
-          "lng": 33.0036602,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/the-doctor-espresso",
-          "freddoSource": "wolt",
+          "slug": "the-doctor-espresso",
+          "url": "https://www.foody.com.cy/delivery/lemesos/the-doctor-espresso",
+          "address": null,
+          "lat": 34.675764,
+          "lng": 33.003931,
+          "source": "foody",
+          "hours": {
+            "Sunday": "07:00-15:00",
+            "Monday": "07:00-18:00",
+            "Tuesday": "07:00-18:00",
+            "Wednesday": "07:00-18:00",
+            "Thursday": "07:00-18:00",
+            "Friday": "07:00-18:00",
+            "Saturday": "07:00-15:00"
+          },
+          "freddoSource": "foody",
           "platforms": [
-            "wolt",
             "foody"
-          ],
-          "foodyUrl": "https://www.foody.com.cy/delivery/lemesos/the-doctor-espresso"
+          ]
         },
         {
           "cafe": "Zorbas",
@@ -7695,12 +7681,36 @@
           ]
         },
         {
-          "cafe": "Costadoro Coffee Ypsonas",
+          "cafe": "Coffee Moment Break",
           "freddo": 2.5,
-          "address": "Ilia Kannaourou 8, Ypsonas",
-          "lat": 34.68369166,
-          "lng": 32.9656783,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/costadoro-coffee-ypsonas",
+          "address": "150, Agias Filaxeos",
+          "lat": 34.69325765,
+          "lng": 33.03481441,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/coffee-moment-break",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Caldi Coffee Zakaki",
+          "freddo": 2.5,
+          "address": "Franglinou Rousvelt 199",
+          "lat": 34.66014387,
+          "lng": 33.00816696,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/caldi-zakaki",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Costadoro Coffee Linopetras",
+          "freddo": 2.5,
+          "address": "LEOFOROU GRIVA DIGENI 128",
+          "lat": 34.69156239,
+          "lng": 33.06826486,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/ministop-linopetras",
           "freddoSource": "wolt",
           "platforms": [
             "wolt"
@@ -8445,6 +8455,29 @@
           ]
         },
         {
+          "cafe": "CafeNeio",
+          "freddo": 2.6,
+          "slug": "cafeneio",
+          "url": "https://www.foody.com.cy/delivery/lemesos/cafeneio",
+          "address": null,
+          "lat": 34.702355,
+          "lng": 33.032872,
+          "source": "foody",
+          "hours": {
+            "Sunday": "08:00-19:00",
+            "Monday": "07:30-19:00",
+            "Tuesday": "07:30-19:00",
+            "Wednesday": "07:30-19:00",
+            "Thursday": "07:30-19:00",
+            "Friday": "07:30-19:00",
+            "Saturday": "08:00-19:00"
+          },
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
           "cafe": "Caravan",
           "freddo": 2.6,
           "slug": "caravan",
@@ -9079,6 +9112,78 @@
           ]
         },
         {
+          "cafe": "Clock Café Agias Fylas",
+          "freddo": 2.8,
+          "address": "1st April, Agia Fyla, Bus Stop",
+          "lat": 34.7105871,
+          "lng": 33.0241507,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/clock-cafe-agias-fylas",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Drelio Coffee & More",
+          "freddo": 2.8,
+          "address": "Panayias Evaggelistrias 23, Kato Polemidia",
+          "lat": 34.6935432,
+          "lng": 33.0086388,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/drelio-coffee-more",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Wow Appetit Agia Fyla",
+          "freddo": 2.8,
+          "address": "Mavrokordatou 27",
+          "lat": 34.7131924,
+          "lng": 33.0221445,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/wow-appetit-agia-fyla",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Caffe Polo Venezia",
+          "freddo": 2.8,
+          "address": "Arch. Makariou 2, Agios Ioannis",
+          "lat": 34.6737213,
+          "lng": 33.0181532,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/caffe-polo-venezia",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Dietsync Healthy Project Agios Athanasios",
+          "freddo": 2.8,
+          "address": "This is a virtual venue",
+          "lat": 34.7063378,
+          "lng": 33.0620281,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/dietsync-healthy-project-agios-athanasios",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
+          "cafe": "Gorilla Coffee House",
+          "freddo": 2.8,
+          "address": "Dikearchou 4",
+          "lat": 34.68607086,
+          "lng": 33.02302591,
+          "url": "https://wolt.com/en/cyp/limassol/restaurant/gorilla-coffee-house",
+          "freddoSource": "wolt",
+          "platforms": [
+            "wolt"
+          ]
+        },
+        {
           "cafe": "Il Chicco Cafe",
           "freddo": 2.8,
           "slug": "il-chicco-cafe-2000844231",
@@ -9537,18 +9642,6 @@
           "freddoSource": "foody",
           "platforms": [
             "foody"
-          ]
-        },
-        {
-          "cafe": "McDonald's Makariou",
-          "freddo": 2.85,
-          "address": "Arch. Makarios III 50, Limasol, Cyprus",
-          "lat": 34.68735915,
-          "lng": 33.04067782,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/mcdonalds-makariou",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
           ]
         },
         {
@@ -10730,20 +10823,6 @@
           ]
         },
         {
-          "cafe": "Alice Coffee & Desserts",
-          "freddo": 3.5,
-          "address": "Tzami Kepir 9",
-          "lat": 34.67287808,
-          "lng": 33.04268467,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/alice-coffee-desserts",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt",
-            "foody"
-          ],
-          "foodyUrl": "https://www.foody.com.cy/delivery/lemesos/alice-coffee-kai-desserts-2000322633"
-        },
-        {
           "cafe": "Steam & Brew Coffee Corner",
           "freddo": 3.5,
           "slug": "steam-kai-brew-coffee-corner-2000806750",
@@ -10831,6 +10910,29 @@
             "Saturday": "08:00-14:30"
           },
           "freddoPromo": 2.98,
+          "freddoSource": "foody",
+          "platforms": [
+            "foody"
+          ]
+        },
+        {
+          "cafe": "Alice Coffee & Desserts",
+          "freddo": 3.5,
+          "slug": "alice-coffee-kai-desserts-2000322633",
+          "url": "https://www.foody.com.cy/delivery/lemesos/alice-coffee-kai-desserts-2000322633",
+          "address": null,
+          "lat": 34.672869,
+          "lng": 33.042652,
+          "source": "foody",
+          "hours": {
+            "Sunday": "10:00-23:00",
+            "Monday": "09:00-23:00",
+            "Tuesday": "09:00-23:00",
+            "Wednesday": "closed",
+            "Thursday": "09:00-23:00",
+            "Friday": "09:00-23:00",
+            "Saturday": "10:00-23:30"
+          },
           "freddoSource": "foody",
           "platforms": [
             "foody"
@@ -10950,18 +11052,6 @@
           "freddoSource": "foody",
           "platforms": [
             "foody"
-          ]
-        },
-        {
-          "cafe": "Gazebo Mare",
-          "freddo": 3.8,
-          "address": "Limassol Marina",
-          "lat": 34.66908598,
-          "lng": 33.03632673,
-          "url": "https://wolt.com/en/cyp/limassol/restaurant/gazebo-mare",
-          "freddoSource": "wolt",
-          "platforms": [
-            "wolt"
           ]
         },
         {
@@ -16540,7 +16630,7 @@
     }
   ],
   "sources": {
-    "wolt": "2027-01-01T21:11:16.850Z",
+    "wolt": "2026-12-31T20:47:25.427Z",
     "bolt": "2026-12-31T21:59:08.495Z",
     "foody": "2027-01-01T06:28:14.461Z"
   }
