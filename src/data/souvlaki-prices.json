@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T05:51:06.251Z",
+  "updatedAt": "2027-01-02T05:51:31.224Z",
   "sources": {
-    "wolt": "2026-12-31T22:04:44.495Z",
-    "bolt": "2027-01-01T03:00:28.562Z",
-    "foody": "2027-01-01T05:51:06.246Z"
+    "wolt": "2027-01-01T22:24:40.438Z",
+    "bolt": "2027-01-02T03:08:13.915Z",
+    "foody": "2027-01-02T05:51:31.220Z"
   },
   "cities": [
     {
@@ -456,6 +456,63 @@
           }
         },
         {
+          "name": "Armenaki",
+          "slug": "armenaki",
+          "address": "Sans Souci 15, Strovolos",
+          "lat": 35.15424455,
+          "lng": 33.3727212,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/armenaki",
+          "prices": {
+            "mix": 7.5,
+            "mixLarge": 8,
+            "souvlaki": 7,
+            "souvlakiLarge": 7.5
+          },
+          "items": {
+            "mix": {
+              "name": "Pork Souvlaki And Sieftalies In Cypriot Pita Bread",
+              "cat": "served in pita",
+              "desc": "Served in Cypriot pita with onion, tomato and cucumber",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mixLarge": {
+              "name": "Pork Souvlaki And Sieftalies In Cypriot Pita Bread",
+              "cat": "served in pita",
+              "desc": "Served in Cypriot pita with onion, tomato and cucumber",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki",
+              "cat": "served in pita",
+              "desc": "Armenaki specialty of pork kebab grilled on charcoal and served in Cypriot pita bread",
+              "price": 7,
+              "tier": "generic",
+              "source": "wolt"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki",
+              "cat": "served in pita",
+              "desc": "Armenaki specialty of pork kebab grilled on charcoal and served in Cypriot pita bread",
+              "price": 7.5,
+              "tier": "generic",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {
+            "mix": "wolt",
+            "mixLarge": "wolt",
+            "souvlaki": "wolt",
+            "souvlakiLarge": "wolt"
+          }
+        },
+        {
           "name": "Souvlakia o Tsolias",
           "slug": "souvlakia-o-tsolias",
           "address": "This is a virtual venue",
@@ -530,119 +587,6 @@
             "souvlakiLarge": "wolt",
             "chicken": "wolt",
             "chickenLarge": "wolt"
-          }
-        },
-        {
-          "name": "Armenaki",
-          "slug": "armenaki",
-          "address": "Sans Souci 15, Strovolos",
-          "lat": 35.15424455,
-          "lng": 33.3727212,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/armenaki",
-          "prices": {
-            "mix": 7.5,
-            "mixLarge": 8,
-            "souvlaki": 7,
-            "souvlakiLarge": 7.5
-          },
-          "items": {
-            "mix": {
-              "name": "Pork Souvlaki And Sieftalies In Cypriot Pita Bread",
-              "cat": "served in pita",
-              "desc": "Served in Cypriot pita with onion, tomato and cucumber",
-              "price": 7.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mixLarge": {
-              "name": "Pork Souvlaki And Sieftalies In Cypriot Pita Bread",
-              "cat": "served in pita",
-              "desc": "Served in Cypriot pita with onion, tomato and cucumber",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki",
-              "cat": "served in pita",
-              "desc": "Armenaki specialty of pork kebab grilled on charcoal and served in Cypriot pita bread",
-              "price": 7,
-              "tier": "generic",
-              "source": "wolt"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki",
-              "cat": "served in pita",
-              "desc": "Armenaki specialty of pork kebab grilled on charcoal and served in Cypriot pita bread",
-              "price": 7.5,
-              "tier": "generic",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {
-            "mix": "wolt",
-            "mixLarge": "wolt",
-            "souvlaki": "wolt",
-            "souvlakiLarge": "wolt"
-          }
-        },
-        {
-          "name": "Souvlaki Delta",
-          "slug": "souvlaki-delta",
-          "address": "57 Agiou Andreou, Pallouriotissa",
-          "lat": 35.17825154,
-          "lng": 33.38144411,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/souvlaki-delta",
-          "prices": {
-            "porkchop": 11,
-            "souvlaki": 7,
-            "chicken": 7,
-            "mix": 7
-          },
-          "items": {
-            "porkchop": {
-              "name": "Μπριζόλα Χοιρινή",
-              "cat": "μεριδες",
-              "desc": "Σερβίρεται με σαλάτα, λεμόνι, κρεμμύδι, φρέσκες τηγανητές πατάτες, κυπριακή πίτα και τζατζίκι",
-              "price": 11,
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό σε Κυπριακή Πίτα",
-              "cat": "κυπριακη πιττα",
-              "desc": "Σε κυπριακή πίτα: ντομάτα αγγουράκι, κραμπί, λεμόνι και κρεμμύδι.",
-              "price": 7,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο σε Κυπριακή Πίτα",
-              "cat": "κυπριακη πιττα",
-              "desc": "Σε κυπριακή πίτα: ντομάτα αγγουράκι, κραμπί, λεμόνι και κρεμμύδι",
-              "price": 7,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Μιξ σε Κυπριακή Πίτα",
-              "cat": "κυπριακη πιττα",
-              "desc": "Σε κυπριακή πίτα: ντομάτα αγγουράκι, κραμπί, λεμόνι και κρεμμύδι",
-              "price": 7,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {
-            "porkchop": "wolt",
-            "souvlaki": "wolt",
-            "chicken": "wolt",
-            "mix": "wolt"
           }
         },
         {
@@ -777,6 +721,62 @@
             "souvlaki": "wolt",
             "souvlakiLarge": "wolt",
             "porkchop": "bolt"
+          }
+        },
+        {
+          "name": "Souvlaki Delta",
+          "slug": "souvlaki-delta",
+          "address": "57 Agiou Andreou, Pallouriotissa",
+          "lat": 35.17825154,
+          "lng": 33.38144411,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/souvlaki-delta",
+          "prices": {
+            "porkchop": 11,
+            "souvlaki": 7,
+            "chicken": 7,
+            "mix": 7
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα Χοιρινή",
+              "cat": "μεριδες",
+              "desc": "Σερβίρεται με σαλάτα, λεμόνι, κρεμμύδι, φρέσκες τηγανητές πατάτες, κυπριακή πίτα και τζατζίκι",
+              "price": 11,
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό σε Κυπριακή Πίτα",
+              "cat": "κυπριακη πιττα",
+              "desc": "Σε κυπριακή πίτα: ντομάτα αγγουράκι, κραμπί, λεμόνι και κρεμμύδι.",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο σε Κυπριακή Πίτα",
+              "cat": "κυπριακη πιττα",
+              "desc": "Σε κυπριακή πίτα: ντομάτα αγγουράκι, κραμπί, λεμόνι και κρεμμύδι",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Μιξ σε Κυπριακή Πίτα",
+              "cat": "κυπριακη πιττα",
+              "desc": "Σε κυπριακή πίτα: ντομάτα αγγουράκι, κραμπί, λεμόνι και κρεμμύδι",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {
+            "porkchop": "wolt",
+            "souvlaki": "wolt",
+            "chicken": "wolt",
+            "mix": "wolt"
           }
         },
         {
@@ -1954,62 +1954,6 @@
           }
         },
         {
-          "name": "Zerah's Grill Romanian Cuisine",
-          "slug": "zerahs-grill-romanian-cuisine",
-          "address": "Filokyprou 12",
-          "lat": 35.16987234,
-          "lng": 33.3616123,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/zerahs-grill-romanian-cuisine",
-          "prices": {
-            "porkchop": 14,
-            "mix": 8.5,
-            "souvlaki": 7.5,
-            "chicken": 7.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop",
-              "cat": "portions",
-              "desc": "Served with french fries, salad, bread and sauce",
-              "price": 14,
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Mix Pork Souvlaki in Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "",
-              "price": 8.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki in Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "",
-              "price": 7.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki in Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "",
-              "price": 7.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {
-            "porkchop": "wolt",
-            "mix": "wolt",
-            "souvlaki": "wolt",
-            "chicken": "wolt"
-          }
-        },
-        {
           "name": "To Souvlaki tou Dimitri stin AEK Kythraias",
           "slug": "to-souvlaki-tou-dimitri",
           "address": "Kantaras 6 Aglantzia",
@@ -2093,6 +2037,148 @@
             "chickenLarge": "wolt",
             "mix": "wolt",
             "mixLarge": "wolt"
+          }
+        },
+        {
+          "name": "To Souvlaki Tis Nikis",
+          "slug": "to-souvlaki-tis-nikis",
+          "address": "Nikis 36Α",
+          "lat": 35.1571917,
+          "lng": 33.35771011,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/to-souvlaki-tis-nikis",
+          "prices": {
+            "porkchop": 12.5,
+            "souvlaki": 7.5,
+            "souvlakiLarge": 9,
+            "chicken": 8,
+            "chickenLarge": 9.5,
+            "mix": 8,
+            "mixLarge": 9.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα Μερίδα",
+              "cat": "μεριδες",
+              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαρούλι, πατάτες και πίτα",
+              "price": 12.5,
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή",
+              "cat": "κυπριακη πιτα",
+              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlakiLarge": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή",
+              "cat": "κυπριακη πιτα",
+              "desc": "Μαριναρισμένο με ελαιόλαδο και ένα ελαφρύ μείγμα μπαχαρικών. Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chickenLarge": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "Μαριναρισμένο με ελαιόλαδο και ένα ελαφρύ μείγμα μπαχαρικών. Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Σουβλάκι Χοιρινό & Σεφταλιά Κυπριακή",
+              "cat": "κυπριακη πιτα",
+              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mixLarge": {
+              "name": "Σουβλάκι Χοιρινό & Σεφταλιά Κυπριακή Ενισχυμένη",
+              "cat": "κυπριακη πιτα",
+              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {
+            "porkchop": "wolt",
+            "souvlaki": "wolt",
+            "souvlakiLarge": "wolt",
+            "chicken": "wolt",
+            "chickenLarge": "wolt",
+            "mix": "wolt",
+            "mixLarge": "wolt"
+          }
+        },
+        {
+          "name": "Zerah's Grill Romanian Cuisine",
+          "slug": "zerahs-grill-romanian-cuisine",
+          "address": "Filokyprou 12",
+          "lat": 35.16987234,
+          "lng": 33.3616123,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/zerahs-grill-romanian-cuisine",
+          "prices": {
+            "porkchop": 14,
+            "mix": 8.5,
+            "souvlaki": 7.5,
+            "chicken": 7.5
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop",
+              "cat": "portions",
+              "desc": "Served with french fries, salad, bread and sauce",
+              "price": 14,
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Mix Pork Souvlaki in Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "",
+              "price": 8.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki in Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {
+            "porkchop": "wolt",
+            "mix": "wolt",
+            "souvlaki": "wolt",
+            "chicken": "wolt"
           }
         },
         {
@@ -2519,6 +2605,83 @@
           }
         },
         {
+          "name": "Souvlakia PinElia",
+          "slug": "souvlakia-pinelia",
+          "address": "28th October 61a",
+          "lat": 35.15691112926439,
+          "lng": 33.31468504368897,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/souvlakia-pinelia",
+          "prices": {
+            "chicken": 8,
+            "chickenLarge": 9.5,
+            "mix": 8,
+            "mixLarge": 9.5,
+            "souvlaki": 7.5,
+            "souvlakiLarge": 9
+          },
+          "items": {
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "Cypriot pita souvlaki chicken breast with your choice of toppings",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "Cypriot pita souvlaki chicken breast with your choice of toppings",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Mix Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "Cypriot pita mix with ingredients of your choice",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mixLarge": {
+              "name": "Mix Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "Cypriot pita mix with ingredients of your choice",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "Pork from neck cypriot pita with pork souvlaki and toppings of your choice",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "cypriot pita",
+              "desc": "Pork from neck cypriot pita with pork souvlaki and toppings of your choice",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {
+            "chicken": "wolt",
+            "chickenLarge": "wolt",
+            "mix": "wolt",
+            "mixLarge": "wolt",
+            "souvlaki": "wolt",
+            "souvlakiLarge": "wolt"
+          }
+        },
+        {
           "name": "Stelian Souvlakia",
           "slug": "stelian-souvlakia",
           "address": "Grigori Afxentiou 76",
@@ -2595,83 +2758,6 @@
             "souvlaki": "wolt",
             "mix": "bolt",
             "mixLarge": "bolt"
-          }
-        },
-        {
-          "name": "Souvlakia PinElia",
-          "slug": "souvlakia-pinelia",
-          "address": "28th October 61a",
-          "lat": 35.15691112926439,
-          "lng": 33.31468504368897,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/souvlakia-pinelia",
-          "prices": {
-            "chicken": 8,
-            "chickenLarge": 9.5,
-            "mix": 8,
-            "mixLarge": 9.5,
-            "souvlaki": 7.5,
-            "souvlakiLarge": 9
-          },
-          "items": {
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "Cypriot pita souvlaki chicken breast with your choice of toppings",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "Cypriot pita souvlaki chicken breast with your choice of toppings",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Mix Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "Cypriot pita mix with ingredients of your choice",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mixLarge": {
-              "name": "Mix Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "Cypriot pita mix with ingredients of your choice",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "Pork from neck cypriot pita with pork souvlaki and toppings of your choice",
-              "price": 7.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "cypriot pita",
-              "desc": "Pork from neck cypriot pita with pork souvlaki and toppings of your choice",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {
-            "chicken": "wolt",
-            "chickenLarge": "wolt",
-            "mix": "wolt",
-            "mixLarge": "wolt",
-            "souvlaki": "wolt",
-            "souvlakiLarge": "wolt"
           }
         },
         {
@@ -2912,92 +2998,6 @@
             "souvlakiLarge": "wolt",
             "chicken": "wolt",
             "chickenLarge": "wolt",
-            "mixLarge": "wolt"
-          }
-        },
-        {
-          "name": "To Souvlaki Tis Nikis",
-          "slug": "to-souvlaki-tis-nikis",
-          "address": "Nikis 36Α",
-          "lat": 35.1571917,
-          "lng": 33.35771011,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/to-souvlaki-tis-nikis",
-          "prices": {
-            "porkchop": 12.5,
-            "souvlaki": 7.5,
-            "souvlakiLarge": 9,
-            "chicken": 8,
-            "chickenLarge": 9.5,
-            "mix": 8,
-            "mixLarge": 9.5
-          },
-          "items": {
-            "porkchop": {
-              "name": "Μπριζόλα Μερίδα",
-              "cat": "μεριδες",
-              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαρούλι, πατάτες και πίτα",
-              "price": 12.5,
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
-              "price": 7.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlakiLarge": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Ενισχυμένη",
-              "cat": "κυπριακη πιτα",
-              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "Μαριναρισμένο με ελαιόλαδο και ένα ελαφρύ μείγμα μπαχαρικών. Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chickenLarge": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Ενισχυμένη",
-              "cat": "κυπριακη πιτα",
-              "desc": "Μαριναρισμένο με ελαιόλαδο και ένα ελαφρύ μείγμα μπαχαρικών. Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Σουβλάκι Χοιρινό & Σεφταλιά Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mixLarge": {
-              "name": "Σουβλάκι Χοιρινό & Σεφταλιά Κυπριακή Ενισχυμένη",
-              "cat": "κυπριακη πιτα",
-              "desc": "Συνοδεύεται με ντομάτα, αγγούρι, μαϊντανό, κρεμμύδι",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {
-            "porkchop": "wolt",
-            "souvlaki": "wolt",
-            "souvlakiLarge": "wolt",
-            "chicken": "wolt",
-            "chickenLarge": "wolt",
-            "mix": "wolt",
             "mixLarge": "wolt"
           }
         },
@@ -4219,8 +4219,8 @@
           "lng": 33.371082,
           "prices": {
             "mix": 7.5,
-            "mixLarge": 8.5,
             "souvlaki": 7.5,
+            "mixLarge": 8.5,
             "souvlakiLarge": 9,
             "chicken": 7.5,
             "chickenLarge": 8.5
@@ -4244,19 +4244,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "mixLarge": {
-              "name": "Chicken Souvlaki and Sheftalia Cypriot Pita Large",
-              "cat": "Popular",
-              "desc": "Cypriot pita with chicken souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 8.5,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlaki": {
               "name": "Pork Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 7.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mixLarge": {
+              "name": "Chicken Souvlaki and Sheftalia Cypriot Pita Large",
+              "cat": "Popular",
+              "desc": "Cypriot pita with chicken souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 8.5,
               "tier": "cypriot",
               "source": "foody"
             },
@@ -4290,11 +4290,67 @@
           ],
           "priceSources": {
             "mix": "foody",
-            "mixLarge": "foody",
             "souvlaki": "foody",
+            "mixLarge": "foody",
             "souvlakiLarge": "foody",
             "chicken": "foody",
             "chickenLarge": "foody"
+          }
+        },
+        {
+          "name": "Gyromania",
+          "slug": "gyromania",
+          "address": "28th October 11, Egkomi",
+          "lat": 35.16252057,
+          "lng": 33.31759988,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/gyromania",
+          "prices": {
+            "porkchop": 10.5,
+            "chicken": 8.5,
+            "souvlaki": 7.7,
+            "mix": 7.7
+          },
+          "items": {
+            "porkchop": {
+              "name": "Χοιρινή Μπριζόλα",
+              "cat": "διαφορα",
+              "desc": "Με πατάτες",
+              "price": 10.5,
+              "source": "wolt"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
+              "cat": "σουβλακι",
+              "desc": "Με ντομάτα, αγγούρι, κραμπί, τζατζίκι",
+              "price": 8.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
+              "cat": "σουβλακι",
+              "desc": "Με ντομάτα, αγγούρι, κραμπί, τζατζίκι",
+              "price": 7.7,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Μιξ Σουβλάκι Κυπριακή Πίτα",
+              "cat": "σουβλακι",
+              "desc": "Με ντομάτα, αγγούρι, κραμπί, τζατζίκι",
+              "price": 7.7,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {
+            "porkchop": "wolt",
+            "chicken": "wolt",
+            "souvlaki": "wolt",
+            "mix": "wolt"
           }
         },
         {
@@ -4374,62 +4430,6 @@
             "chickenLarge": "wolt",
             "mix": "bolt",
             "mixLarge": "bolt"
-          }
-        },
-        {
-          "name": "Gyromania",
-          "slug": "gyromania",
-          "address": "28th October 11, Egkomi",
-          "lat": 35.16252057,
-          "lng": 33.31759988,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/gyromania",
-          "prices": {
-            "porkchop": 10.5,
-            "chicken": 8.5,
-            "souvlaki": 7.7,
-            "mix": 7.7
-          },
-          "items": {
-            "porkchop": {
-              "name": "Χοιρινή Μπριζόλα",
-              "cat": "διαφορα",
-              "desc": "Με πατάτες",
-              "price": 10.5,
-              "source": "wolt"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
-              "cat": "σουβλακι",
-              "desc": "Με ντομάτα, αγγούρι, κραμπί, τζατζίκι",
-              "price": 8.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
-              "cat": "σουβλακι",
-              "desc": "Με ντομάτα, αγγούρι, κραμπί, τζατζίκι",
-              "price": 7.7,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Μιξ Σουβλάκι Κυπριακή Πίτα",
-              "cat": "σουβλακι",
-              "desc": "Με ντομάτα, αγγούρι, κραμπί, τζατζίκι",
-              "price": 7.7,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {
-            "porkchop": "wolt",
-            "chicken": "wolt",
-            "souvlaki": "wolt",
-            "mix": "wolt"
           }
         },
         {
@@ -5022,6 +5022,151 @@
           }
         },
         {
+          "name": "Kamara Mezedopoleion",
+          "slug": "kamara-mezedopoleion",
+          "address": " 155 Larnakos Avenue",
+          "lat": 35.162238,
+          "lng": 33.385814,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/kamara-mezedopoleion",
+          "prices": {
+            "chicken": 9,
+            "chickenLarge": 10.5,
+            "mix": 8,
+            "mixLarge": 9.5,
+            "souvlaki": 8,
+            "souvlakiLarge": 9.5
+          },
+          "items": {
+            "chicken": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "souvlakia",
+              "desc": "",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "souvlakia",
+              "desc": "",
+              "price": 10.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Mix Pork in Cypriot Pita",
+              "cat": "souvlakia",
+              "desc": "",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mixLarge": {
+              "name": "Mix Pork in Cypriot Pita",
+              "cat": "souvlakia",
+              "desc": "",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki in Cypriot Pita",
+              "cat": "souvlakia",
+              "desc": "",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki in Cypriot Pita",
+              "cat": "souvlakia",
+              "desc": "",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {
+            "chicken": "wolt",
+            "chickenLarge": "wolt",
+            "mix": "wolt",
+            "mixLarge": "wolt",
+            "souvlaki": "wolt",
+            "souvlakiLarge": "wolt"
+          }
+        },
+        {
+          "name": "Gia Souvlaki Etsi Apla",
+          "slug": "gia-souvlaki-etsi-apla",
+          "address": "Metoxiou 41B",
+          "lat": 35.16916511,
+          "lng": 33.3480404,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/gia-souvlaki-etsi-apla",
+          "prices": {
+            "porkchop": 12.5,
+            "souvlakiLarge": 9,
+            "souvlaki": 8,
+            "mix": 8,
+            "mixLarge": 9
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μερίδα Χοιρινή Μπριζόλα",
+              "cat": "μεριδες",
+              "desc": "Η σπεσιαλιτέ του μαγαζιού. Ζουμερή, μαλακιά και ψημένη ομοιόμορφα σε ελεγχόμενη θερμοκρασία όπως της αρμόζει, προκαλεί λαχτάρα μόνο με την ό",
+              "price": 12.5,
+              "source": "wolt"
+            },
+            "souvlakiLarge": {
+              "name": "Χοιρινά Σουβλάκια σε Μεγάλη Κυπριακή Πίτα",
+              "cat": "w+ offers",
+              "desc": "Λαχταριστό χειροποίητο χοιρινό σουβλάκι, τόσο μαλακό που λιώνει στο στόμα. Σωστά ψημένο και νόστιμο σερβίρεται με αγάπη, άκρως χορταστικό πο",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Χοιρινά Σουβλάκια σε Κυπριακή Πίτα",
+              "cat": "στην πιττα",
+              "desc": "Λαχταριστό χειροποίητο χοιρινό σουβλάκι, τόσο μαλακό που λιώνει στο στόμα. Σωστά ψημένο και νόστιμο σερβίρεται με αγάπη, άκρως χορταστικό πο",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Χοιρινά Σουβλάκια Μιξ σε Κυπριακή Πίτα",
+              "cat": "στην πιττα",
+              "desc": "Η κλασσική παραδοσιακή κυπριακή συνταγή όπου το γευστικό χοιρινό σουβλάκι μας συναντά τη μυρωδάτη σεφταλιά και έρχονται σΟ συνδυασμός που σπ",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mixLarge": {
+              "name": "Χοιρινά Σουβλάκια Μιξ σε Κυπριακή Πίτα",
+              "cat": "στην πιττα",
+              "desc": "Η κλασσική παραδοσιακή κυπριακή συνταγή όπου το γευστικό χοιρινό σουβλάκι μας συναντά τη μυρωδάτη σεφταλιά και έρχονται σΟ συνδυασμός που σπ",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt",
+            "bolt"
+          ],
+          "boltUrl": "https://food.bolt.eu/en/261-nicosia/p/112448-gia-souvlaki-etsi-apla",
+          "priceSources": {
+            "porkchop": "wolt",
+            "souvlakiLarge": "wolt",
+            "souvlaki": "wolt",
+            "mix": "wolt",
+            "mixLarge": "wolt"
+          }
+        },
+        {
           "name": "Souvlakia Orfeas",
           "slug": "souvlakia-orfeas",
           "address": "Larnakos avenue 7A, Aglantzia",
@@ -5108,151 +5253,6 @@
           }
         },
         {
-          "name": "Gia Souvlaki Etsi Apla",
-          "slug": "gia-souvlaki-etsi-apla",
-          "address": "Metoxiou 41B",
-          "lat": 35.16916511,
-          "lng": 33.3480404,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/gia-souvlaki-etsi-apla",
-          "prices": {
-            "porkchop": 12.5,
-            "souvlakiLarge": 9,
-            "souvlaki": 8,
-            "mix": 8,
-            "mixLarge": 9
-          },
-          "items": {
-            "porkchop": {
-              "name": "Μερίδα Χοιρινή Μπριζόλα",
-              "cat": "μεριδες",
-              "desc": "Η σπεσιαλιτέ του μαγαζιού. Ζουμερή, μαλακιά και ψημένη ομοιόμορφα σε ελεγχόμενη θερμοκρασία όπως της αρμόζει, προκαλεί λαχτάρα μόνο με την ό",
-              "price": 12.5,
-              "source": "wolt"
-            },
-            "souvlakiLarge": {
-              "name": "Χοιρινά Σουβλάκια σε Μεγάλη Κυπριακή Πίτα",
-              "cat": "w+ offers",
-              "desc": "Λαχταριστό χειροποίητο χοιρινό σουβλάκι, τόσο μαλακό που λιώνει στο στόμα. Σωστά ψημένο και νόστιμο σερβίρεται με αγάπη, άκρως χορταστικό πο",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Χοιρινά Σουβλάκια σε Κυπριακή Πίτα",
-              "cat": "στην πιττα",
-              "desc": "Λαχταριστό χειροποίητο χοιρινό σουβλάκι, τόσο μαλακό που λιώνει στο στόμα. Σωστά ψημένο και νόστιμο σερβίρεται με αγάπη, άκρως χορταστικό πο",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Χοιρινά Σουβλάκια Μιξ σε Κυπριακή Πίτα",
-              "cat": "στην πιττα",
-              "desc": "Η κλασσική παραδοσιακή κυπριακή συνταγή όπου το γευστικό χοιρινό σουβλάκι μας συναντά τη μυρωδάτη σεφταλιά και έρχονται σΟ συνδυασμός που σπ",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mixLarge": {
-              "name": "Χοιρινά Σουβλάκια Μιξ σε Κυπριακή Πίτα",
-              "cat": "στην πιττα",
-              "desc": "Η κλασσική παραδοσιακή κυπριακή συνταγή όπου το γευστικό χοιρινό σουβλάκι μας συναντά τη μυρωδάτη σεφταλιά και έρχονται σΟ συνδυασμός που σπ",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt",
-            "bolt"
-          ],
-          "boltUrl": "https://food.bolt.eu/en/261-nicosia/p/112448-gia-souvlaki-etsi-apla",
-          "priceSources": {
-            "porkchop": "wolt",
-            "souvlakiLarge": "wolt",
-            "souvlaki": "wolt",
-            "mix": "wolt",
-            "mixLarge": "wolt"
-          }
-        },
-        {
-          "name": "Kamara Mezedopoleion",
-          "slug": "kamara-mezedopoleion",
-          "address": " 155 Larnakos Avenue",
-          "lat": 35.162238,
-          "lng": 33.385814,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/kamara-mezedopoleion",
-          "prices": {
-            "chicken": 9,
-            "chickenLarge": 10.5,
-            "mix": 8,
-            "mixLarge": 9.5,
-            "souvlaki": 8,
-            "souvlakiLarge": 9.5
-          },
-          "items": {
-            "chicken": {
-              "name": "Chicken Souvlaki in Cypriot Pita",
-              "cat": "souvlakia",
-              "desc": "",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki in Cypriot Pita",
-              "cat": "souvlakia",
-              "desc": "",
-              "price": 10.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Mix Pork in Cypriot Pita",
-              "cat": "souvlakia",
-              "desc": "",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mixLarge": {
-              "name": "Mix Pork in Cypriot Pita",
-              "cat": "souvlakia",
-              "desc": "",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Pork Souvlaki in Cypriot Pita",
-              "cat": "souvlakia",
-              "desc": "",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki in Cypriot Pita",
-              "cat": "souvlakia",
-              "desc": "",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {
-            "chicken": "wolt",
-            "chickenLarge": "wolt",
-            "mix": "wolt",
-            "mixLarge": "wolt",
-            "souvlaki": "wolt",
-            "souvlakiLarge": "wolt"
-          }
-        },
-        {
           "name": "George's Chris Restaurant",
           "slug": "george-chris-restaurant",
           "address": " Grigori Karekla 13",
@@ -5307,6 +5307,64 @@
             "mixLarge": "wolt",
             "souvlaki": "wolt",
             "souvlakiLarge": "wolt"
+          }
+        },
+        {
+          "name": "To Anamma",
+          "slug": "anamma",
+          "address": "Ledra Street 89 , Ledras, Nicosia,",
+          "lat": 35.17306369,
+          "lng": 33.36142125,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/anamma",
+          "prices": {
+            "porkchop": 14.8,
+            "souvlaki": 8,
+            "mix": 8,
+            "chicken": 8
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα Χοιρινή στη Σχάρα",
+              "cat": "στη σχαρα",
+              "desc": "με ντομάτα, αγγουράκι, τουρσί, τζατζίκι και τηγανητές πατάτες",
+              "price": 14.8,
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή",
+              "cat": "κυπριακη πιτα",
+              "desc": "3 ξύλ. (270γρ. φιλέτο και μπέικον)",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Mix Σουβάκι Χοιρινό Κυπριακή",
+              "cat": "κυπριακη πιτα",
+              "desc": "2 ξυλάκια (180γρ.) + 3 σεφταλιές (120 γρ.)",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή",
+              "cat": "κυπριακη πιτα",
+              "desc": "3 ξυλάκια (240γρ.)",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt",
+            "bolt"
+          ],
+          "boltUrl": "https://food.bolt.eu/en/261-nicosia/p/4882610-to-anamma",
+          "priceSources": {
+            "porkchop": "wolt",
+            "souvlaki": "wolt",
+            "mix": "wolt",
+            "chicken": "wolt"
           }
         },
         {
@@ -5561,64 +5619,6 @@
           }
         },
         {
-          "name": "To Anamma",
-          "slug": "anamma",
-          "address": "Ledra Street 89 , Ledras, Nicosia,",
-          "lat": 35.17306369,
-          "lng": 33.36142125,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/anamma",
-          "prices": {
-            "porkchop": 14.8,
-            "souvlaki": 8,
-            "mix": 8,
-            "chicken": 8
-          },
-          "items": {
-            "porkchop": {
-              "name": "Μπριζόλα Χοιρινή στη Σχάρα",
-              "cat": "στη σχαρα",
-              "desc": "με ντομάτα, αγγουράκι, τουρσί, τζατζίκι και τηγανητές πατάτες",
-              "price": 14.8,
-              "source": "wolt"
-            },
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "3 ξύλ. (270γρ. φιλέτο και μπέικον)",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Mix Σουβάκι Χοιρινό Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "2 ξυλάκια (180γρ.) + 3 σεφταλιές (120 γρ.)",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή",
-              "cat": "κυπριακη πιτα",
-              "desc": "3 ξυλάκια (240γρ.)",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt",
-            "bolt"
-          ],
-          "boltUrl": "https://food.bolt.eu/en/261-nicosia/p/4882610-to-anamma",
-          "priceSources": {
-            "porkchop": "wolt",
-            "souvlaki": "wolt",
-            "mix": "wolt",
-            "chicken": "wolt"
-          }
-        },
-        {
           "name": "Tis Foukous Tha Ginei",
           "slug": "tis-foukous-tha-ginei",
           "address": "28th October 4",
@@ -5693,83 +5693,6 @@
             "souvlakiLarge": "wolt",
             "chickenLarge": "wolt",
             "mix": "wolt"
-          }
-        },
-        {
-          "name": "The BBQ House",
-          "slug": "the-bbq-house",
-          "address": "Ifigenias 36B ",
-          "lat": 35.15249367,
-          "lng": 33.36417393,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/the-bbq-house",
-          "prices": {
-            "souvlaki": 8,
-            "souvlakiLarge": 9.5,
-            "chicken": 8.5,
-            "chickenLarge": 10,
-            "mix": 8,
-            "mixLarge": 9.5
-          },
-          "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki in Cypriot Pita",
-              "cat": "cypriot pitas",
-              "desc": "Served with cabbage, tomato, cucumber and parsley",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki in Cypriot Pita",
-              "cat": "cypriot pitas",
-              "desc": "Served with cabbage, tomato, cucumber and parsley",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki in Cypriot Pita",
-              "cat": "cypriot pitas",
-              "desc": "Served with cabbage, tomato, cucumber and parsley",
-              "price": 8.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki in Cypriot Pita",
-              "cat": "cypriot pitas",
-              "desc": "Served with cabbage, tomato, cucumber and parsley",
-              "price": 10,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Mix Pork Souvlaki in a Cypriot Pita",
-              "cat": "cypriot pitas",
-              "desc": "Served with cabbage, tomato, cucumber and parsley",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "mixLarge": {
-              "name": "Mix Pork Souvlaki in a Cypriot Pita",
-              "cat": "cypriot pitas",
-              "desc": "Served with cabbage, tomato, cucumber and parsley",
-              "price": 9.5,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {
-            "souvlaki": "wolt",
-            "souvlakiLarge": "wolt",
-            "chicken": "wolt",
-            "chickenLarge": "wolt",
-            "mix": "wolt",
-            "mixLarge": "wolt"
           }
         },
         {
@@ -5859,75 +5782,67 @@
           }
         },
         {
-          "name": "Prosfigiko Swmateio Dikomo 74",
-          "slug": "prosfigiko-swmateio-dikomo-74",
-          "address": "Leoforos Arch Makariou 77 Lakatamia",
-          "lat": 35.117075199909934,
-          "lng": 33.31212469380489,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/prosfigiko-swmateio-dikomo-74",
+          "name": "The BBQ House",
+          "slug": "the-bbq-house",
+          "address": "Ifigenias 36B ",
+          "lat": 35.15249367,
+          "lng": 33.36417393,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/the-bbq-house",
           "prices": {
-            "porkchop": 13,
-            "mix": 8,
-            "mixLarge": 9,
-            "chicken": 9,
-            "chickenLarge": 9.5,
             "souvlaki": 8,
-            "souvlakiLarge": 9
+            "souvlakiLarge": 9.5,
+            "chicken": 8.5,
+            "chickenLarge": 10,
+            "mix": 8,
+            "mixLarge": 9.5
           },
           "items": {
-            "porkchop": {
-              "name": "Μπριζόλα",
-              "cat": "μεριδες",
-              "desc": "700g σερβίρετε με πατάτες και σαλάτα",
-              "price": 13,
-              "source": "wolt"
-            },
-            "mix": {
-              "name": "Σουβλάκι Χοιρινό Μιξ",
-              "cat": "στη πιτα",
-              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
-              "price": 8,
-              "tier": "generic",
-              "source": "wolt"
-            },
-            "mixLarge": {
-              "name": "Σουβλάκι Χοιρινό Μιξ",
-              "cat": "στη πιτα",
-              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
-              "price": 9,
-              "tier": "generic",
-              "source": "wolt"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο",
-              "cat": "στη πιτα",
-              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
-              "price": 9,
-              "tier": "generic",
-              "source": "wolt"
-            },
-            "chickenLarge": {
-              "name": "Σουβλάκι Κοτόπουλο",
-              "cat": "στη πιτα",
-              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
-              "price": 9.5,
-              "tier": "generic",
-              "source": "wolt"
-            },
             "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό",
-              "cat": "στη πιτα",
-              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
+              "name": "Pork Souvlaki in Cypriot Pita",
+              "cat": "cypriot pitas",
+              "desc": "Served with cabbage, tomato, cucumber and parsley",
               "price": 8,
-              "tier": "generic",
+              "tier": "cypriot",
               "source": "wolt"
             },
             "souvlakiLarge": {
-              "name": "Σουβλάκι Χοιρινό",
-              "cat": "στη πιτα",
-              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
-              "price": 9,
-              "tier": "generic",
+              "name": "Pork Souvlaki in Cypriot Pita",
+              "cat": "cypriot pitas",
+              "desc": "Served with cabbage, tomato, cucumber and parsley",
+              "price": 9.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "cypriot pitas",
+              "desc": "Served with cabbage, tomato, cucumber and parsley",
+              "price": 8.5,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "cypriot pitas",
+              "desc": "Served with cabbage, tomato, cucumber and parsley",
+              "price": 10,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Mix Pork Souvlaki in a Cypriot Pita",
+              "cat": "cypriot pitas",
+              "desc": "Served with cabbage, tomato, cucumber and parsley",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "mixLarge": {
+              "name": "Mix Pork Souvlaki in a Cypriot Pita",
+              "cat": "cypriot pitas",
+              "desc": "Served with cabbage, tomato, cucumber and parsley",
+              "price": 9.5,
+              "tier": "cypriot",
               "source": "wolt"
             }
           },
@@ -5935,13 +5850,12 @@
             "wolt"
           ],
           "priceSources": {
-            "porkchop": "wolt",
-            "mix": "wolt",
-            "mixLarge": "wolt",
+            "souvlaki": "wolt",
+            "souvlakiLarge": "wolt",
             "chicken": "wolt",
             "chickenLarge": "wolt",
-            "souvlaki": "wolt",
-            "souvlakiLarge": "wolt"
+            "mix": "wolt",
+            "mixLarge": "wolt"
           }
         },
         {
@@ -6084,6 +5998,92 @@
             "mixLarge": "wolt",
             "chicken": "wolt",
             "chickenLarge": "wolt"
+          }
+        },
+        {
+          "name": "Prosfigiko Swmateio Dikomo 74",
+          "slug": "prosfigiko-swmateio-dikomo-74",
+          "address": "Leoforos Arch Makariou 77 Lakatamia",
+          "lat": 35.117075199909934,
+          "lng": 33.31212469380489,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/prosfigiko-swmateio-dikomo-74",
+          "prices": {
+            "porkchop": 13,
+            "mix": 8,
+            "mixLarge": 9,
+            "chicken": 9,
+            "chickenLarge": 9.5,
+            "souvlaki": 8,
+            "souvlakiLarge": 9
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα",
+              "cat": "μεριδες",
+              "desc": "700g σερβίρετε με πατάτες και σαλάτα",
+              "price": 13,
+              "source": "wolt"
+            },
+            "mix": {
+              "name": "Σουβλάκι Χοιρινό Μιξ",
+              "cat": "στη πιτα",
+              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
+              "price": 8,
+              "tier": "generic",
+              "source": "wolt"
+            },
+            "mixLarge": {
+              "name": "Σουβλάκι Χοιρινό Μιξ",
+              "cat": "στη πιτα",
+              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
+              "price": 9,
+              "tier": "generic",
+              "source": "wolt"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο",
+              "cat": "στη πιτα",
+              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
+              "price": 9,
+              "tier": "generic",
+              "source": "wolt"
+            },
+            "chickenLarge": {
+              "name": "Σουβλάκι Κοτόπουλο",
+              "cat": "στη πιτα",
+              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
+              "price": 9.5,
+              "tier": "generic",
+              "source": "wolt"
+            },
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό",
+              "cat": "στη πιτα",
+              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
+              "price": 8,
+              "tier": "generic",
+              "source": "wolt"
+            },
+            "souvlakiLarge": {
+              "name": "Σουβλάκι Χοιρινό",
+              "cat": "στη πιτα",
+              "desc": "Περιέχει λάχανο,ντομάτα ,αγγουράκι κρεμμυδι και μαιντανο",
+              "price": 9,
+              "tier": "generic",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {
+            "porkchop": "wolt",
+            "mix": "wolt",
+            "mixLarge": "wolt",
+            "chicken": "wolt",
+            "chickenLarge": "wolt",
+            "souvlaki": "wolt",
+            "souvlakiLarge": "wolt"
           }
         },
         {
@@ -6638,7 +6638,7 @@
             },
             "chicken": {
               "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Popular",
+              "cat": "Cypriot Pitta",
               "desc": "Regular pita includes 2 skewers and large 3 skewers",
               "price": 8.5,
               "tier": "cypriot",
@@ -7072,8 +7072,8 @@
           "lng": 33.298134,
           "prices": {
             "mix": 8,
-            "souvlaki": 8,
-            "chicken": 9.5
+            "chicken": 9.5,
+            "souvlaki": 8
           },
           "source": "foody",
           "hours": {
@@ -7094,19 +7094,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "chicken": {
               "name": "Chicken Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 9.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 8,
               "tier": "cypriot",
               "source": "foody"
             }
@@ -7116,8 +7116,8 @@
           ],
           "priceSources": {
             "mix": "foody",
-            "souvlaki": "foody",
-            "chicken": "foody"
+            "chicken": "foody",
+            "souvlaki": "foody"
           }
         },
         {
@@ -7487,7 +7487,7 @@
             },
             "chicken": {
               "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Popular",
+              "cat": "Souvlaki in Pita",
               "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 8.5,
               "tier": "cypriot",
@@ -7739,52 +7739,6 @@
             "mixLarge": "foody",
             "souvlakiLarge": "foody",
             "chicken": "foody"
-          }
-        },
-        {
-          "name": "Lysiotiki Souvla Pais",
-          "slug": "lysiotiki-soyvla-pais",
-          "url": "https://www.foody.com.cy/delivery/leykosia/lysiotiki-soyvla-pais",
-          "lat": 35.155994,
-          "lng": 33.355244,
-          "prices": {
-            "souvlaki": 8,
-            "mix": 8
-          },
-          "source": "foody",
-          "hours": {
-            "Sunday": "11:00-15:00",
-            "Monday": "closed",
-            "Tuesday": "18:00-22:30",
-            "Wednesday": "18:00-22:30",
-            "Thursday": "18:30-22:00",
-            "Friday": "18:00-22:30",
-            "Saturday": "18:00-22:30"
-          },
-          "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Grill Meals",
-              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            },
-            "mix": {
-              "name": "Pork Mix Souvlaki Cypriot Pita",
-              "cat": "Grill Meals",
-              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            }
-          },
-          "platforms": [
-            "foody"
-          ],
-          "priceSources": {
-            "souvlaki": "foody",
-            "mix": "foody"
           }
         },
         {
@@ -8149,45 +8103,6 @@
           }
         },
         {
-          "name": "Gyro Project",
-          "slug": "gyro-project",
-          "address": "This is a virtual venue",
-          "lat": 35.154839608346634,
-          "lng": 33.399036959739675,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/gyro-project",
-          "prices": {
-            "souvlaki": 8.3,
-            "chicken": 9
-          },
-          "items": {
-            "souvlaki": {
-              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
-              "cat": "σουβλακια",
-              "desc": "",
-              "price": 8.3,
-              "tier": "cypriot",
-              "source": "wolt"
-            },
-            "chicken": {
-              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
-              "cat": "σουβλακια",
-              "desc": "3 καλαμάκια",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "wolt"
-            }
-          },
-          "platforms": [
-            "wolt",
-            "bolt"
-          ],
-          "boltUrl": "https://food.bolt.eu/en/261-nicosia/p/292797-gyro-project",
-          "priceSources": {
-            "souvlaki": "wolt",
-            "chicken": "wolt"
-          }
-        },
-        {
           "name": "Gyros Stavros o Salonikios Strovolos",
           "slug": "gyros-stavros-o-salonikios-strovolos",
           "address": "Stavrou 76D",
@@ -8242,6 +8157,45 @@
             "souvlakiLarge": "wolt",
             "chicken": "wolt",
             "chickenLarge": "wolt"
+          }
+        },
+        {
+          "name": "Gyro Project",
+          "slug": "gyro-project",
+          "address": "This is a virtual venue",
+          "lat": 35.154839608346634,
+          "lng": 33.399036959739675,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/gyro-project",
+          "prices": {
+            "souvlaki": 8.3,
+            "chicken": 9
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Σουβλάκι Χοιρινό Κυπριακή Πίτα",
+              "cat": "σουβλακια",
+              "desc": "",
+              "price": 8.3,
+              "tier": "cypriot",
+              "source": "wolt"
+            },
+            "chicken": {
+              "name": "Σουβλάκι Κοτόπουλο Κυπριακή Πίτα",
+              "cat": "σουβλακια",
+              "desc": "3 καλαμάκια",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "wolt"
+            }
+          },
+          "platforms": [
+            "wolt",
+            "bolt"
+          ],
+          "boltUrl": "https://food.bolt.eu/en/261-nicosia/p/292797-gyro-project",
+          "priceSources": {
+            "souvlaki": "wolt",
+            "chicken": "wolt"
           }
         },
         {
@@ -8964,8 +8918,8 @@
           "lat": 35.102988,
           "lng": 33.30155,
           "prices": {
-            "souvlaki": 8.5,
-            "mix": 8.5
+            "mix": 8.5,
+            "souvlaki": 8.5
           },
           "source": "foody",
           "hours": {
@@ -8978,18 +8932,18 @@
             "Saturday": "12:00-22:30"
           },
           "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Regular pita includes 3 skewers and large pita 4 skewers",
-              "price": 8.5,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Pork Mix Souvlaki Cypriot Pita",
               "cat": "Popular",
               "desc": "The regular pie contains 2 pieces of pork and 3 pieces of sieftalia",
+              "price": 8.5,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Regular pita includes 3 skewers and large pita 4 skewers",
               "price": 8.5,
               "tier": "cypriot",
               "source": "foody"
@@ -8999,8 +8953,8 @@
             "foody"
           ],
           "priceSources": {
-            "souvlaki": "foody",
-            "mix": "foody"
+            "mix": "foody",
+            "souvlaki": "foody"
           }
         },
         {
@@ -9021,7 +8975,7 @@
             "Monday": "closed",
             "Tuesday": "closed",
             "Wednesday": "closed",
-            "Thursday": "11:30-18:30",
+            "Thursday": "closed",
             "Friday": "closed",
             "Saturday": "closed"
           },
@@ -9377,8 +9331,10 @@
           "prices": {
             "chicken": 9.5,
             "souvlaki": 9,
+            "mix": 9.5,
             "chickenLarge": 10.5,
-            "souvlakiLarge": 10
+            "souvlakiLarge": 10,
+            "mixLarge": 11
           },
           "items": {
             "chicken": {
@@ -9397,6 +9353,14 @@
               "tier": "generic",
               "source": "wolt"
             },
+            "mix": {
+              "name": "Μιξ Χοιρινό στη Πίτα",
+              "cat": "στη πιτα",
+              "desc": "Χοιρινό σουβλάκι στα κάρβουνα και σεφταλιές",
+              "price": 9.5,
+              "tier": "generic",
+              "source": "wolt"
+            },
             "chickenLarge": {
               "name": "Ενισχυμένη Κοτόπουλο Σουβλάκι στη Πίτα",
               "cat": "στη πιτα",
@@ -9412,6 +9376,14 @@
               "price": 10,
               "tier": "generic",
               "source": "wolt"
+            },
+            "mixLarge": {
+              "name": "Ενισχυμένη Μιξ Χοιρινό στη Πίτα",
+              "cat": "στη πιτα",
+              "desc": "Χοιρινό σουβλάκι στα κάρβουνα και σεφταλιές",
+              "price": 11,
+              "tier": "generic",
+              "source": "wolt"
             }
           },
           "platforms": [
@@ -9420,8 +9392,10 @@
           "priceSources": {
             "chicken": "wolt",
             "souvlaki": "wolt",
+            "mix": "wolt",
             "chickenLarge": "wolt",
-            "souvlakiLarge": "wolt"
+            "souvlakiLarge": "wolt",
+            "mixLarge": "wolt"
           }
         },
         {
@@ -9433,8 +9407,8 @@
           "prices": {
             "porkchop": 14,
             "souvlaki": 9,
-            "mix": 9,
-            "chicken": 10
+            "chicken": 10,
+            "mix": 9
           },
           "source": "foody",
           "hours": {
@@ -9456,16 +9430,8 @@
             },
             "souvlaki": {
               "name": "Pork skewer in Cypriot pita",
-              "cat": "Popular",
+              "cat": "Cypriot pita",
               "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "foody"
-            },
-            "mix": {
-              "name": "Mix pork in Cypriot pita",
-              "cat": "Popular",
-              "desc": "Cypriot Pita Mix - Pork with Ingredients of Your Choice",
               "price": 9,
               "tier": "cypriot",
               "source": "foody"
@@ -9477,6 +9443,14 @@
               "price": 10,
               "tier": "cypriot",
               "source": "foody"
+            },
+            "mix": {
+              "name": "Mix pork in Cypriot pita",
+              "cat": "Cypriot pita",
+              "desc": "Cypriot Pita Mix - Pork with Ingredients of Your Choice",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
             }
           },
           "platforms": [
@@ -9485,8 +9459,64 @@
           "priceSources": {
             "porkchop": "foody",
             "souvlaki": "foody",
-            "mix": "foody",
-            "chicken": "foody"
+            "chicken": "foody",
+            "mix": "foody"
+          }
+        },
+        {
+          "name": "Souvlakia Andreas",
+          "slug": "souvlakia-andreas-2000555257",
+          "url": "https://www.foody.com.cy/delivery/leykosia/souvlakia-andreas-2000555257",
+          "lat": 35.169849,
+          "lng": 33.339352,
+          "prices": {
+            "souvlaki": 9,
+            "chicken": 11,
+            "mix": 10
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "closed",
+            "Tuesday": "18:30-23:00",
+            "Wednesday": "18:30-23:00",
+            "Thursday": "18:30-23:00",
+            "Friday": "18:30-23:00",
+            "Saturday": "18:30-23:00"
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Pork souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Cypriot pork souvlaki pie with the ingredients of your choice. Regular pita contains 3 pork skewers and large pita contains 4 pork skewers",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Cypriot pork souvlaki pie with the ingredients of your choice. Regular pita contains 3 skewers chicken breast and large pita contains 4 skew",
+              "price": 11,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Mix Cypriot Pork",
+              "cat": "Cypriot pita",
+              "desc": "Regular pita contains 2 pork skewer and 3 sheftalia and large pita contains 3 souvlaki skewers and 4 sheftalia",
+              "price": 10,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "souvlaki": "foody",
+            "chicken": "foody",
+            "mix": "foody"
           }
         },
         {
@@ -9497,8 +9527,8 @@
           "lng": 33.334386,
           "prices": {
             "mix": 9,
-            "chicken": 9.5,
-            "souvlaki": 9
+            "souvlaki": 9,
+            "chicken": 9.5
           },
           "source": "foody",
           "hours": {
@@ -9519,19 +9549,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 9.5,
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pitta",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 9,
               "tier": "cypriot",
               "source": "foody"
             },
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 9,
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pitta",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 9.5,
               "tier": "cypriot",
               "source": "foody"
             }
@@ -9541,8 +9571,8 @@
           ],
           "priceSources": {
             "mix": "foody",
-            "chicken": "foody",
-            "souvlaki": "foody"
+            "souvlaki": "foody",
+            "chicken": "foody"
           }
         },
         {
@@ -10119,20 +10149,6 @@
           }
         },
         {
-          "name": "Kitchen Bar",
-          "slug": "kitchen-bar",
-          "address": "91 Larnakos Avenue, Aglantzia",
-          "lat": 35.1564709729968,
-          "lng": 33.39627653015418,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/kitchen-bar",
-          "prices": {},
-          "items": {},
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {}
-        },
-        {
           "name": "O Tatas",
           "slug": "o-tatas",
           "address": "Ilia Venezi 3, Strovolos ",
@@ -10161,6 +10177,20 @@
           }
         },
         {
+          "name": "Kitchen Bar",
+          "slug": "kitchen-bar",
+          "address": "91 Larnakos Avenue, Aglantzia",
+          "lat": 35.1564709729968,
+          "lng": 33.39627653015418,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/kitchen-bar",
+          "prices": {},
+          "items": {},
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {}
+        },
+        {
           "name": "San To Spiti Mas",
           "slug": "san-to-spiti-mas",
           "address": "Promitheos 12B",
@@ -10187,18 +10217,30 @@
           }
         },
         {
-          "name": "To Lazouroui",
-          "slug": "to-lazouroui",
-          "address": "Leoforos Archiepiskopou Makariou G 6B,latsia",
-          "lat": 35.11602646,
-          "lng": 33.37896883,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/to-lazouroui",
-          "prices": {},
-          "items": {},
+          "name": "Taverna Leventis",
+          "slug": "taverna-leventis-nicosia",
+          "address": "Tagmatarchi Dimitriou Pouliou 4, Agios Dometios",
+          "lat": 35.17127592,
+          "lng": 33.34533243,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/taverna-leventis-nicosia",
+          "prices": {
+            "porkchop": 13
+          },
+          "items": {
+            "porkchop": {
+              "name": "Μπριζόλα Χοιρινή Μερίδα",
+              "cat": "μεριδες",
+              "desc": "",
+              "price": 13,
+              "source": "wolt"
+            }
+          },
           "platforms": [
             "wolt"
           ],
-          "priceSources": {}
+          "priceSources": {
+            "porkchop": "wolt"
+          }
         },
         {
           "name": "Mega Gyros",
@@ -10241,30 +10283,34 @@
           "priceSources": {}
         },
         {
-          "name": "Taverna Leventis",
-          "slug": "taverna-leventis-nicosia",
-          "address": "Tagmatarchi Dimitriou Pouliou 4, Agios Dometios",
-          "lat": 35.17127592,
-          "lng": 33.34533243,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/taverna-leventis-nicosia",
-          "prices": {
-            "porkchop": 13
-          },
-          "items": {
-            "porkchop": {
-              "name": "Μπριζόλα Χοιρινή Μερίδα",
-              "cat": "μεριδες",
-              "desc": "",
-              "price": 13,
-              "source": "wolt"
-            }
-          },
+          "name": "To Lazouroui",
+          "slug": "to-lazouroui",
+          "address": "Leoforos Archiepiskopou Makariou G 6B,latsia",
+          "lat": 35.11602646,
+          "lng": 33.37896883,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/to-lazouroui",
+          "prices": {},
+          "items": {},
           "platforms": [
             "wolt"
           ],
-          "priceSources": {
-            "porkchop": "wolt"
-          }
+          "priceSources": {}
+        },
+        {
+          "name": "Rookies Bar & Grill",
+          "slug": "rookies-bar-grill",
+          "address": "Stasandrou 10",
+          "lat": 35.16733833,
+          "lng": 33.36364341,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/rookies-bar-grill",
+          "prices": {},
+          "items": {},
+          "platforms": [
+            "wolt",
+            "bolt"
+          ],
+          "boltUrl": "https://food.bolt.eu/en/261-nicosia/p/129978-rookies-bar-and-grill",
+          "priceSources": {}
         },
         {
           "name": "Alexandra's Cuisine & Coffee",
@@ -10293,22 +10339,6 @@
           "priceSources": {
             "porkchop": "wolt"
           }
-        },
-        {
-          "name": "Rookies Bar & Grill",
-          "slug": "rookies-bar-grill",
-          "address": "Stasandrou 10",
-          "lat": 35.16733833,
-          "lng": 33.36364341,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/rookies-bar-grill",
-          "prices": {},
-          "items": {},
-          "platforms": [
-            "wolt",
-            "bolt"
-          ],
-          "boltUrl": "https://food.bolt.eu/en/261-nicosia/p/129978-rookies-bar-and-grill",
-          "priceSources": {}
         },
         {
           "name": "Food Park City Nicosia",
@@ -10363,6 +10393,20 @@
           }
         },
         {
+          "name": "Hadjigiannis Pizza & Grill",
+          "slug": "hadjigiannis-pizza-grill",
+          "address": "Archiepiskopou Makariou III",
+          "lat": 35.10989079,
+          "lng": 33.38366688,
+          "url": "https://wolt.com/en/cyp/nicosia/restaurant/hadjigiannis-pizza-grill",
+          "prices": {},
+          "items": {},
+          "platforms": [
+            "wolt"
+          ],
+          "priceSources": {}
+        },
+        {
           "name": "Tavernaki Mall of Cyprus",
           "slug": "tavernaki-mall-of-cyprus",
           "address": "3 Verginas str, Mall of Cyprus ",
@@ -10388,20 +10432,6 @@
           "priceSources": {
             "mix": "wolt"
           }
-        },
-        {
-          "name": "Hadjigiannis Pizza & Grill",
-          "slug": "hadjigiannis-pizza-grill",
-          "address": "Archiepiskopou Makariou III",
-          "lat": 35.10989079,
-          "lng": 33.38366688,
-          "url": "https://wolt.com/en/cyp/nicosia/restaurant/hadjigiannis-pizza-grill",
-          "prices": {},
-          "items": {},
-          "platforms": [
-            "wolt"
-          ],
-          "priceSources": {}
         },
         {
           "name": "Taverna Zorpas",
@@ -11896,6 +11926,101 @@
           }
         },
         {
+          "name": "Taverna Kostas & Maria",
+          "slug": "taverna-kostas-maria",
+          "url": "https://www.foody.com.cy/delivery/menu/taverna-kostas-maria",
+          "lat": 34.742613,
+          "lng": 33.183748,
+          "prices": {
+            "porkchop": 15,
+            "mix": 7,
+            "souvlaki": 7,
+            "souvlakiLarge": 9,
+            "chicken": 7,
+            "chickenLarge": 9,
+            "mixLarge": 9
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "12:00-22:00",
+            "Monday": "12:00-22:00",
+            "Tuesday": "12:00-22:00",
+            "Wednesday": "12:00-22:00",
+            "Thursday": "12:00-22:00",
+            "Friday": "12:00-22:00",
+            "Saturday": "12:00-22:00"
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop 500g Portion",
+              "cat": "Popular",
+              "desc": "",
+              "price": 15,
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Pork Mix Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlakiLarge": {
+              "name": "Pork Souvlaki Cypriot Pita Large",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Grill Meals",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chickenLarge": {
+              "name": "Chicken Souvlaki Cypriot Pita Large",
+              "cat": "Grill Meals",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mixLarge": {
+              "name": "Pork Souvlaki and Sheftalia Cypriot Pita Large",
+              "cat": "Grill Meals",
+              "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
+              "price": 9,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "porkchop": "foody",
+            "mix": "foody",
+            "souvlaki": "foody",
+            "souvlakiLarge": "foody",
+            "chicken": "foody",
+            "chickenLarge": "foody",
+            "mixLarge": "foody"
+          }
+        },
+        {
           "name": "Souvlakia Othellos",
           "slug": "souvlakia-othellos",
           "address": "33A Misaouli Kavazoglou",
@@ -12861,7 +12986,7 @@
           "items": {
             "porkchop": {
               "name": "Pork Chop Portion",
-              "cat": "Portion",
+              "cat": "Popular",
               "desc": "",
               "price": 15,
               "source": "foody"
@@ -13530,10 +13655,8 @@
             }
           },
           "platforms": [
-            "wolt",
-            "bolt"
+            "wolt"
           ],
-          "boltUrl": "https://food.bolt.eu/en/442-limassol/p/176153-to-ladolemono",
           "priceSources": {
             "porkchop": "wolt",
             "souvlaki": "wolt",
@@ -14090,6 +14213,71 @@
           }
         },
         {
+          "name": "Caesar Souvlaki",
+          "slug": "caesar-souvlaki-2000825622",
+          "url": "https://www.foody.com.cy/delivery/lemesos/caesar-souvlaki-2000825622",
+          "lat": 34.7007,
+          "lng": 33.006639,
+          "prices": {
+            "porkchop": 17,
+            "mix": 8,
+            "souvlaki": 8,
+            "chicken": 8
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "11:00-23:00",
+            "Monday": "closed",
+            "Tuesday": "11:00-23:00",
+            "Wednesday": "11:00-23:00",
+            "Thursday": "11:00-23:00",
+            "Friday": "11:00-23:00",
+            "Saturday": "11:00-23:00"
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork chop portion",
+              "cat": "Portion",
+              "desc": "Comes with fries & mixed salad",
+              "price": 17,
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Mix pork in Cypriot pita",
+              "cat": "Popular",
+              "desc": "Cypriot Pita Mix - Pork with Ingredients of Your Choice",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork skewer in Cypriot pita",
+              "cat": "Popular",
+              "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki in Cypriot Pita",
+              "cat": "Cypriot pita",
+              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "porkchop": "foody",
+            "mix": "foody",
+            "souvlaki": "foody",
+            "chicken": "foody"
+          }
+        },
+        {
           "name": "Mezedopoleio Proodos",
           "slug": "mezedopoleio-proodos-2000817773",
           "url": "https://www.foody.com.cy/delivery/lemesos/mezedopoleio-proodos-2000817773",
@@ -14291,14 +14479,14 @@
           "items": {
             "porkchop": {
               "name": "Pork chop portion",
-              "cat": "Popular",
+              "cat": "Portion",
               "desc": "Served with French fries",
               "price": 16,
               "source": "foody"
             },
             "souvlaki": {
               "name": "Pork souvlaki Cypriot pita",
-              "cat": "Popular",
+              "cat": "Cypriot pita",
               "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
               "price": 8,
               "tier": "cypriot",
@@ -14441,6 +14629,71 @@
             "chicken": "foody",
             "souvlaki": "foody",
             "mix": "foody"
+          }
+        },
+        {
+          "name": "Souvlakia Maria",
+          "slug": "souvlakia-maria-2000265298",
+          "url": "https://www.foody.com.cy/delivery/lemesos/souvlakia-maria-2000265298",
+          "lat": 34.690048,
+          "lng": 32.997308,
+          "prices": {
+            "porkchop": 15,
+            "souvlaki": 8,
+            "mix": 8,
+            "chicken": 7.5
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "17:00-22:00",
+            "Tuesday": "17:00-22:00",
+            "Wednesday": "17:00-22:00",
+            "Thursday": "17:00-22:00",
+            "Friday": "17:00-22:00",
+            "Saturday": "17:00-22:00"
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop 650g Portion",
+              "cat": "Popular",
+              "desc": "Served with fries and mix salad",
+              "price": 15,
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Regular pita includes 2 skewers and large 3 skewers",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Pork Mix Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Regular pita contains 1 souvlaki skewer and 2 sheftalia, and large pita contains 2 souvlaki skewers and 2 sheftalia",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Regular pita includes 2 skewers and large 3 skewers",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "porkchop": "foody",
+            "souvlaki": "foody",
+            "mix": "foody",
+            "chicken": "foody"
           }
         },
         {
@@ -14601,6 +14854,62 @@
             "chickenLarge": "foody",
             "mix": "foody",
             "mixLarge": "foody"
+          }
+        },
+        {
+          "name": "O Gyros tis Kritis",
+          "slug": "o-gyros-tis-kritis",
+          "url": "https://www.foody.com.cy/delivery/lemesos/o-gyros-tis-kritis",
+          "lat": 34.681364,
+          "lng": 32.996486,
+          "prices": {
+            "chicken": 8,
+            "souvlaki": 8,
+            "mix": 8
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "closed",
+            "Monday": "11:30-21:45",
+            "Tuesday": "11:30-21:45",
+            "Wednesday": "11:30-21:45",
+            "Thursday": "11:30-21:45",
+            "Friday": "11:30-21:45",
+            "Saturday": "11:30-21:45"
+          },
+          "items": {
+            "chicken": {
+              "name": "Chicken souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Chicken Souvlaki Charcoal-Grilled, in Fluffy Cypriot Pita with Tomato, Onion, Cucumber, and Cabbage.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork souvlaki Cypriot pita",
+              "cat": "Cypriot pita",
+              "desc": "Grilled pork souvlaki, in fluffy Cypriot pita with tomato, onion, cucumber, and cabbage.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Mix Cypriot Pork",
+              "cat": "Cypriot pita",
+              "desc": "Pork souvlaki and sheftalia grilled, in puffy Cypriot pita with tomato, onion, cucumber, and cabbage.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "chicken": "foody",
+            "souvlaki": "foody",
+            "mix": "foody"
           }
         },
         {
@@ -15795,9 +16104,9 @@
           "lng": 33.086151,
           "prices": {
             "mix": 8.5,
-            "chicken": 8.5,
             "souvlaki": 8.5,
             "souvlakiLarge": 10,
+            "chicken": 8.5,
             "mixLarge": 10,
             "chickenLarge": 10
           },
@@ -15820,14 +16129,6 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot Pita",
-              "cat": "Popular",
-              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 8.5,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlaki": {
               "name": "Pork Souvlaki Cypriot Pita",
               "cat": "Cypriot Pitta",
@@ -15841,6 +16142,14 @@
               "cat": "Cypriot Pitta",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 10,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Cypriot Pitta",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 8.5,
               "tier": "cypriot",
               "source": "foody"
             },
@@ -15866,9 +16175,9 @@
           ],
           "priceSources": {
             "mix": "foody",
-            "chicken": "foody",
             "souvlaki": "foody",
             "souvlakiLarge": "foody",
+            "chicken": "foody",
             "mixLarge": "foody",
             "chickenLarge": "foody"
           }
@@ -16040,8 +16349,8 @@
           "lat": 34.688203,
           "lng": 32.96148,
           "prices": {
-            "souvlaki": 8.95,
             "mix": 8.95,
+            "souvlaki": 8.95,
             "chicken": 8.95
           },
           "source": "foody",
@@ -16055,18 +16364,18 @@
             "Saturday": "12:00-22:10"
           },
           "items": {
-            "souvlaki": {
-              "name": "Pork souvlaki Cypriot pita",
-              "cat": "Popular",
-              "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
-              "price": 8.95,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Kontosouvli Mix Cypriot",
               "cat": "Cypriot pita",
               "desc": "Cypriot Pita Kontosouvli Mix with Your Choice of Ingredients",
+              "price": 8.95,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "souvlaki": {
+              "name": "Pork souvlaki Cypriot pita",
+              "cat": "Cypriot pita",
+              "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
               "price": 8.95,
               "tier": "cypriot",
               "source": "foody"
@@ -16084,8 +16393,8 @@
             "foody"
           ],
           "priceSources": {
-            "souvlaki": "foody",
             "mix": "foody",
+            "souvlaki": "foody",
             "chicken": "foody"
           }
         },
@@ -16175,85 +16484,6 @@
             "chickenLarge": "wolt",
             "mix": "wolt",
             "mixLarge": "wolt"
-          }
-        },
-        {
-          "name": "Psistaria Strakottos",
-          "slug": "68992-psistaria-strakottos",
-          "provider_id": 68992,
-          "address": "81 Despoinas kai Nikou Patichi, 3070",
-          "lat": 34.69004,
-          "lng": 33.01753,
-          "url": "https://food.bolt.eu/en/442-limassol/p/68992-psistaria-strakottos",
-          "prices": {
-            "souvlaki": 9,
-            "souvlakiLarge": 10.75,
-            "chicken": 9,
-            "chickenLarge": 10.75,
-            "mix": 9,
-            "mixLarge": 10.75
-          },
-          "items": {
-            "souvlaki": {
-              "name": "Pork Souvlaki Cypriot",
-              "cat": "Cypriot Pita",
-              "desc": "Pieces of pork grilled on charcoal, served in a Cypriot pita with cabbage, parsley, tomato and cucumber. Allergens: gluten",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "bolt"
-            },
-            "souvlakiLarge": {
-              "name": "Pork Souvlaki Cypriot",
-              "cat": "Cypriot Pita",
-              "desc": "Pieces of pork grilled on charcoal, served in a Cypriot pita with cabbage, parsley, tomato and cucumber. Allergens: gluten",
-              "price": 10.75,
-              "tier": "cypriot",
-              "source": "bolt"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki Cypriot",
-              "cat": "Cypriot Pita",
-              "desc": "Pieces of chicken grilled on charcoal, served in a Cypriot pita with cabbage, parsley, tomato and cucumber. Allergens: gluten",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "bolt"
-            },
-            "chickenLarge": {
-              "name": "Chicken Souvlaki Cypriot",
-              "cat": "Cypriot Pita",
-              "desc": "Pieces of chicken grilled on charcoal, served in a Cypriot pita with cabbage, parsley, tomato and cucumber. Allergens: gluten",
-              "price": 10.75,
-              "tier": "cypriot",
-              "source": "bolt"
-            },
-            "mix": {
-              "name": "Mix Pork Cypriot",
-              "cat": "Cypriot Pita",
-              "desc": "A mix of pork pieces, served in a Cypriot pita with cabbage, parsley, tomato and cucumber. Allergens: gluten",
-              "price": 9,
-              "tier": "cypriot",
-              "source": "bolt"
-            },
-            "mixLarge": {
-              "name": "Mix Pork Cypriot",
-              "cat": "Cypriot Pita",
-              "desc": "A mix of pork pieces, served in a Cypriot pita with cabbage, parsley, tomato and cucumber. Allergens: gluten",
-              "price": 10.75,
-              "tier": "cypriot",
-              "source": "bolt"
-            }
-          },
-          "source": "bolt",
-          "platforms": [
-            "bolt"
-          ],
-          "priceSources": {
-            "souvlaki": "bolt",
-            "souvlakiLarge": "bolt",
-            "chicken": "bolt",
-            "chickenLarge": "bolt",
-            "mix": "bolt",
-            "mixLarge": "bolt"
           }
         },
         {
@@ -16697,8 +16927,10 @@
             }
           },
           "platforms": [
-            "wolt"
+            "wolt",
+            "bolt"
           ],
+          "boltUrl": "https://food.bolt.eu/en/442-limassol/p/200465-i-gonia-tis-gefsis",
           "priceSources": {
             "porkchop": "wolt"
           }
@@ -17001,7 +17233,9 @@
           "lng": 32.99376456,
           "url": "https://wolt.com/en/cyp/limassol/restaurant/proastio-taverna",
           "prices": {
-            "porkchop": 13
+            "porkchop": 13,
+            "mix": 10.5,
+            "mixLarge": 11.5
           },
           "items": {
             "porkchop": {
@@ -17010,13 +17244,33 @@
               "desc": "700 γρ",
               "price": 13,
               "source": "wolt"
+            },
+            "mix": {
+              "name": "Mix in Pita Bread",
+              "cat": "Pitas",
+              "desc": "",
+              "price": 10.5,
+              "tier": "cypriot",
+              "source": "bolt"
+            },
+            "mixLarge": {
+              "name": "Mix in Pita Bread",
+              "cat": "Pitas",
+              "desc": "",
+              "price": 11.5,
+              "tier": "cypriot",
+              "source": "bolt"
             }
           },
           "platforms": [
-            "wolt"
+            "wolt",
+            "bolt"
           ],
+          "boltUrl": "https://food.bolt.eu/en/442-limassol/p/68993-taverna-proastio",
           "priceSources": {
-            "porkchop": "wolt"
+            "porkchop": "wolt",
+            "mix": "bolt",
+            "mixLarge": "bolt"
           }
         },
         {
@@ -17128,34 +17382,6 @@
           "priceSources": {}
         },
         {
-          "name": "Psistaria Nostimies",
-          "slug": "92283-psistaria-nostimies",
-          "provider_id": 92283,
-          "address": "Archiepiskopou Makariou III, 4001 Limassol",
-          "lat": 34.69457,
-          "lng": 33.045,
-          "url": "https://food.bolt.eu/en/442-limassol/p/92283-psistaria-nostimies",
-          "prices": {
-            "porkchop": 7.8
-          },
-          "items": {
-            "porkchop": {
-              "name": "Pork Chop On The Grill",
-              "cat": "Daily Dishes",
-              "desc": "With side dish",
-              "price": 7.8,
-              "source": "bolt"
-            }
-          },
-          "source": "bolt",
-          "platforms": [
-            "bolt"
-          ],
-          "priceSources": {
-            "porkchop": "bolt"
-          }
-        },
-        {
           "name": "Gyro Gyro Oloi",
           "slug": "173679-gyro-gyro-oloi",
           "provider_id": 173679,
@@ -17200,6 +17426,34 @@
               "cat": "Wednesday Dishes",
               "desc": "Choose your preferences",
               "price": 9,
+              "source": "bolt"
+            }
+          },
+          "source": "bolt",
+          "platforms": [
+            "bolt"
+          ],
+          "priceSources": {
+            "porkchop": "bolt"
+          }
+        },
+        {
+          "name": "Christina Grill",
+          "slug": "47312-christina-grill",
+          "provider_id": 47312,
+          "address": "Iapetou, 14 ​Agios Athanasios Municipality, Lemesos",
+          "lat": 34.70472,
+          "lng": 33.0653,
+          "url": "https://food.bolt.eu/en/442-limassol/p/47312-christina-grill",
+          "prices": {
+            "porkchop": 11
+          },
+          "items": {
+            "porkchop": {
+              "name": "Pork Chop Portion",
+              "cat": "Grill Portions",
+              "desc": "Served with french fries or rice, tzatziki and salad.\nSalad can include parsely, tomato, onion, cabbage, cucumber, salt, lemon. Choose your ",
+              "price": 11,
               "source": "bolt"
             }
           },
@@ -17568,6 +17822,62 @@
             "souvlakiLarge": "foody",
             "chicken": "foody",
             "chickenLarge": "foody"
+          }
+        },
+        {
+          "name": "Gastroland Multi-Kitchen Project",
+          "slug": "gastroland-multi-kitchen-project",
+          "url": "https://www.foody.com.cy/delivery/larnaka/gastroland-multi-kitchen-project",
+          "lat": 34.922291,
+          "lng": 33.627048,
+          "prices": {
+            "souvlaki": 7,
+            "chicken": 8,
+            "mix": 7.5
+          },
+          "source": "foody",
+          "hours": {
+            "Sunday": "08:00-21:00",
+            "Monday": "08:00-21:00",
+            "Tuesday": "08:00-21:00",
+            "Wednesday": "08:00-21:00",
+            "Thursday": "08:00-21:00",
+            "Friday": "08:00-21:00",
+            "Saturday": "08:00-21:00"
+          },
+          "items": {
+            "souvlaki": {
+              "name": "Pork Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 7,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken Souvlaki Cypriot Pita",
+              "cat": "Popular",
+              "desc": "Chicken Souvlaki with Cypriot Pita. What are you waiting for? Order it now.",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "mix": {
+              "name": "Pork Souvlaki and Sheftalia Cypriot Pita",
+              "cat": "Main Dishes",
+              "desc": "Regular pita includes includes 1 souvlaki skewer and 2 sheftalia",
+              "price": 7.5,
+              "tier": "cypriot",
+              "source": "foody"
+            }
+          },
+          "platforms": [
+            "foody"
+          ],
+          "priceSources": {
+            "souvlaki": "foody",
+            "chicken": "foody",
+            "mix": "foody"
           }
         },
         {
@@ -17958,52 +18268,6 @@
             "souvlakiLarge": "wolt",
             "mix": "wolt",
             "mixLarge": "wolt"
-          }
-        },
-        {
-          "name": "Road Food & Grill",
-          "slug": "road-food-kai-grill-2000813310",
-          "url": "https://www.foody.com.cy/delivery/larnaka/road-food-kai-grill-2000813310",
-          "lat": 34.93011,
-          "lng": 33.575815,
-          "prices": {
-            "souvlaki": 7.5,
-            "chicken": 8.5
-          },
-          "source": "foody",
-          "hours": {
-            "Sunday": "closed",
-            "Monday": "08:00-15:30",
-            "Tuesday": "08:00-15:30",
-            "Wednesday": "08:00-15:30",
-            "Thursday": "08:00-15:30",
-            "Friday": "08:00-15:30",
-            "Saturday": "08:00-14:30"
-          },
-          "items": {
-            "souvlaki": {
-              "name": "Pork skewer in Cypriot pita",
-              "cat": "Popular",
-              "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
-              "price": 7.5,
-              "tier": "cypriot",
-              "source": "foody"
-            },
-            "chicken": {
-              "name": "Chicken Souvlaki in Cypriot Pita",
-              "cat": "Cypriot pita",
-              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
-              "price": 8.5,
-              "tier": "cypriot",
-              "source": "foody"
-            }
-          },
-          "platforms": [
-            "foody"
-          ],
-          "priceSources": {
-            "souvlaki": "foody",
-            "chicken": "foody"
           }
         },
         {
@@ -18690,7 +18954,7 @@
             },
             "chicken": {
               "name": "Chicken souvlaki Cypriot pita",
-              "cat": "Popular",
+              "cat": "Cypriot pita",
               "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 10,
               "tier": "cypriot",
@@ -18698,7 +18962,7 @@
             },
             "souvlaki": {
               "name": "Pork souvlaki Cypriot pita",
-              "cat": "Popular",
+              "cat": "Cypriot pita",
               "desc": "Both pork and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
               "price": 8,
               "tier": "cypriot",
@@ -18731,8 +18995,8 @@
           "lng": 33.841511,
           "prices": {
             "souvlaki": 8,
-            "chicken": 8.5,
-            "mix": 8
+            "mix": 8,
+            "chicken": 8.5
           },
           "source": "foody",
           "hours": {
@@ -18753,19 +19017,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "chicken": {
-              "name": "Chicken souvlaki Cypriot pita",
-              "cat": "Popular",
-              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 8.5,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Mix Cypriot Pork",
               "cat": "Cypriot pita",
               "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
               "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken souvlaki Cypriot pita",
+              "cat": "Cypriot pita",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 8.5,
               "tier": "cypriot",
               "source": "foody"
             }
@@ -18775,8 +19039,8 @@
           ],
           "priceSources": {
             "souvlaki": "foody",
-            "chicken": "foody",
-            "mix": "foody"
+            "mix": "foody",
+            "chicken": "foody"
           }
         },
         {
@@ -18787,8 +19051,8 @@
           "lng": 33.573188,
           "prices": {
             "porkchop": 15,
-            "chicken": 8,
             "souvlaki": 8,
+            "chicken": 8,
             "mix": 8
           },
           "source": "foody",
@@ -18798,7 +19062,7 @@
             "Tuesday": "17:00-22:00",
             "Wednesday": "17:00-21:50",
             "Thursday": "closed",
-            "Friday": "closed",
+            "Friday": "17:00-21:45",
             "Saturday": "17:00-24:00"
           },
           "items": {
@@ -18809,18 +19073,18 @@
               "price": 15,
               "source": "foody"
             },
-            "chicken": {
-              "name": "Chicken souvlaki Cypriot pita",
-              "cat": "Popular",
-              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
-              "price": 8,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "souvlaki": {
               "name": "Pork souvlaki Cypriot pita",
               "cat": "Popular",
               "desc": "Pork souvlaki in Cypriot pita with the ingredients of your choice",
+              "price": 8,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Chicken souvlaki in Cypriot pita with the ingredients of your choice",
               "price": 8,
               "tier": "cypriot",
               "source": "foody"
@@ -18839,8 +19103,8 @@
           ],
           "priceSources": {
             "porkchop": "foody",
-            "chicken": "foody",
             "souvlaki": "foody",
+            "chicken": "foody",
             "mix": "foody"
           }
         },
@@ -20133,7 +20397,7 @@
             "Tuesday": "17:00-22:00",
             "Wednesday": "17:00-22:00",
             "Thursday": "17:00-22:00",
-            "Friday": "17:00-22:00",
+            "Friday": "closed",
             "Saturday": "17:00-22:00"
           },
           "items": {
@@ -21249,8 +21513,8 @@
           "prices": {
             "porkchop": 16,
             "souvlaki": 10,
-            "chicken": 10,
-            "mix": 11
+            "mix": 11,
+            "chicken": 10
           },
           "source": "foody",
           "hours": {
@@ -21278,19 +21542,19 @@
               "tier": "cypriot",
               "source": "foody"
             },
-            "chicken": {
-              "name": "Chicken souvlaki Cypriot pita",
-              "cat": "Popular",
-              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
-              "price": 10,
-              "tier": "cypriot",
-              "source": "foody"
-            },
             "mix": {
               "name": "Mix pork Cypriot pita",
               "cat": "Popular",
               "desc": "Cypriot pita with pork souvlaki and sheftalies. 100% Cypriot, 100% yummy.",
               "price": 11,
+              "tier": "cypriot",
+              "source": "foody"
+            },
+            "chicken": {
+              "name": "Chicken souvlaki Cypriot pita",
+              "cat": "Popular",
+              "desc": "Both chicken and souvlaki and Cypriot, in the same sentence. What are you waiting for? Order it.",
+              "price": 10,
               "tier": "cypriot",
               "source": "foody"
             }
@@ -21301,8 +21565,8 @@
           "priceSources": {
             "porkchop": "foody",
             "souvlaki": "foody",
-            "chicken": "foody",
-            "mix": "foody"
+            "mix": "foody",
+            "chicken": "foody"
           }
         },
         {
