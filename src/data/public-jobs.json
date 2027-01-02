@@ -1,15 +1,8 @@
 {
-  "fetchedAt": "2027-01-01T05:32:36.405Z",
-  "count": 32,
+  "fetchedAt": "2027-01-02T05:32:32.190Z",
+  "count": 28,
   "notStatedCount": 5,
   "sources": [
-    {
-      "id": "law-office",
-      "name": "Νομική Υπηρεσία της Δημοκρατίας",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
     {
       "id": "cna",
       "name": "ΚΥΠΕ (Κυπριακό Πρακτορείο Ειδήσεων)",
@@ -18,16 +11,16 @@
       "error": null
     },
     {
-      "id": "dsa",
-      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
-      "found": 12,
+      "id": "law-office",
+      "name": "Νομική Υπηρεσία της Δημοκρατίας",
+      "found": 0,
       "count": 0,
       "error": null
     },
     {
-      "id": "defa",
-      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
-      "found": 1,
+      "id": "dsa",
+      "name": "Αρχή Ψηφιακής Ασφάλειας (ΑΨΑ)",
+      "found": 12,
       "count": 0,
       "error": null
     },
@@ -44,6 +37,21 @@
       "found": 0,
       "count": 0,
       "error": null
+    },
+    {
+      "id": "defa",
+      "name": "ΔΕΦΑ (Δημόσια Εταιρεία Φυσικού Αερίου)",
+      "found": 1,
+      "count": 0,
+      "error": null
+    },
+    {
+      "id": "psc",
+      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
+      "found": 0,
+      "count": 5,
+      "error": "vacancy table not found — the ΕΔΥ page layout changed",
+      "carriedForward": true
     },
     {
       "id": "cpa",
@@ -72,14 +80,6 @@
       "found": 13,
       "count": 0,
       "error": null
-    },
-    {
-      "id": "psc",
-      "name": "Επιτροπή Δημόσιας Υπηρεσίας (ΕΔΥ)",
-      "found": 0,
-      "count": 5,
-      "error": "vacancy table not found — the ΕΔΥ page layout changed",
-      "carriedForward": true
     },
     {
       "id": "eac",
@@ -126,16 +126,16 @@
       "error": null
     },
     {
-      "id": "centralbank",
-      "name": "Κεντρική Τράπεζα της Κύπρου",
-      "found": 0,
+      "id": "cysec",
+      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
+      "found": 3,
       "count": 0,
       "error": null
     },
     {
-      "id": "cysec",
-      "name": "Επιτροπή Κεφαλαιαγοράς (CySEC)",
-      "found": 3,
+      "id": "centralbank",
+      "name": "Κεντρική Τράπεζα της Κύπρου",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -147,14 +147,6 @@
       "error": null
     },
     {
-      "id": "hfc",
-      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
-      "found": 31,
-      "count": 0,
-      "notStated": 3,
-      "error": null
-    },
-    {
       "id": "kedipes",
       "name": "ΚΕΔΙΠΕΣ",
       "found": 1,
@@ -162,10 +154,11 @@
       "error": null
     },
     {
-      "id": "kodap",
-      "name": "ΚΟΔΑΠ",
-      "found": 0,
+      "id": "hfc",
+      "name": "Οργανισμός Χρηματοδοτήσεως Στέγης",
+      "found": 31,
       "count": 0,
+      "notStated": 3,
       "error": null
     },
     {
@@ -191,6 +184,13 @@
       "error": null
     },
     {
+      "id": "kodap",
+      "name": "ΚΟΔΑΠ",
+      "found": 0,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "nba",
       "name": "Εθνική Αρχή Στοιχημάτων",
       "found": 13,
@@ -201,7 +201,7 @@
       "id": "shso",
       "name": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
       "found": 76,
-      "count": 4,
+      "count": 1,
       "error": null
     },
     {
@@ -219,10 +219,10 @@
       "error": null
     },
     {
-      "id": "cut",
-      "name": "ΤΕΠΑΚ",
-      "found": 28,
-      "count": 8,
+      "id": "ekk",
+      "name": "Ένωση Κοινοτήτων Κύπρου",
+      "found": 3,
+      "count": 0,
       "error": null
     },
     {
@@ -233,17 +233,17 @@
       "error": null
     },
     {
+      "id": "cut",
+      "name": "ΤΕΠΑΚ",
+      "found": 28,
+      "count": 7,
+      "error": null
+    },
+    {
       "id": "cing",
       "name": "Ινστιτούτο Νευρολογίας και Γενετικής Κύπρου",
       "found": 5,
       "count": 2,
-      "error": null
-    },
-    {
-      "id": "ekk",
-      "name": "Ένωση Κοινοτήτων Κύπρου",
-      "found": 3,
-      "count": 0,
       "error": null
     },
     {
@@ -261,6 +261,13 @@
       "error": null
     },
     {
+      "id": "ucm",
+      "name": "Ένωση Δήμων Κύπρου",
+      "found": 14,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "ucy-academic",
       "name": "Πανεπιστήμιο Κύπρου (ακαδημαϊκό προσωπικό)",
       "found": 0,
@@ -268,9 +275,9 @@
       "error": null
     },
     {
-      "id": "ucm",
-      "name": "Ένωση Δήμων Κύπρου",
-      "found": 14,
+      "id": "eratosthenes",
+      "name": "ERATOSTHENES Centre of Excellence",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -279,13 +286,6 @@
       "name": "ΕΟΑ Λεμεσού",
       "found": 11,
       "count": 1,
-      "error": null
-    },
-    {
-      "id": "eratosthenes",
-      "name": "ERATOSTHENES Centre of Excellence",
-      "found": 0,
-      "count": 0,
       "error": null
     },
     {
@@ -317,18 +317,18 @@
       "error": null
     },
     {
+      "id": "govcy",
+      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
+      "found": 1,
+      "count": 0,
+      "error": null
+    },
+    {
       "id": "dimos-strovolou",
       "name": "Δήμος Στροβόλου",
       "found": 31,
       "count": 0,
       "notStated": 1,
-      "error": null
-    },
-    {
-      "id": "govcy",
-      "name": "Υπουργεία, Αστυνομία, Πυροσβεστική, Εθνική Φρουρά (ανακοινώσεις gov.cy)",
-      "found": 1,
-      "count": 0,
       "error": null
     },
     {
@@ -346,9 +346,9 @@
       "error": null
     },
     {
-      "id": "dimos-latsion-geriou",
-      "name": "Δήμος Λατσιών-Γερίου",
-      "found": 13,
+      "id": "dimos-anatolikis-lemesou",
+      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
+      "found": 0,
       "count": 0,
       "error": null
     },
@@ -360,16 +360,16 @@
       "error": null
     },
     {
-      "id": "dimos-anatolikis-lemesou",
-      "name": "Δήμος Ανατολικής Λεμεσού (Αμαθούντα)",
-      "found": 0,
+      "id": "dimos-dytikis-lemesou",
+      "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
+      "found": 7,
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-dytikis-lemesou",
-      "name": "Δήμος Δυτικής Λεμεσού (Κουρίου)",
-      "found": 7,
+      "id": "dimos-latsion-geriou",
+      "name": "Δήμος Λατσιών-Γερίου",
+      "found": 13,
       "count": 0,
       "error": null
     },
@@ -402,18 +402,18 @@
       "error": null
     },
     {
-      "id": "eoa-ammochostou",
-      "name": "ΕΟΑ Αμμοχώστου",
-      "found": 0,
-      "count": 0,
-      "error": null
-    },
-    {
       "id": "dimos-larnakas",
       "name": "Δήμος Λάρνακας",
       "found": 41,
       "count": 0,
       "notStated": 1,
+      "error": null
+    },
+    {
+      "id": "eoa-ammochostou",
+      "name": "ΕΟΑ Αμμοχώστου",
+      "found": 0,
+      "count": 0,
       "error": null
     },
     {
@@ -438,16 +438,16 @@
       "error": null
     },
     {
-      "id": "dimos-agias-napas",
-      "name": "Δήμος Αγίας Νάπας",
-      "found": 11,
+      "id": "dimos-athienou",
+      "name": "Δήμος Αθηένου",
+      "found": 27,
       "count": 0,
       "error": null
     },
     {
-      "id": "dimos-athienou",
-      "name": "Δήμος Αθηένου",
-      "found": 27,
+      "id": "dimos-agias-napas",
+      "name": "Δήμος Αγίας Νάπας",
+      "found": 11,
       "count": 0,
       "error": null
     },
@@ -962,122 +962,6 @@
       "scale": "€4,438/μ"
     },
     {
-      "id": "8b71720a2294",
-      "sourceId": "shso",
-      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "sector": "semi-government",
-      "district": "pancyprus",
-      "title": "Δεκέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΘΕΣΕΩΝ ΛΕΙΤΟΥΡΓΩΝ ΑΝΘΡΩΠΙΝΟΥ ΔΥΝΑΜΙΚΟΥ (1/1/2027) Αναρτήθηκε 11/12/26 Αμμόχωστος, Λάρνακα, Λεμεσός, Λευκωσία, Πάφος Πλήρης Απασχόλησης",
-      "url": "https://www.shso.org.cy/job-position/prokiryxi-theseon-leitourgon-anthropinou-dynamikou-1-1-2027/",
-      "published": "2026-12-11",
-      "deadline": "2027-01-01",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        },
-        {
-          "name": "Λεμεσός",
-          "district": "limassol",
-          "districtName": "Λεμεσός",
-          "lat": 34.7071,
-          "lon": 33.0226
-        },
-        {
-          "name": "Λάρνακα",
-          "district": "larnaca",
-          "districtName": "Λάρνακα",
-          "lat": 34.9182,
-          "lon": 33.6201
-        },
-        {
-          "name": "Πάφος",
-          "district": "paphos",
-          "districtName": "Πάφος",
-          "lat": 34.7754,
-          "lon": 32.4245
-        },
-        {
-          "name": "Αμμόχωστος (ελεύθερη επαρχία)",
-          "district": "famagusta",
-          "districtName": "Αμμόχωστος",
-          "lat": 35.0353,
-          "lon": 33.9614
-        }
-      ],
-      "locationFrom": "title",
-      "scale": "€2,042/μ",
-      "deadlineTime": "14:30",
-      "deadlineFrom": "listing",
-      "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-theseon-leitourgon-anthropinou-dynamikou-1-1-2027/"
-    },
-    {
-      "id": "8161cd25f18e",
-      "sourceId": "shso",
-      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "sector": "semi-government",
-      "district": "pancyprus",
-      "title": "Δεκέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΜΙΑΣ (1) ΚΕΝΗΣ ΘΕΣΗΣ ΟΙΚΟΝΟΜΙΚΟΥ ΔΙΕΥΘΥΝΤΗ ΔΙΕΥΘΥΝΣΗΣ ΛΕΜΕΣΟΥ – ΠΑΦΟΥ (1/1/2027) Αναρτήθηκε 11/12/26 Λεμεσός, Πάφος Πλήρης Απασχόλησης",
-      "url": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-oikonomikou-diefthynti-diefthynsis-lemesou-pafou-1-1-2027/",
-      "published": "2026-12-11",
-      "deadline": "2027-01-01",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λεμεσός",
-          "district": "limassol",
-          "districtName": "Λεμεσός",
-          "lat": 34.7071,
-          "lon": 33.0226
-        },
-        {
-          "name": "Πάφος",
-          "district": "paphos",
-          "districtName": "Πάφος",
-          "lat": 34.7754,
-          "lon": 32.4245
-        }
-      ],
-      "locationFrom": "title",
-      "scale": "€5,177/μ",
-      "deadlineTime": "14:30",
-      "deadlineFrom": "listing",
-      "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/prokiryxi-mias-1-kenis-thesis-oikonomikou-diefthynti-diefthynsis-lemesou-pafou-1-1-2027/"
-    },
-    {
-      "id": "1c16bb01cad5",
-      "sourceId": "shso",
-      "employer": "ΟΚΥπΥ (Οργανισμός Κρατικών Υπηρεσιών Υγείας)",
-      "sector": "semi-government",
-      "district": "pancyprus",
-      "title": "Δεκέμβριος 2026 ΠΡΟΚΗΡΥΞΗ ΜΙΑΣ (1) ΚΕΝΗΣ ΘΕΣΗΣ ΠΡΟΪΣΤΑΜΕΝΟΥ ΜΟΝΑΔΑΣ ΔΙΑΔΙΚΑΣΙΩΝ ΚΑΙ ΔΙΚΤΥΟΥ ΠΟΙΟΤΗΤΑΣ (1/1/2027) Αναρτήθηκε 11/12/26 Λευκωσία Κεντρική Διοίκηση ΟΚΥπΥ Πλήρης Απασχόλησης",
-      "url": "https://www.shso.org.cy/job-position/proistamenou-monadas-diadikasion-kai-diktyou-poiotitas-1-1-2027/",
-      "published": "2026-12-11",
-      "deadline": "2027-01-01",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λευκωσία",
-          "district": "nicosia",
-          "districtName": "Λευκωσία",
-          "lat": 35.1856,
-          "lon": 33.3823
-        }
-      ],
-      "locationFrom": "title",
-      "scale": "€4,438/μ",
-      "deadlineTime": "14:30",
-      "deadlineFrom": "listing",
-      "reviewed": "open",
-      "evidenceUrl": "https://www.shso.org.cy/job-position/proistamenou-monadas-diadikasion-kai-diktyou-poiotitas-1-1-2027/"
-    },
-    {
       "id": "10e876e574b4",
       "sourceId": "cut",
       "employer": "ΤΕΠΑΚ",
@@ -1111,29 +995,6 @@
       "published": null,
       "deadline": "2027-03-03",
       "deadlineTime": "23:59",
-      "reference": null,
-      "locations": [
-        {
-          "name": "Λεμεσός",
-          "district": "limassol",
-          "districtName": "Λεμεσός",
-          "lat": 34.7071,
-          "lon": 33.0226
-        }
-      ],
-      "locationFrom": "district"
-    },
-    {
-      "id": "6b54ad497695",
-      "sourceId": "cut",
-      "employer": "ΤΕΠΑΚ",
-      "sector": "university",
-      "district": "limassol",
-      "title": "Μία (1) Θέση Ειδικής/Ειδικού Επιστημόνα Υποστήριξης Έργου (Σύμβαση Ορισμένου Χρόνου) στο Τμήμα Πολιτικών Μηχανικών και Μηχανικών Γεωπληροφορικής",
-      "url": "https://www.cut.ac.cy/university/administration/administrative-services/hr/jobs/article?contentId=662020",
-      "published": null,
-      "deadline": "2027-01-01",
-      "deadlineTime": "13:00",
       "reference": null,
       "locations": [
         {
